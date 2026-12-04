@@ -249,7 +249,7 @@ function Body() {
       <P>But nobody is suggesting that it needs to be replaced in its entirety.</P>
       <P>
         Incidentally, in Ireland&apos;s case, the notion of a{" "}
-        <Em>national carrier</Em> is somewhat generous. A formerly State-owned
+        <Em>&quot;national carrier&quot;</Em> is somewhat generous. A formerly State-owned
         airline, subsequently privatised and acquired by an international
         airline group headquartered in Madrid, is hardly a national institution
         in the traditional sense, regardless of the amount of green paint

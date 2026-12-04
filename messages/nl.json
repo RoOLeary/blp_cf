@@ -41,6 +41,11 @@
   "work": {
     "heading": "Wat ik doe",
     "moreInfo": "Meer info +",
+    "visit": "Bezoek +",
+    "studio": {
+      "title": "Mobiele app-ontwikkeling",
+      "description": "Mobiele apps en digitale producten bouwen, uitrollen en onderhouden."
+    },
     "projects": {
       "cogar": {
         "title": "Cogar",

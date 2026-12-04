@@ -41,6 +41,11 @@
   "work": {
     "heading": "What I Do",
     "moreInfo": "More Info +",
+    "visit": "Visit +",
+    "studio": {
+      "title": "Mobile App Development",
+      "description": "Build, deploy and maintain mobile applications and digital products."
+    },
     "projects": {
       "cogar": {
         "title": "Cogar",

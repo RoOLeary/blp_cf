@@ -12,6 +12,63 @@ export function H2({ id, children }: { id: string; children: ReactNode }) {
   );
 }
 
+export function H3({ id, children }: { id: string; children: ReactNode }) {
+  return (
+    <h3
+      id={id}
+      className="mt-12 mb-4 scroll-mt-28 text-2xl leading-tight font-bold tracking-tight md:text-3xl"
+    >
+      {children}
+    </h3>
+  );
+}
+
+export function Table({
+  label,
+  head,
+  rows,
+}: {
+  label?: string;
+  head: string[];
+  rows: string[][];
+}) {
+  return (
+    <figure className="my-10 overflow-x-auto border-2 border-black">
+      {label && (
+        <figcaption className="border-b-2 border-black bg-black px-4 py-2 text-xs font-bold tracking-widest text-white uppercase">
+          {label}
+        </figcaption>
+      )}
+      <table className="w-full border-collapse text-left text-base md:text-lg">
+        <thead>
+          <tr className="border-b-2 border-black">
+            {head.map((cell) => (
+              <th
+                key={cell}
+                scope="col"
+                className="px-4 py-3 text-xs font-bold tracking-widest text-red-600 uppercase"
+              >
+                {cell}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((row) => (
+            <tr key={row.join("|")} className="border-b border-black last:border-b-0">
+              {row.map((cell, i) => (
+                <td key={i} className="px-4 py-3">
+                  {cell}
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </figure>
+  );
+}
+
 export function P({ children }: { children: ReactNode }) {
   return <p className="mb-6 text-lg leading-relaxed md:text-xl">{children}</p>;
 }

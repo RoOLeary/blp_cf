@@ -16,6 +16,16 @@ export type Project = {
   link?: { href: string; label: string };
 };
 
+export type WorkLink = {
+  id: string;
+  title: string;
+  description: string;
+  href: string;
+  label: string;
+};
+
+const STUDIO_URL = "https://appstudio.busylittlepixels.com/";
+
 const projectData: {
   id: string;
   year?: string;
@@ -114,13 +124,21 @@ export async function Work() {
     };
   });
 
+  const studio: WorkLink = {
+    id: "studio",
+    title: t("studio.title"),
+    description: t("studio.description"),
+    href: STUDIO_URL,
+    label: t("visit"),
+  };
+
   return (
     <section id="work" className="bg-black px-4 py-20 text-white md:px-8">
       <div className="container mx-auto">
         <h2 className="mb-12 text-6xl font-bold tracking-tighter uppercase">
           {t("heading")}
         </h2>
-        <WorkGrid projects={projects} />
+        <WorkGrid projects={projects} link={studio} />
       </div>
     </section>
   );

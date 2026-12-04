@@ -41,6 +41,11 @@
   "work": {
     "heading": "Cad a dhéanaim",
     "moreInfo": "Tuilleadh eolais +",
+    "visit": "Tabhair cuairt +",
+    "studio": {
+      "title": "Forbairt Aipeanna Móibíleacha",
+      "description": "Aipeanna móibíleacha agus táirgí digiteacha a thógáil, a imscaradh agus a chothabháil."
+    },
     "projects": {
       "cogar": {
         "title": "Cogar",

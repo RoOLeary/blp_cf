@@ -1,4 +1,5 @@
 import { getTranslations } from "next-intl/server";
+import { HeroName } from "@/components/hero-name";
 import Particles from "@/components/particles";
 import { PixelHeart } from "@/components/pixel-heart";
 import { navTransition } from "@/components/page-transition";
@@ -36,6 +37,7 @@ export async function Hero() {
                 />
               </span>
             </h1>
+            <HeroName />
           </div>
 
           <div className="col-span-12 flex flex-col justify-between gap-8 md:col-span-5">

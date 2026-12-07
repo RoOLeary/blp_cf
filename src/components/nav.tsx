@@ -11,7 +11,7 @@ export async function Nav() {
     { href: "/#about", label: t("about") },
     { href: "/journal", label: t("blog") },
     { href: "/#contact", label: t("contact") },
-    { href: "/hire-me", label: t("hireMe") },
+    { href: "/cv-resume", label: t("hireMe") },
   ];
 
   return (

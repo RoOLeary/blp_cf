@@ -3,11 +3,35 @@ import { getTranslations } from "next-intl/server";
 import { navTransition } from "@/components/page-transition";
 import { Link } from "@/i18n/navigation";
 
-const experience = [
-  { id: "cogar", from: "2025", company: "Cogar Technologies" },
-  { id: "blp", from: "2024", company: "Busy Little Pixels" },
+type ExperienceEntry = {
+  id: string;
+  from: string;
+  to?: string;
+  company: string;
+  nested?: ExperienceEntry[];
+};
+
+const experience: ExperienceEntry[] = [
+  {
+    id: "blp",
+    from: "2025",
+    company: "Busy Little Pixels",
+    nested: [{ id: "cogar", from: "2025", company: "Cogar" }],
+  },
+  {
+    id: "findest",
+    from: "Nov 2024",
+    to: "Jul 2026",
+    company: "Findest",
+  },
+  {
+    id: "smallGiants",
+    from: "Mar 2024",
+    to: "Jul 2024",
+    company: "Small Giants",
+  },
   { id: "picnic", from: "2022", to: "2024", company: "Picnic" },
-  { id: "tnw", from: "2017", to: "2022", company: "The Next Web" },
+  { id: "tnw", from: "Nov 2017", to: "Oct 2022", company: "The Next Web" },
   { id: "websummit", from: "2014", to: "2016", company: "Web Summit" },
 ];
 
@@ -75,6 +99,45 @@ const services = ["engineering", "consultancy", "ai"];
 const sectionHeading =
   "mb-12 uppercase text-5xl xl:text-6xl font-bold tracking-tighter print:mb-6 print:text-3xl";
 
+function ExperienceRole({
+  job,
+  present,
+  t,
+  nested = false,
+}: {
+  job: ExperienceEntry;
+  present: string;
+  t: Awaited<ReturnType<typeof getTranslations<"hireMe">>>;
+  nested?: boolean;
+}) {
+  const highlights = ["h1", "h2", "h3"] as const;
+
+  return (
+    <div className={nested ? "mt-8 border-l-2 border-red-600 pl-6 md:pl-8" : undefined}>
+      {nested ? (
+        <p className="mb-2 text-sm tracking-widest text-red-600 uppercase">
+          {job.from} — {job.to ?? present}
+        </p>
+      ) : null}
+      {nested ? (
+        <h4 className="text-xl font-bold">{t(`experience.jobs.${job.id}.role`)}</h4>
+      ) : (
+        <h3 className="text-2xl font-bold">{t(`experience.jobs.${job.id}.role`)}</h3>
+      )}
+      <p className="mb-4 text-neutral-400 print:text-neutral-600">{job.company}</p>
+      <p className="mb-4 max-w-2xl">{t(`experience.jobs.${job.id}.description`)}</p>
+      <ul className="space-y-2">
+        {highlights.map((key) => (
+          <li key={key} className="flex gap-3">
+            <span className="mt-2.5 h-2 w-2 shrink-0 bg-red-600" />
+            {t(`experience.jobs.${job.id}.highlights.${key}`)}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export async function Resume() {
   const t = await getTranslations("hireMe");
   const tSkills = await getTranslations("skills");
@@ -108,15 +171,12 @@ export async function Resume() {
       <section className="container mx-auto px-4 pt-32 pb-20 md:px-8 print:pt-0 print:pb-8">
         <div className="grid grid-cols-12 gap-y-8 md:gap-x-8">
           <div className="@container col-span-12 md:col-span-8">
-            <h1 className="mb-6 text-[clamp(4rem,19cqw,8rem)] leading-none font-bold tracking-tighter uppercase print:text-6xl">
+            <h1 className="mb-8 text-[clamp(4rem,19cqw,8rem)] leading-none font-bold tracking-tighter uppercase print:mb-6 print:text-6xl">
               {t("titleLine1")}
               <br />
               {t("titleLine2")}
             </h1>
-            <p className="mb-8 max-w-xl text-xl">
-              {t("lead")}
-            </p>
-            <div className="flex flex-wrap gap-4 print:hidden">
+            <div className="mb-8 flex flex-wrap gap-4 print:hidden">
               <Link
                 href="/#contact"
                 transitionTypes={navTransition("/#contact")}
@@ -202,23 +262,20 @@ export async function Resume() {
                   {job.from} — {job.to ?? t("experience.present")}
                 </p>
                 <div className="col-span-12 md:col-span-9">
-                  <h3 className="text-2xl font-bold">
-                    {t(`experience.jobs.${job.id}.role`)}
-                  </h3>
-                  <p className="mb-4 text-neutral-400 print:text-neutral-600">
-                    {job.company}
-                  </p>
-                  <p className="mb-4 max-w-2xl">
-                    {t(`experience.jobs.${job.id}.description`)}
-                  </p>
-                  <ul className="space-y-2">
-                    {["h1", "h2", "h3"].map((key) => (
-                      <li key={key} className="flex gap-3">
-                        <span className="mt-2.5 h-2 w-2 shrink-0 bg-red-600" />
-                        {t(`experience.jobs.${job.id}.highlights.${key}`)}
-                      </li>
-                    ))}
-                  </ul>
+                  <ExperienceRole
+                    job={job}
+                    present={t("experience.present")}
+                    t={t}
+                  />
+                  {job.nested?.map((nestedJob) => (
+                    <ExperienceRole
+                      key={nestedJob.id}
+                      job={nestedJob}
+                      present={t("experience.present")}
+                      t={t}
+                      nested
+                    />
+                  ))}
                 </div>
               </li>
             ))}

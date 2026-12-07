@@ -3,7 +3,7 @@ import { outfitBold } from "@/assets/fonts/outfit-bold";
 import { getTranslations } from "next-intl/server";
 import { SITE_NAME } from "@/i18n/metadata";
 
-export const alt = `${SITE_NAME}: Product Engineer & Modern Solutions Architecture`;
+export const alt = `${SITE_NAME}: Product Engineer portfolio`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

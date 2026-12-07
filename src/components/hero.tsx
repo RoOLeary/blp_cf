@@ -49,8 +49,8 @@ export async function Hero() {
               </p>
               <div className="flex flex-wrap gap-4 text-sm tracking-widest uppercase">
                 <Link
-                  href="/hire-me"
-                  transitionTypes={navTransition("/hire-me")}
+                  href="/cv-resume"
+                  transitionTypes={navTransition("/cv-resume")}
                   className="border-2 border-red-600 bg-red-600 px-6 py-3 text-white transition-colors hover:border-white hover:bg-white hover:text-black"
                 >
                   {t("hireMe")}

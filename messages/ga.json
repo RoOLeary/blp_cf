@@ -1,12 +1,12 @@
 {
   "metadata": {
     "home": {
-      "title": "Busy Little Pixels | Innealtóir Táirgí & Ailtireacht Réiteach Comhaimseartha",
-      "description": "Rónán Ó Laoire, Innealtóir Táirgí. Ailtireacht réiteach comhaimseartha, táirgí faoi thiomáint na hintleachta saorga, agus aipeanna soghluaiste agus gréasáin, ó dhearadh go seachadadh."
+      "title": "Rónán Ó Laoire | Innealtóir Táirgí",
+      "description": "Portfóilió pearsanta Rónán Ó Laoire — innealtóir táirge in Amstardam. Obair soghluaiste agus gréasáin roghnaithe, dialann, agus CV."
     },
     "hireMe": {
-      "title": "Fostaigh Mé",
-      "description": "Innealtóireacht táirgí agus ailtireacht réiteach comhaimseartha. Ar fáil do thionscadail chomhairleoireachta, ailtireachta agus forbartha."
+      "title": "CV / Resümé",
+      "description": "Resümé Rónán Ó Laoire — taithí, scileanna agus cúlra. Íoslódáil an PDF nó abair dia duit."
     },
     "privacy": {
       "title": "Polasaí Príobháideachta",
@@ -18,7 +18,7 @@
     },
     "og": {
       "role": "Innealtóir Táirgí",
-      "specialism": "Ailtireacht Réiteach Comhaimseartha"
+      "specialism": "Portfóilió & obair roghnaithe"
     }
   },
   "nav": {
@@ -26,7 +26,7 @@
     "about": "Fúm",
     "blog": "Dialann",
     "contact": "Teagmháil",
-    "hireMe": "Fostaigh Mé",
+    "hireMe": "CV/Resümé",
     "language": "Teanga",
     "openMenu": "Oscail an roghchlár",
     "closeMenu": "Dún an roghchlár",
@@ -34,8 +34,8 @@
     "elsewhere": "In áiteanna eile"
   },
   "hero": {
-    "tagline": "Réitigh nuálacha cruthaithe le paisean, cruinneas...agus blas bheag dhraíochta.",
-    "hireMe": "Fostaigh mé",
+    "tagline": "Innealtóir táirge agus forbróir feidhmchlár, ag cruthú táirgí digiteacha nuálacha le paisean, cruinneas...agus blas bheag dhraíochta.",
+    "hireMe": "CV/Resümé",
     "whatIDo": "Cad a dhéanaim"
   },
   "work": {
@@ -136,8 +136,8 @@
   "about": {
     "heading": "Fúm",
     "photoAlt": "Rónán Ó Laoire",
-    "p1": "Is é an t-innealtóir táirge agus forbróir feidhmchlár Éireannach <link>Rónán Ó Laoire</link> atá taobh thiar de <brand>BusyLittlePixels</brand>. Tá blianta de thaithí phraiticiúil aige ag tógáil táirgí digiteacha nua-aimseartha do ghnólachtaí atá ag iarraidh dul chun cinn.",
-    "p2": "Is é innealtóireacht táirge den chéad ghlúin eile sainréimse Rónáin, le cúlra i bhforbairt gréasáin agus soghluaiste agus i mbainistíocht innealtóireachta, ag soláthar réitigh inscálaithe atá cruthaithe i dtáirgeadh. Tugann Rónán eolas agus dearcadh ceannaire teicniúil, mar aon le scileanna praiticiúla forbróra nua-aimseartha a bhfuil a chumas méadaithe go mór, a chuireann rudaí i gcrích. Sa ré ghníomhaireach, is féidir le duine ar bith cód a ghiniúint. Is é an buntáiste a fhios a bheith agat cad ba cheart a thógáil, agus cad atá réidh le seoladh.",
+    "p1": "Is mise <link>Rónán Ó Laoire</link> (Ronan O'Leary), innealtóir táirge agus forbróir feidhmchlár Éireannach. Lonnaithe in Amstardam, NL. Is trí <brand>BusyLittlePixels</brand> a thugaim blianta de thaithí phraiticiúil ag tógáil táirgí digiteacha nua-aimseartha do ghnólachtaí atá ag iarraidh dul chun cinn.",
+    "p2": "Is é innealtóireacht táirge den chéad ghlúin eile mo shainréimse, le cúlra i bhforbairt gréasáin agus soghluaiste agus i mbainistíocht innealtóireachta, ag soláthar réitigh inscálaithe atá cruthaithe i dtáirgeadh. Tugaim eolas agus dearcadh ceannaire teicniúil, mar aon le scileanna praiticiúla forbróra nua-aimseartha a bhfuil a chumas méadaithe go mór, a chuireann rudaí i gcrích. Sa ré ghníomhaireach, is féidir le duine ar bith cód a ghiniúint. Is é an buntáiste a fhios a bheith agat cad ba cheart a thógáil, agus cad atá réidh le seoladh.",
     "p3": "Gan obair a chaitheamh chuig daoine eile, gan comhairle theoiriciúil. Smaointeoireacht shoiléir, cinntí teicniúla stuama agus réitigh ardchaighdeáin mar thaca leo."
   },
   "skills": {
@@ -173,7 +173,7 @@
   },
   "contact": {
     "heading": "Teagmháil",
-    "lead": "Suim agat oibriú le chéile? Labhraímis faoi do thionscadal.",
+    "lead": "Ceist agat, nó díreach ag iarraidh dia duit a rá? Ba bhreá liom cloisteáil uait.",
     "email": "Ríomhphost",
     "phone": "Fón",
     "location": "Suíomh",
@@ -216,22 +216,21 @@
     "getInTouch": "Déan teagmháil"
   },
   "hireMe": {
-    "titleLine1": "Fostaigh",
-    "titleLine2": "Mé",
-    "lead": "Cabhraím le foirne dul ó smaoineamh go seoladh, agus leanúint ag fás ina dhiaidh sin.",
+    "titleLine1": "CV/",
+    "titleLine2": "Resümé",
     "photoAlt": "Rónán Ó Laoire",
     "facts": {
       "basedIn": "Lonnaithe in",
       "basedInValue": "Amstardam, NL",
       "availability": "Infhaighteacht",
-      "availabilityValue": "Ar fáil do thionscadail",
+      "availabilityValue": "Ar fáil",
       "engagement": "Socrú oibre",
       "engagementValue": "Tionscadal, páirtaimseartha nó lánaimseartha",
       "timezone": "Crios ama"
     },
     "intro": {
       "p1": "Móra duit, is mise Rónán, Innealtóir Táirge agus ceannaire teicniúil le breis is 16 bliana de thaithí sa tionscal. Trí Busy Little Pixels, cuirim saineolas innealtóireachta praiticiúil agus ceannaireacht theicniúil ar fáil, a múnlaíodh trí obair le heagraíochtaí ar nós Web Summit, Picnic Technologies agus The Next Web.",
-      "p2": "Tá paisean agam do theicneolaíocht fhiúntach a thógáil, ag cur smaointeoireacht straitéiseach agus cur i bhfeidhm praiticiúil le chéile chun smaointe uaillmhianacha a iompú ina dtáirgí digiteacha láidre, inscálaithe. Is mise freisin a chruthaigh Cogar, tionscadal a thugann le chéile dhá phaisean atá agam ar feadh mo shaoil, an teicneolaíocht agus an Ghaeilge, agus a chuireann le hathbheochan na Gaeilge mar theanga bheo, bhríomhar do chách.",
+      "p2": "Tá paisean agam do theicneolaíocht fhiúntach a thógáil, ag cur smaointeoireacht straitéiseach agus cur i bhfeidhm praiticiúil le chéile chun smaointe uaillmhianacha a iompú ina dtáirgí digiteacha láidre, inscálaithe.",
       "origin": "Ó Bhaile Átha Cliath ó dhúchas, lonnaithe in Amstardam anois.",
       "languagesLabel": "Teangacha:",
       "languagesValue": "Gaeilge agus Béarla."
@@ -242,20 +241,38 @@
       "jobs": {
         "cogar": {
           "role": "Bunaitheoir & Forbróir",
-          "description": "Comhairleoireacht a sholáthraíonn dearadh agus forbairt aipeanna soghluaiste don todhchaí, ó straitéis táirge go seoladh agus fás.",
+          "description": "Líonra sóisialta neamhspleách trí Ghaeilge ar iOS agus Android — ailtireacht táirge, innealtóireacht agus oibríochtaí laethúla ó thús go deireadh.",
           "highlights": {
-            "h1": "Aipeanna dúchasacha agus trasardáin seolta do ghnólachtaí nuathionscanta agus do bhrandaí seanbhunaithe",
-            "h2": "Ceardlanna fionnachtana, ailtireacht theicniúil agus pleanáil seachadta á stiúradh",
-            "h3": "Foirne beaga, sinsearacha, dírithe ar tháirgí tógtha agus faoi mheantóireacht"
+            "h1": "5,100+ úsáideoir cláraithe; fothaí, próifílí, teachtaireachtaí, grúpaí, imeachtaí agus modhnóireacht i bhfeidhm",
+            "h2": "React Native, Expo, TypeScript, Supabase, Postgres agus Cloudflare",
+            "h3": "Eisiúintí App Store agus Play, anailísíocht, slándáil agus cothabháil leanúnach"
           }
         },
         "blp": {
           "role": "Bunaitheoir",
-          "description": "Bunaitheoir/Forbróir ag BusyLittlePixels — comhlacht teicneolaíochta a bhfuil a shúil ar an todhchaí, a dhíríonn ar fhorbairt ardán agus bogearraí den chéad ghlúin eile. Cuirimid saineolas domhain teicniúil agus smaointeoireacht nuálach le chéile chun réitigh cheannródaíocha a sheachadadh a spreagann fás gnó. Cuimsíonn ár seirbhísí straitéis táirge agus forbairt lánchruachta, feidhmchláir shoghluaiste agus dearadh ailtireachta inscálaithe.",
+          "description": "Stiúideo innealtóireachta táirgí: táirgí soghluaiste agus gréasáin, ailtireacht agus ceannaireacht theicniúil do chliaint agus do thionscadail inmheánacha.",
           "highlights": {
-            "h1": "Aipeanna dúchasacha agus trasardáin seolta do ghnólachtaí nuathionscanta agus do bhrandaí seanbhunaithe",
-            "h2": "Ceardlanna fionnachtana, ailtireacht theicniúil agus pleanáil seachadta á stiúradh",
-            "h3": "Foirne beaga, sinsearacha, dírithe ar tháirgí tógtha agus faoi mheantóireacht"
+            "h1": "Seachadadh lánchruachta ó fhionnachtain go App Store, Play agus oibríochtaí táirge",
+            "h2": "Athbhreithnithe ailtireachta, treochláir agus innealtóireacht phraiticiúil do ghnólachtaí nuathionscanta agus foirne seanbhunaithe",
+            "h3": "Cruach nua-aimseartha: TypeScript, React Native, Next.js, Supabase agus bonneagar imeallbhanda"
+          }
+        },
+        "findest": {
+          "role": "Innealtóir Sinsearach",
+          "description": "Innealtóir sinsearach ar ardán taighde agus fionnachtana faoi thiomáint AI in Amstardam, ag obair ar chruach an fheidhmchláir, ar fhorbairt táirge agus ar chur i bhfeidhm white-label do chliaint.",
+          "highlights": {
+            "h1": "Ról lárnach ag nuachóiriú chruach an fheidhmchláir, ag feabhsú ailtireacht tosaigh, inchothaitheacht agus inscálaitheacht",
+            "h2": "Cabhraíodh le dea-chleachtais innealtóireachta a leabú, ag feabhsú cáilíocht cóid, sreafaí oibre agus caighdeáin theicniúla",
+            "h3": "Cuireadh le forbairt táirge croí agus le cur i bhfeidhm white-label atá os comhair cliant"
+          }
+        },
+        "smallGiants": {
+          "role": "Forbróir Sinsearach / Ceannaire Teicniúil",
+          "description": "Ceannaire teicniúil i gcomhlacht teicneolaíochta margaíochta ar luas tapa in Utrecht, ag stiúradh na foirne innealtóireachta ar uirlisí saincheaptha cuardaigh poist agus earcaíochta.",
+          "highlights": {
+            "h1": "Foireann innealtóireachta á stiúradh ag seachadadh táirgí cuardaigh poist agus earcaíochta",
+            "h2": "Uirlisí saincheaptha tógtha le Next.js agus MongoDB, Shopify gan cheann, Framer, agus forbairt suímh shaincheaptha ar ardáin éagsúla do chliaint",
+            "h3": "Treo teicniúil socraithe agus seachadadh faoi úinéireacht trí ghealltanas gearr, ardluaile"
           }
         },
         "picnic": {
@@ -268,8 +285,8 @@
           }
         },
         "tnw": {
-          "role": "CTO / Bainisteoir Innealtóireachta / Príomhfhorbróir",
-          "description": "Comhairleoireacht a sholáthraíonn dearadh agus forbairt aipeanna soghluaiste don todhchaí, ó straitéis táirge go seoladh agus fás.",
+          "role": "Forbróir Tosaigh, Bainisteoir Innealtóireachta & CTO",
+          "description": "Cúig bliana in Amstardam, ó fhorbróir tosaigh go bainisteoir innealtóireachta agus CTO ar fud gnólachtaí meán, imeachtaí agus táirge TNW.",
           "highlights": {
             "h1": "Straitéis teicneolaíochta agus innealtóireacht á stiúradh ar fud ghnólachtaí Media, Events, Programs agus Spaces TNW. Freagrach as treo teicniúil, ceannaireacht innealtóireachta, forbairt ardán agus seachadadh táirgí digiteacha agus bonneagair inscálaithe.",
             "h2": "Innealtóireacht tosaigh, caighdeáin forbartha agus seachadadh teicniúil á stiúradh ar fud ardáin meán, margaíochta agus imeachtaí TNW. Maoirseacht ar ailtireacht gréasáin, forbairt ardán, meantóireacht foirne agus treochláir táirge, le fócas ar eispéiris dhigiteacha inscálaithe, éifeachtúla agus inchothaithe.",

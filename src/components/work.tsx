@@ -27,20 +27,6 @@ const projectData: {
   href?: string;
 }[] = [
   {
-    id: "cogar",
-    year: "2025/26",
-    stack: ["React Native", "Expo", "TypeScript", "Supabase"],
-    href: "https://cogar.ie",
-    images: [
-      { key: "logo", src: "/cogar-logo.png" },
-      { key: "feed", src: "/CogarIMG_6935.PNG", fit: "contain" },
-      { key: "profile", src: "/CogarIMG_6937.PNG", fit: "contain" },
-      { key: "compose", src: "/CogarIMG-8.PNG", fit: "contain" },
-      { key: "onboarding", src: "/CogarIMG-1-1-1.PNG", fit: "contain" },
-    ],
-  },
-  // Draft copy: edit before launch.
-  {
     id: "engineering",
     stack: [
       "React Native",
@@ -68,7 +54,6 @@ const projectData: {
       },
     ],
   },
-  // Draft copy: edit before launch.
   {
     id: "consultancy",
     stack: ["architecture", "performance", "ci", "security", "roadmap"],
@@ -87,6 +72,19 @@ const projectData: {
       "Google Play",
     ],
     images: [{ key: "whiteboard", src: "/whiteboard.jpg" }],
+  },
+  {
+    id: "cogar",
+    year: "2025/26",
+    stack: ["React Native", "Expo", "TypeScript", "Supabase"],
+    href: "https://cogar.ie",
+    images: [
+      { key: "logo", src: "/cogar-logo.png" },
+      { key: "feed", src: "/CogarIMG_6935.PNG", fit: "contain" },
+      { key: "profile", src: "/CogarIMG_6937.PNG", fit: "contain" },
+      { key: "compose", src: "/CogarIMG-8.PNG", fit: "contain" },
+      { key: "onboarding", src: "/CogarIMG-1-1-1.PNG", fit: "contain" },
+    ],
   },
 ];
 

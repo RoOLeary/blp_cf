@@ -8,7 +8,7 @@ const directional = {
 };
 
 export function navTransition(href: string) {
-  return href.startsWith("/hire-me") || href.startsWith("/journal")
+  return href.startsWith("/cv-resume") || href.startsWith("/journal")
     ? ["nav-forward"]
     : ["nav-back"];
 }

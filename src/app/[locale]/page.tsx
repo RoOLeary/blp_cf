@@ -27,30 +27,43 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
   const { locale } = await params;
   setRequestLocale(locale as Locale);
 
+  const pageUrl = localizedUrl(locale as Locale, "/");
+  const personId = `${SITE_URL}/#person`;
+
   const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "@id": `${SITE_URL}/#business`,
-    name: SITE_NAME,
-    url: localizedUrl(locale as Locale, "/"),
-    image: `${SITE_URL}/me.jpg`,
-    email: "ronan@busylittlepixels.com",
-    telephone: "+31618066136",
-    identifier: { "@type": "PropertyValue", propertyID: "KVK", value: "96955260" },
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Amsterdam",
-      addressCountry: "NL",
-    },
-    founder: {
-      "@type": "Person",
-      name: "Rónán Ó Laoire",
-      alternateName: "Ronan O'Leary",
-      jobTitle: "Software Developer & Technical Lead",
-      knowsLanguage: ["ga", "en"],
-      sameAs: socials.map((social) => social.href),
-    },
-    sameAs: socials.map((social) => social.href),
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": personId,
+        name: "Rónán Ó Laoire",
+        alternateName: "Ronan O'Leary",
+        jobTitle: "Product Engineer",
+        url: pageUrl,
+        image: `${SITE_URL}/me.jpg`,
+        email: "ronan@busylittlepixels.com",
+        telephone: "+31618066136",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Amsterdam",
+          addressCountry: "NL",
+        },
+        knowsLanguage: ["ga", "en"],
+        sameAs: socials.map((social) => social.href),
+        worksFor: {
+          "@type": "Organization",
+          name: SITE_NAME,
+          url: SITE_URL,
+        },
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        name: SITE_NAME,
+        url: pageUrl,
+        author: { "@id": personId },
+      },
+    ],
   };
 
   return (

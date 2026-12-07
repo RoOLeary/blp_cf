@@ -9,16 +9,18 @@ import { pageMetadata } from "@/i18n/metadata";
 
 export async function generateMetadata({
   params,
-}: PageProps<"/[locale]/hire-me">): Promise<Metadata> {
+}: PageProps<"/[locale]/cv-resume">): Promise<Metadata> {
   const { locale } = await params;
   return pageMetadata({
     locale: locale as Locale,
-    href: "/hire-me",
+    href: "/cv-resume",
     page: "hireMe",
   });
 }
 
-export default async function HireMe({ params }: PageProps<"/[locale]/hire-me">) {
+export default async function CvResumePage({
+  params,
+}: PageProps<"/[locale]/cv-resume">) {
   const { locale } = await params;
   setRequestLocale(locale as Locale);
 

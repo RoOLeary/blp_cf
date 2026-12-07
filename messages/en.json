@@ -1,12 +1,12 @@
 {
   "metadata": {
     "home": {
-      "title": "Busy Little Pixels | Product Engineer & Modern Solutions Architecture",
-      "description": "Rónán Ó Laoire, Product Engineer. Modern solutions architecture, AI-driven products and mobile and web apps, designed and delivered end to end."
+      "title": "Rónán Ó Laoire | Product Engineer",
+      "description": "Personal portfolio of Rónán Ó Laoire — product engineer based in Amsterdam. Selected mobile and web work, journal, and CV."
     },
     "hireMe": {
-      "title": "Hire Me",
-      "description": "Product engineering and modern solutions architecture. Available for consultancy, architecture and development projects."
+      "title": "CV / Resume",
+      "description": "Résumé of Rónán Ó Laoire — experience, skills and background. Download the PDF or say hello."
     },
     "privacy": {
       "title": "Privacy Policy",
@@ -18,7 +18,7 @@
     },
     "og": {
       "role": "Product Engineer",
-      "specialism": "Modern Solutions Architecture"
+      "specialism": "Portfolio & selected work"
     }
   },
   "nav": {
@@ -26,7 +26,7 @@
     "about": "About Me",
     "blog": "Journal",
     "contact": "Contact",
-    "hireMe": "Hire Me",
+    "hireMe": "CV/Resume",
     "language": "Language",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
@@ -34,8 +34,8 @@
     "elsewhere": "Elsewhere"
   },
   "hero": {
-    "tagline": "Engineering innovative solutions with passion, precision...and a (busy) little touch of magic.",
-    "hireMe": "Hire me",
+    "tagline": "Product Engineer and App Developer, creating innovative digital products with passion, precision...and a (busy) little touch of magic.",
+    "hireMe": "CV/Resume",
     "whatIDo": "What I do"
   },
   "work": {
@@ -137,8 +137,8 @@
   "about": {
     "heading": "About Me",
     "photoAlt": "Rónán Ó Laoire",
-    "p1": "<brand>Busy Little Pixels</brand> is Irish Product Engineer and App Developer <link>Rónán Ó Laoire</link>. (Ronan O'Leary) Bringing years of hands-on experience building modern digital products to businesses that want to move forward.",
-    "p2": "Ronan specialises in next-generation Product Engineering, coming from a background in web and mobile development and engineering management, delivering scalable solutions proven in production. Rónán offers the know-how and perspective of a tech lead, with the practical skills of a modern, force-multiplied developer who gets things done. In the agentic era, anyone can generate code. The edge is knowing what to build, and what's ready to ship.",
+    "p1": "I'm <link>Rónán Ó Laoire</link> (Ronan O'Leary), an Irish Product Engineer and App Developer. Based in Amsterdam, NL. Through <brand>Busy Little Pixels</brand>, I bring years of hands-on experience building modern digital products to businesses that want to move forward.",
+    "p2": "I specialise in next-generation Product Engineering, coming from a background in web and mobile development and engineering management, delivering scalable solutions proven in production. I bring the know-how and perspective of a tech lead, with the practical skills of a modern, force-multiplied developer who gets things done. In the agentic era, anyone can generate code. The edge is knowing what to build, and what's ready to ship.",
     "p3": "No hand-offs, no theoretical advice. Just clear thinking, sound technical decisions and quality solutions to back them up."
   },
   "skills": {
@@ -174,7 +174,7 @@
   },
   "contact": {
     "heading": "Contact",
-    "lead": "Interested in working together? Let's discuss your project.",
+    "lead": "Have a question, or just want to say hello? I'd love to hear from you.",
     "email": "Email",
     "phone": "Phone",
     "location": "Location",
@@ -217,22 +217,21 @@
     "getInTouch": "Get in Touch"
   },
   "hireMe": {
-    "titleLine1": "Hire",
-    "titleLine2": "Me",
-    "lead": "I help teams go from idea to launch, and keep growing after.",
+    "titleLine1": "CV/",
+    "titleLine2": "Resume",
     "photoAlt": "Rónán Ó Laoire",
     "facts": {
       "basedIn": "Based in",
       "basedInValue": "Amsterdam, NL",
       "availability": "Availability",
-      "availabilityValue": "Open to projects",
+      "availabilityValue": "Available",
       "engagement": "Engagement",
       "engagementValue": "Project, part-time or full-time",
       "timezone": "Timezone"
     },
     "intro": {
       "p1": "Hi, I'm Rónán, a Product Engineer and technical lead with over 16 years of industry experience. Through Busy Little Pixels, I bring hands-on engineering expertise and technical leadership shaped by working with organisations including Web Summit, Picnic Technologies and The Next Web.",
-      "p2": "I'm passionate about building meaningful technology, combining strategic thinking with practical execution to turn ambitious ideas into robust, scalable digital products. I'm also the creator of Cogar, a project that brings together two lifelong passions, technology and the Irish language, and contributes to the revival of Irish as a thriving, living language for everyone.",
+      "p2": "I'm passionate about building meaningful technology, combining strategic thinking with practical execution to turn ambitious ideas into robust, scalable digital products.",
       "origin": "Originally from Dublin, Ireland, now based in Amsterdam.",
       "languagesLabel": "Languages:",
       "languagesValue": "Irish and English."
@@ -243,20 +242,38 @@
       "jobs": {
         "cogar": {
           "role": "Founder & Developer",
-          "description": "Consultancy delivering future-facing mobile app design and development, from product strategy through launch and growth.",
+          "description": "Independent Irish-language social network on iOS and Android — product architecture, engineering, and day-to-day operations end to end.",
           "highlights": {
-            "h1": "Shipped native and cross-platform apps for startups and established brands",
-            "h2": "Led discovery workshops, technical architecture and delivery planning",
-            "h3": "Built and mentored small, senior, product-focused teams"
+            "h1": "5,100+ registered users; feeds, profiles, messaging, groups, events, and moderation in production",
+            "h2": "React Native, Expo, TypeScript, Supabase, Postgres, and Cloudflare",
+            "h3": "App Store and Play releases, analytics, security, and ongoing maintenance"
           }
         },
         "blp": {
           "role": "Founder",
-          "description": "Founder/Developer at BusyLittlePixels - a future-facing technology company, specializing in next-generation platform and software development. We combine deep technical expertise with innovative thinking to deliver cutting-edge solutions that drive business growth. Our comprehensive services span product strategy and full-stack development, mobile applications, and scalable architecture design.",
+          "description": "Product engineering studio: mobile and web products, architecture, and technical leadership for clients and in-house ventures.",
           "highlights": {
-            "h1": "Shipped native and cross-platform apps for startups and established brands",
-            "h2": "Led discovery workshops, technical architecture and delivery planning",
-            "h3": "Built and mentored small, senior, product-focused teams"
+            "h1": "Full-stack delivery from discovery through App Store, Play, and production operations",
+            "h2": "Architecture reviews, roadmaps, and hands-on engineering for startups and established teams",
+            "h3": "Modern stack: TypeScript, React Native, Next.js, Supabase, and edge infrastructure"
+          }
+        },
+        "findest": {
+          "role": "Senior Engineer",
+          "description": "Senior engineer on an AI-powered research and discovery platform in Amsterdam, working across the application stack, product development and white-label client implementations.",
+          "highlights": {
+            "h1": "Played an instrumental role in modernising the application stack, improving frontend architecture, maintainability and scalability",
+            "h2": "Helped embed engineering best practices, improving code quality, workflows and technical standards",
+            "h3": "Contributed to core product development and client-facing white-label implementations"
+          }
+        },
+        "smallGiants": {
+          "role": "Senior Developer / Tech Lead",
+          "description": "Technical lead within a fast-paced marketing technology company in Utrecht, leading the engineering team on bespoke job search and recruitment tooling.",
+          "highlights": {
+            "h1": "Led the engineering team delivering job search and recruitment products",
+            "h2": "Built bespoke tooling with Next.js and MongoDB, headless Shopify, Framer, and custom site development across varied client platforms",
+            "h3": "Set technical direction and owned delivery through a short, high-tempo engagement"
           }
         },
         "picnic": {
@@ -269,8 +286,8 @@
           }
         },
         "tnw": {
-          "role": "CTO / Engineering Manager / Lead Developer",
-          "description": "Consultancy delivering future-facing mobile app design and development, from product strategy through launch and growth.",
+          "role": "Frontend Developer, Engineering Manager & CTO",
+          "description": "Five years in Amsterdam, progressing from frontend developer through engineering manager to CTO across TNW's media, events and product businesses.",
           "highlights": {
             "h1": "Led technology strategy and engineering across TNW's Media, Events, Programs and Spaces businesses. Responsible for technical direction, engineering leadership, platform development and the delivery of scalable digital products and infrastructure.",
             "h2": "Led frontend engineering, development standards and technical delivery across TNW's media, marketing and event platforms. Oversaw web architecture, platform development, team mentoring and product roadmaps, with a focus on scalable, performant and maintainable digital experiences.",

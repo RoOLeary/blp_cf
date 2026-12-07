@@ -88,7 +88,7 @@ src/
     [locale]/                 Every page lives under the locale segment
       layout.tsx              <html>, fonts, site-wide metadata, intl provider
       page.tsx                Home + JSON-LD (ProfessionalService)
-      hire-me/                CV / services page
+      cv-resume/              CV / resume page
       privacy-policy/
       opengraph-image.tsx     Generated 1200×630 share image per locale
     apple-icon.tsx            Generated 180×180 icon
@@ -118,7 +118,7 @@ wrangler.jsonc                Worker name, bindings, compatibility flags
 | `ga`   | `/ga/...`   |
 | `nl`   | `/nl/...`   |
 
-`localePrefix: "as-needed"`, so English never has a prefix. `/en/hire-me` redirects to `/hire-me`. The language switcher sets a `NEXT_LOCALE` cookie that next-intl uses for redirects.
+`localePrefix: "as-needed"`, so English never has a prefix. `/en/cv-resume` redirects to `/cv-resume`. The language switcher sets a `NEXT_LOCALE` cookie that next-intl uses for redirects.
 
 **Adding copy:** add the key to all three `messages/*.json` files, then use `getTranslations("ns")` in server components or `useTranslations("ns")` in client components. For inline markup (bold, links), use `t.rich("key", { b: (c) => <b>{c}</b> })` with `<b>…</b>` in the message.
 

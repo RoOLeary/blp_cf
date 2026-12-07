@@ -70,6 +70,20 @@ export function ProjectSheet({ ref, projects, index, onIndexChange }: Props) {
           </h2>
           <p className="mb-10 max-w-xl text-xl">{project.description}</p>
 
+          {project.showcase && (
+            <div className="mb-10 border-t-2 border-black pt-6">
+              <p className="mb-3 text-sm font-bold tracking-widest text-red-600 uppercase">
+                {t("showcase")}
+              </p>
+              <p className="text-4xl font-bold tracking-tighter md:text-5xl">
+                {project.showcase.name}
+              </p>
+              <p className="mt-2 max-w-xl text-lg text-black/70">
+                {project.showcase.tagline}
+              </p>
+            </div>
+          )}
+
           <ProjectCarousel images={project.images} />
 
           <div className="mt-12 grid grid-cols-1 gap-y-10">

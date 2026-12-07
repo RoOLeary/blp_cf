@@ -41,24 +41,23 @@
   "work": {
     "heading": "Cad a dhéanaim",
     "moreInfo": "Tuilleadh eolais +",
-    "visit": "Tabhair cuairt +",
-    "studio": {
-      "title": "Forbairt Aipeanna Móibíleacha",
-      "description": "Aipeanna móibíleacha agus táirgí digiteacha a thógáil, a imscaradh agus a chothabháil."
-    },
     "projects": {
       "cogar": {
-        "title": "Cogar",
-        "description": "Ardán sóisialta. Trí Ghaeilge. Bí Linn",
-        "role": "Coincheap, dearadh, forbairt, bainistíocht",
+        "title": "Forbairt Aipeanna Móibíleacha",
+        "description": "Aipeanna móibíleacha agus táirgí digiteacha a thógáil, a imscaradh agus a chothabháil.",
+        "role": "Tógáil, imscaradh agus cothabháil",
         "linkLabel": "Tabhair cuairt ar cogar.ie",
+        "showcase": {
+          "name": "Cogar",
+          "tagline": "Ardán sóisialta. Trí Ghaeilge. Bí Linn"
+        },
         "summary": {
-          "p1": "Is líonra sóisialta neamhspleách é Cogar atá bunaithe ar an nGaeilge, deartha chun go mbeadh úsáid na Gaeilge ar líne ina gnáthrud laethúil.",
-          "p2": "Thosaigh Cogar mar thionscadal pearsanta, agus tá sé anois ina ardán sóisialta lánfheidhmiúil le breis is 5,100 úsáideoir cláraithe, ar fáil ar iOS agus ar Android.",
-          "p3": "Mar bhunaitheoir agus an t-aon fhorbróir, thug mé Cogar ón gcoincheap tosaigh trí dhearadh táirge, innealtóireacht agus imscaradh go dtí an oibriú leanúnach. Tá mé freagrach as an saolré teicniúil ar fad, lena n-áirítear ailtireacht an táirge, dearadh UX/UI, forbairt mhóibíleach agus chúlchórais, bonneagar, slándáil, córais mhodhnóireachta, anailísíocht agus cothabháil.",
-          "p4": "Bhunaigh mé Cogar Teicneolaíochta Ltd freisin, an comhlacht Éireannach taobh thiar den ardán, agus bainistím go neamhspleách é. Síneann sé sin mo chuid freagrachtaí thar an innealtóireacht isteach i straitéis ghnó, forbairt tráchtála, fógraíocht, comhpháirtíochtaí, comhlíonadh rialála agus oibríochtaí laethúla an chomhlachta.",
-          "p5": "Tógtha go príomha le React Native, Expo, TypeScript, Supabase agus Cloudflare, cuimsíonn Cogar fothaí sóisialta, próifílí úsáideoirí agus eagraíochtaí, teachtaireachtaí príobháideacha, grúpaí, imeachtaí, fógraí, meáin, modhnóireacht ábhair agus ardán fógraíochta comhtháite.",
-          "p6": "Is cás-staidéar praiticiúil é Cogar ar úinéireacht táirge ó thús go deireadh agus ar innealtóireacht faoi stiúir bunaitheora. Léiríonn sé mo chumas táirge casta a cheapadh agus a ailtiriú, cinntí teicniúla agus tráchtála a dhéanamh, bogearraí réidh don táirgeadh a sholáthar, agus ardán beo a fhreastalaíonn ar na mílte úsáideoir a oibriú agus a fhorbairt go neamhspleách. Is aip nua-aimseartha í, déanta le seancheird. Scríobhaim an cód mé féin. Ní úsáidtear AI sa tionscadal seo. Is anseo a ligim don dúil cód a scríobh."
+          "p1": "Tugaim táirgí móibíleacha ón gcoincheap go dtí an App Store agus Google Play, agus coinním iad ag feidhmiú sa táirgeadh: fionnachtain táirge, ailtireacht theicniúil, innealtóireacht, bainistíocht eisiúna, bonneagar agus cothabháil leanúnach.",
+          "p2": "Tá an chruach nua-aimseartha agus dúnta: React Native agus Expo, TypeScript ó cheann ceann, Supabase agus Postgres taobh thiar den aip, Cloudflare ag an imeall, agus CI/CD le EAS le haghaidh tógálacha agus uasdátú thar an aer. Is féidir leis an gcomhpháirtí céanna a thógann an táirge é a imscaradh agus a chothabháil.",
+          "p3": "Is taispeántas beo é Cogar ar an obair sin. Is líonra sóisialta neamhspleách é atá bunaithe ar an nGaeilge, le breis is 5,100 úsáideoir cláraithe ar iOS agus ar Android.",
+          "p4": "Mar bhunaitheoir agus an t-aon fhorbróir, is liomsa an saolré iomlán: ailtireacht táirge, UX/UI, innealtóireacht mhóibíleach agus chúlchórais, slándáil, modhnóireacht, anailísíocht, eisiúintí App Store agus Play, agus oibríochtaí laethúla trí Cogar Teicneolaíochta Ltd.",
+          "p5": "Tógtha le React Native, Expo, TypeScript, Supabase agus Cloudflare, tá fothaí sóisialta, próifílí, teachtaireachtaí, grúpaí, imeachtaí, fógraí, meáin, modhnóireacht agus ardán fógraíochta comhtháite ann.",
+          "p6": "Úinéireacht táirge ó thús go deireadh i gcleachtas: aip chasta seolta ag na mílte duine, cothabháilte sa táirgeadh, agus innealtóireacht le seancheird. Scríobhaim an cód seo mé féin."
         },
         "images": {
           "logo": "Lógó Cogar",
@@ -118,6 +117,7 @@
   },
   "projectSheet": {
     "counter": "Tionscadal {current} / {total}",
+    "showcase": "Taispeántas",
     "close": "Dún an tionscadal",
     "year": "Bliain",
     "role": "Ról",

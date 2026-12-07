@@ -41,24 +41,23 @@
   "work": {
     "heading": "Wat ik doe",
     "moreInfo": "Meer info +",
-    "visit": "Bezoek +",
-    "studio": {
-      "title": "Mobiele app-ontwikkeling",
-      "description": "Mobiele apps en digitale producten bouwen, uitrollen en onderhouden."
-    },
     "projects": {
       "cogar": {
-        "title": "Cogar",
-        "description": "Social media. Trí Ghaeilge.",
-        "role": "Concept, ontwerp, ontwikkeling, management",
+        "title": "Mobiele app-ontwikkeling",
+        "description": "Mobiele apps en digitale producten bouwen, uitrollen en onderhouden.",
+        "role": "Bouwen, uitrollen en onderhouden",
         "linkLabel": "Bezoek cogar.ie",
+        "showcase": {
+          "name": "Cogar",
+          "tagline": "Social media. Trí Ghaeilge."
+        },
         "summary": {
-          "p1": "Cogar is een onafhankelijk sociaal netwerk rond de Ierse taal, ontworpen om het gebruik van het Iers online tot een normale, alledaagse ervaring te maken.",
-          "p2": "Cogar begon als persoonlijk project en is uitgegroeid tot een volledig functionerend sociaal platform met meer dan 5.100 geregistreerde gebruikers, beschikbaar op iOS en Android.",
-          "p3": "Als oprichter en enige ontwikkelaar heb ik Cogar van het eerste concept via productontwerp, engineering en deployment tot de dagelijkse operatie gebracht. Ik ben verantwoordelijk voor de volledige technische levenscyclus, waaronder productarchitectuur, UX/UI-design, mobiele en backendontwikkeling, infrastructuur, beveiliging, moderatiesystemen, analytics en onderhoud.",
-          "p4": "Daarnaast heb ik Cogar Teicneolaíochta Ltd opgericht, het Ierse bedrijf achter het platform, dat ik zelfstandig leid. Daarmee reiken mijn verantwoordelijkheden verder dan engineering, tot bedrijfsstrategie, commerciële ontwikkeling, advertenties, partnerschappen, naleving van regelgeving en de dagelijkse bedrijfsvoering.",
-          "p5": "Cogar is voornamelijk gebouwd met React Native, Expo, TypeScript, Supabase en Cloudflare en omvat sociale feeds, gebruikers- en organisatieprofielen, privéberichten, groepen, evenementen, notificaties, media, contentmoderatie en een geïntegreerd advertentieplatform.",
-          "p6": "Cogar is een praktijkvoorbeeld van end-to-end producteigenaarschap en engineering onder leiding van de oprichter. Het laat zien dat ik een complex product kan bedenken en ontwerpen, technische en commerciële beslissingen kan nemen, productierijpe software kan opleveren en een live platform met duizenden gebruikers zelfstandig kan beheren en doorontwikkelen. Het is een moderne app, gemaakt met ouderwets vakmanschap. Ik schrijf de code zelf. In dit project wordt geen AI gebruikt. Dit is waar ik de drang om zelf te coderen kwijt kan."
+          "p1": "Ik breng mobiele producten van concept tot App Store en Google Play, en houd ze in productie draaiend: product discovery, technische architectuur, engineering, releasemanagement, infrastructuur en doorlopend onderhoud.",
+          "p2": "De stack is modern en doordacht: React Native en Expo, TypeScript van begin tot eind, Supabase en Postgres achter de app, Cloudflare aan de edge, en CI/CD met EAS voor builds en over-the-air updates. Dezelfde partner die het product bouwt kan het uitrollen en onderhouden.",
+          "p3": "Cogar is een live voorbeeld van dat werk. Het is een onafhankelijk sociaal netwerk rond de Ierse taal, met meer dan 5.100 geregistreerde gebruikers op iOS en Android.",
+          "p4": "Als oprichter en enige ontwikkelaar neem ik de volledige levenscyclus voor mijn rekening: productarchitectuur, UX/UI, mobiele en backend-engineering, beveiliging, moderatie, analytics, App Store- en Play-releases en de dagelijkse operatie via Cogar Teicneolaíochta Ltd.",
+          "p5": "Gebouwd met React Native, Expo, TypeScript, Supabase en Cloudflare, met sociale feeds, profielen, berichten, groepen, evenementen, notificaties, media, moderatie en een geïntegreerd advertentieplatform.",
+          "p6": "End-to-end producteigenaarschap in de praktijk: een complexe app die bij duizenden mensen leeft, in productie wordt onderhouden en met ouderwets vakmanschap is gebouwd. Deze code schrijf ik zelf."
         },
         "images": {
           "logo": "Cogar-logo",
@@ -118,6 +117,7 @@
   },
   "projectSheet": {
     "counter": "Project {current} / {total}",
+    "showcase": "Voorbeeld",
     "close": "Project sluiten",
     "year": "Jaar",
     "role": "Rol",

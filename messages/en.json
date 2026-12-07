@@ -41,25 +41,24 @@
   "work": {
     "heading": "What I Do",
     "moreInfo": "More Info +",
-    "visit": "Visit +",
-    "studio": {
-      "title": "Mobile App Development",
-      "description": "Build, deploy and maintain mobile applications and digital products."
-    },
     "projects": {
       "cogar": {
-        "title": "Cogar",
-        "description": "Social media. Trí Ghaeilge.",
+        "title": "Mobile App Development",
+        "description": "Build, deploy and maintain mobile applications and digital products.",
         "year": "2025 — Present",
-        "role": "Concept, Design, Development, Management",
+        "role": "Build, deploy and maintain",
         "linkLabel": "Visit cogar.ie",
+        "showcase": {
+          "name": "Cogar",
+          "tagline": "Social media. Trí Ghaeilge."
+        },
         "summary": {
-          "p1": "Cogar is an independent social networking platform built around the Irish language, designed to make using Irish online a normal, everyday experience.",
-          "p2": "Conceived as a personal project, Cogar has grown into a fully functioning social platform with over 5,100 registered users, available on both iOS and Android.",
-          "p3": "As the founder and sole developer, I have taken Cogar from initial concept through product design, engineering, deployment and ongoing operation. I am responsible for the entire technical lifecycle, including product architecture, UX/UI design, mobile and backend development, infrastructure, security, moderation systems, analytics and maintenance.",
-          "p4": "I also founded and independently manage Cogar Teicneolaíochta Ltd, the Irish company behind the platform. This extends my responsibilities beyond engineering into business strategy, commercial development, advertising, partnerships, regulatory compliance and day-to-day company operations.",
-          "p5": "Built primarily with React Native, Expo, TypeScript, Supabase and Cloudflare, Cogar incorporates social feeds, user and organisation profiles, private messaging, groups, events, notifications, media, content moderation and an integrated advertising platform.",
-          "p6": "Cogar is a practical case study in end-to-end product ownership and founder-led engineering. It demonstrates my ability to conceive and architect a complex product, make technical and commercial decisions, deliver production-ready software, and independently operate and evolve a live platform serving thousands of users. It is a modern app, done with old-school craft. I write the code myself. AI is not used on this project. This is where I scratch the coding itch."
+          "p1": "I take mobile products from concept through the App Store and Google Play, and keep them running in production: product discovery, technical architecture, engineering, release management, infrastructure and ongoing maintenance.",
+          "p2": "The stack is modern and deliberate: React Native and Expo, TypeScript end to end, Supabase and Postgres behind the app, Cloudflare at the edge, and CI/CD with EAS for builds and over-the-air updates. The same partner who builds the product can deploy it and look after it.",
+          "p3": "Cogar is a live showcase of that work. It is an independent social networking platform built around the Irish language, with more than 5,100 registered users on iOS and Android.",
+          "p4": "As founder and sole developer, I own the full lifecycle: product architecture, UX/UI, mobile and backend engineering, security, moderation, analytics, App Store and Play releases, and day-to-day operations through Cogar Teicneolaíochta Ltd.",
+          "p5": "Built with React Native, Expo, TypeScript, Supabase and Cloudflare, it includes social feeds, profiles, messaging, groups, events, notifications, media, moderation and an integrated advertising platform.",
+          "p6": "It is end-to-end product ownership in practice: a complex app shipped to thousands of people, maintained in production, and engineered with old-school craft. I write this code myself."
         },
         "images": {
           "logo": "Cogar logo",
@@ -119,6 +118,7 @@
   },
   "projectSheet": {
     "counter": "Project {current} / {total}",
+    "showcase": "Showcase",
     "close": "Close project",
     "year": "Year",
     "role": "Role",

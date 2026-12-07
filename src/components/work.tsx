@@ -14,17 +14,8 @@ export type Project = {
   summary: string[];
   images: ProjectImage[];
   link?: { href: string; label: string };
+  showcase?: { name: string; tagline: string };
 };
-
-export type WorkLink = {
-  id: string;
-  title: string;
-  description: string;
-  href: string;
-  label: string;
-};
-
-const STUDIO_URL = "https://appstudio.busylittlepixels.com/";
 
 const projectData: {
   id: string;
@@ -121,16 +112,14 @@ export async function Work() {
         alt: t(key(`images.${image.key}`)),
       })),
       link: p.href ? { href: p.href, label: t(key("linkLabel")) } : undefined,
+      showcase: t.has(key("showcase.name"))
+        ? {
+            name: t(key("showcase.name")),
+            tagline: t(key("showcase.tagline")),
+          }
+        : undefined,
     };
   });
-
-  const studio: WorkLink = {
-    id: "studio",
-    title: t("studio.title"),
-    description: t("studio.description"),
-    href: STUDIO_URL,
-    label: t("visit"),
-  };
 
   return (
     <section id="work" className="bg-black px-4 py-20 text-white md:px-8">
@@ -138,7 +127,7 @@ export async function Work() {
         <h2 className="mb-12 text-6xl font-bold tracking-tighter uppercase">
           {t("heading")}
         </h2>
-        <WorkGrid projects={projects} link={studio} />
+        <WorkGrid projects={projects} />
       </div>
     </section>
   );

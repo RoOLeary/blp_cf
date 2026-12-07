@@ -234,7 +234,8 @@
       "p2": "I'm passionate about building meaningful technology, combining strategic thinking with practical execution to turn ambitious ideas into robust, scalable digital products.",
       "origin": "Originally from Dublin, Ireland, now based in Amsterdam.",
       "languagesLabel": "Languages:",
-      "languagesValue": "Irish and English."
+      "languagesFluent": "Irish and English (fluent)",
+      "languagesBasic": "Dutch (basic), French (basic)"
     },
     "experience": {
       "heading": "Experience",
@@ -294,6 +295,24 @@
             "h3": "Developed, maintained and modernised TNW's media and marketing platforms, contributing to migrations, integrations, frontend workflows, performance optimisation and security across the wider engineering team"
           }
         },
+        "trigger": {
+          "role": "Head of Web Development",
+          "description": "Established and led the web development function at Trigger Media in Dublin.",
+          "highlights": {
+            "h1": "Built the web development capability and day-to-day delivery practice",
+            "h2": "Delivered client platforms, technical workflows and pitch support",
+            "h3": "Led cross-functional web initiatives across the agency"
+          }
+        },
+        "softwareDesign": {
+          "role": "Senior Web Developer",
+          "description": "Senior web developer at Software Design Limited, The Digital Court, Dublin 8 — client-focused delivery after several years working in-house.",
+          "highlights": {
+            "h1": "Web development across WordPress, Craft, ExpressionEngine and iOS",
+            "h2": "Client-focused approach following several years working in-house",
+            "h3": "Scalable cross-platform applications for web, mobile and desktop"
+          }
+        },
         "websummit": {
           "role": "Frontend Developer and Team Lead",
           "description": "Led web development at Web Summit, overseeing the delivery of internal tools, custom web platforms and frontend technologies. Drove platform migrations, architectural refactoring and bespoke functionality development while mentoring developers and introducing agile workflows across a cross-functional engineering team.",
@@ -301,6 +320,26 @@
             "h1": "Technical ownership: platforms, tooling, architecture and delivery.",
             "h2": "Leadership: team mentoring and agile practices.",
             "h3": "Execution: migrations, refactoring and custom development."
+          }
+        }
+      },
+      "prehistory": {
+        "period": "2010 — 2014",
+        "title": "Prehistory",
+        "role": "Web Developer",
+        "note": "Early web roles in Dublin — barely relevant to the work today, but it's where the timeline starts.",
+        "companies": {
+          "rothco": {
+            "name": "Rothco",
+            "detail": "Advertising agency websites and early mobile apps"
+          },
+          "terminalfour": {
+            "name": "TerminalFour",
+            "detail": "Digital engagement and web content management (CMS) — universities, banks, government and European Union websites"
+          },
+          "firstcom": {
+            "name": "Firstcom",
+            "detail": "Advertising agency"
           }
         }
       }

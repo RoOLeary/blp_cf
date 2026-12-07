@@ -233,7 +233,8 @@
       "p2": "Tá paisean agam do theicneolaíocht fhiúntach a thógáil, ag cur smaointeoireacht straitéiseach agus cur i bhfeidhm praiticiúil le chéile chun smaointe uaillmhianacha a iompú ina dtáirgí digiteacha láidre, inscálaithe.",
       "origin": "Ó Bhaile Átha Cliath ó dhúchas, lonnaithe in Amstardam anois.",
       "languagesLabel": "Teangacha:",
-      "languagesValue": "Gaeilge agus Béarla."
+      "languagesFluent": "Gaeilge agus Béarla (líofa)",
+      "languagesBasic": "Ollainnis (bunleibhéal), Fraincis (bunleibhéal)"
     },
     "experience": {
       "heading": "Taithí",
@@ -293,6 +294,24 @@
             "h3": "Ardáin meán agus margaíochta TNW forbartha, cothaithe agus nuachóirithe, le cur le himirceanna, comhtháthuithe, sreafaí oibre tosaigh, barrfheabhsú feidhmíochta agus slándáil ar fud na foirne innealtóireachta níos leithne"
           }
         },
+        "trigger": {
+          "role": "Ceann Forbartha Gréasáin",
+          "description": "Bunaíodh agus stiúradh feidhm forbartha gréasáin Trigger Media i mBaile Átha Cliath.",
+          "highlights": {
+            "h1": "Tógadh an chumas forbartha gréasáin agus cleachtas laethúil seachadta",
+            "h2": "Ardáin do chliaint, sreafaí oibre teicniúla agus tacaíocht do thairiscintí seachadta",
+            "h3": "Tionscnaimh ghréasáin thrasfheidhmiúla ar fud na gníomhaireachta á stiúradh"
+          }
+        },
+        "softwareDesign": {
+          "role": "Forbróir Sinsearach Gréasáin",
+          "description": "Forbróir sinsearach gréasáin ag Software Design Limited, The Digital Court, Baile Átha Cliath 8 — seachadadh dírithe ar chliaint tar éis roinnt blianta san ionad.",
+          "highlights": {
+            "h1": "Forbairt gréasáin ar WordPress, Craft, ExpressionEngine agus iOS",
+            "h2": "Cur chuige dírithe ar chliaint tar éis roinnt blianta ag obair san ionad",
+            "h3": "Feidhmchláir inscálaithe tras-ardáin do ghréasán, soghluaiste agus deasc"
+          }
+        },
         "websummit": {
           "role": "Forbróir Tosaigh agus Ceannaire Foirne",
           "description": "Stiúradh forbairt gréasáin ag Web Summit, le maoirseacht ar sheachadadh uirlisí inmheánacha, ardán gréasáin saincheaptha agus teicneolaíochtaí tosaigh. Tiomáineadh imirceanna ardán, athstruchtúrú ailtireachta agus forbairt feidhmiúlachta saincheaptha, mar aon le meantóireacht d'fhorbróirí agus sreafaí oibre aclaí a thabhairt isteach ar fud foirne innealtóireachta trasfheidhmiúla.",
@@ -300,6 +319,26 @@
             "h1": "Úinéireacht theicniúil: ardáin, uirlisí, ailtireacht agus seachadadh.",
             "h2": "Ceannaireacht: meantóireacht foirne agus cleachtais aclaí.",
             "h3": "Cur i gcrích: imirceanna, athstruchtúrú agus forbairt shaincheaptha."
+          }
+        }
+      },
+      "prehistory": {
+        "period": "2010 — 2014",
+        "title": "Réamhstair",
+        "role": "Forbróir Gréasáin",
+        "note": "Róil luatha i mBaile Átha Cliath — nach bhfuil mórán baint acu leis an obair inniu, ach is ann a thosaíonn an amlíne.",
+        "companies": {
+          "rothco": {
+            "name": "Rothco",
+            "detail": "Suímh ghréasáin ghníomhaireachta fógraíochta agus aipeanna soghluaiste luatha"
+          },
+          "terminalfour": {
+            "name": "TerminalFour",
+            "detail": "Rannpháirtíocht dhigiteach agus bainistiú ábhair ghréasáin (CMS) — suímh ollscoile, bainc, rialtais agus an Aontais Eorpaigh"
+          },
+          "firstcom": {
+            "name": "Firstcom",
+            "detail": "Gníomhaireacht fógraíochta"
           }
         }
       }

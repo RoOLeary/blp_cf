@@ -233,7 +233,8 @@
       "p2": "Ik bouw met passie aan betekenisvolle technologie, waarbij ik strategisch denken combineer met praktische uitvoering om ambitieuze ideeën om te zetten in robuuste, schaalbare digitale producten.",
       "origin": "Oorspronkelijk uit Dublin, Ierland, nu gevestigd in Amsterdam.",
       "languagesLabel": "Talen:",
-      "languagesValue": "Iers en Engels."
+      "languagesFluent": "Iers en Engels (vloeiend)",
+      "languagesBasic": "Nederlands (basis), Frans (basis)"
     },
     "experience": {
       "heading": "Ervaring",
@@ -293,6 +294,24 @@
             "h3": "Ontwikkelde, onderhield en moderniseerde de media- en marketingplatforms van TNW, met bijdragen aan migraties, integraties, frontend-workflows, performance-optimalisatie en beveiliging binnen het bredere engineeringteam"
           }
         },
+        "trigger": {
+          "role": "Head of Web Development",
+          "description": "Zette de webdevelopmentfunctie bij Trigger Media in Dublin op en leidde die.",
+          "highlights": {
+            "h1": "Bouwde de webdevelopmentcapaciteit en de dagelijkse deliverypraktijk op",
+            "h2": "Leverde klantplatforms, technische workflows en ondersteuning bij pitches",
+            "h3": "Leidde cross-functionele webinitiatieven binnen het bureau"
+          }
+        },
+        "softwareDesign": {
+          "role": "Senior Web Developer",
+          "description": "Senior webdeveloper bij Software Design Limited, The Digital Court, Dublin 8 — klantgerichte oplevering na meerdere jaren in-house werk.",
+          "highlights": {
+            "h1": "Webdevelopment met WordPress, Craft, ExpressionEngine en iOS",
+            "h2": "Klantgerichte aanpak na meerdere jaren in-house werk",
+            "h3": "Schaalbare cross-platform applicaties voor web, mobiel en desktop"
+          }
+        },
         "websummit": {
           "role": "Frontend developer en teamleider",
           "description": "Leidde webdevelopment bij Web Summit en was verantwoordelijk voor de oplevering van interne tools, maatwerk webplatforms en frontendtechnologie. Stuurde platformmigraties, architecturale refactoring en de ontwikkeling van maatwerkfunctionaliteit, begeleidde developers en introduceerde agile werkwijzen in een cross-functioneel engineeringteam.",
@@ -300,6 +319,26 @@
             "h1": "Technisch eigenaarschap: platforms, tooling, architectuur en oplevering.",
             "h2": "Leiderschap: teambegeleiding en agile werkwijzen.",
             "h3": "Uitvoering: migraties, refactoring en maatwerkontwikkeling."
+          }
+        }
+      },
+      "prehistory": {
+        "period": "2010 — 2014",
+        "title": "Prehistory",
+        "role": "Webdeveloper",
+        "note": "Vroege webrollen in Dublin — nauwelijks relevant voor het werk van nu, maar wel waar de tijdlijn begint.",
+        "companies": {
+          "rothco": {
+            "name": "Rothco",
+            "detail": "Websites voor reclamebureaus en vroege mobiele apps"
+          },
+          "terminalfour": {
+            "name": "TerminalFour",
+            "detail": "Digitale engagement en web content management (CMS) — universiteiten, banken, overheid en websites van de Europese Unie"
+          },
+          "firstcom": {
+            "name": "Firstcom",
+            "detail": "Reclamebureau"
           }
         }
       }

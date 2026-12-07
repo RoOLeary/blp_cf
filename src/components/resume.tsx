@@ -32,8 +32,22 @@ const experience: ExperienceEntry[] = [
   },
   { id: "picnic", from: "2022", to: "2024", company: "Picnic" },
   { id: "tnw", from: "Nov 2017", to: "Oct 2022", company: "The Next Web" },
+  {
+    id: "trigger",
+    from: "Aug 2016",
+    to: "Nov 2017",
+    company: "Trigger Media",
+  },
+  {
+    id: "softwareDesign",
+    from: "Aug 2016",
+    to: "Jun 2017",
+    company: "Software Design Limited",
+  },
   { id: "websummit", from: "2014", to: "2016", company: "Web Summit" },
 ];
+
+const prehistoryCompanies = ["rothco", "terminalfour", "firstcom"] as const;
 
 export async function getTechSkills() {
   const t = await getTranslations("skills");
@@ -236,12 +250,13 @@ export async function Resume() {
           </div>
           <div className="col-span-12 space-y-4 md:col-span-4 md:self-end">
             <p>{t("intro.origin")}</p>
-            <p>
-              <span className="mr-2 text-sm tracking-widest uppercase">
+            <div>
+              <p className="text-sm tracking-widest uppercase">
                 {t("intro.languagesLabel")}
-              </span>
-              {t("intro.languagesValue")}
-            </p>
+              </p>
+              <p>{t("intro.languagesFluent")}</p>
+              <p>{t("intro.languagesBasic")}</p>
+            </div>
           </div>
         </div>
       </section>
@@ -279,6 +294,35 @@ export async function Resume() {
                 </div>
               </li>
             ))}
+            <li className="grid grid-cols-12 gap-4 border-t border-white/30 pt-8 break-inside-avoid print:border-black/30 print:pt-4">
+              <p className="col-span-12 text-sm tracking-widest text-red-600/80 uppercase md:col-span-3">
+                {t("experience.prehistory.period")}
+              </p>
+              <div className="col-span-12 md:col-span-9">
+                <h3 className="text-xl font-bold text-white/90 print:text-black">
+                  {t("experience.prehistory.title")}
+                </h3>
+                <p className="mb-4 text-neutral-400 print:text-neutral-600">
+                  {t("experience.prehistory.role")}
+                </p>
+                <ul className="mb-4 space-y-2 text-neutral-300 print:text-neutral-700">
+                  {prehistoryCompanies.map((id) => (
+                    <li key={id}>
+                      <span className="font-bold text-white/90 print:text-black">
+                        {t(`experience.prehistory.companies.${id}.name`)}
+                      </span>
+                      <span className="text-neutral-400 print:text-neutral-600">
+                        {" "}
+                        — {t(`experience.prehistory.companies.${id}.detail`)}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="max-w-2xl text-sm text-neutral-500 print:text-neutral-600">
+                  {t("experience.prehistory.note")}
+                </p>
+              </div>
+            </li>
           </ol>
         </div>
       </section>

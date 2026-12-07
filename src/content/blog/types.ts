@@ -14,6 +14,7 @@ export type Post = {
   date: string;
   readingMinutes: number;
   tags: string[];
+  draft?: boolean;
   toc: TocEntry[];
   repo?: string;
   Body: ComponentType;

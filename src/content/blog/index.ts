@@ -15,7 +15,9 @@ import type { Post } from "./types";
 
 export type { Post } from "./types";
 
-export const posts: Post[] = [fada, microfrontends, forceMultiplied, baghail, scopeStudio, cogar, mnemonics, costOfIntelligence, sumOfParts, infra, flowpilot, gatekeeper, scope];
+const allPosts: Post[] = [fada, microfrontends, forceMultiplied, baghail, scopeStudio, cogar, mnemonics, costOfIntelligence, sumOfParts, infra, flowpilot, gatekeeper, scope];
+
+export const posts: Post[] = allPosts.filter((post) => !post.draft);
 
 export function getPost(slug: string) {
   return posts.find((post) => post.slug === slug);

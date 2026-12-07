@@ -347,6 +347,7 @@ export const cogar: Post = {
     "On building Cogar, an Irish-language social network, and the company behind it: eighteen months spent across the entire product lifecycle.",
   date: "2026-11-09",
   readingMinutes: 8,
+  draft: true,
   tags: ["Cogar", "Product engineering", "Irish language"],
   toc: [
     {

@@ -15,6 +15,7 @@ export type Project = {
   images: ProjectImage[];
   link?: { href: string; label: string };
   showcase?: { name: string; tagline: string };
+  journalCta?: string;
 };
 
 const projectData: {
@@ -118,6 +119,7 @@ export async function Work() {
             tagline: t(key("showcase.tagline")),
           }
         : undefined,
+      journalCta: t.has(key("journalCta")) ? t(key("journalCta")) : undefined,
     };
   });
 

@@ -71,6 +71,7 @@
       "consultancy": {
         "title": "Experience, Technical Expertise and System Design",
         "description": "Over 16 years at every level, from writing the code to running the team.",
+        "journalCta": "Read some of my technical meanderings in the journal.",
         "role": "Technical Expertise, Systems Design and Architecture",
         "stack": {
           "architecture": "Architecture",

@@ -4,6 +4,8 @@ import { useTranslations } from "next-intl";
 import { useRef, type Ref } from "react";
 import { ProjectCarousel } from "@/components/project-carousel";
 import type { Project } from "@/components/work";
+import { sheetForwardTransition } from "@/components/page-transition";
+import { Link } from "@/i18n/navigation";
 
 const ease = "ease-[cubic-bezier(0.76,0,0.24,1)]";
 const pad = (n: number) => String(n).padStart(2, "0");
@@ -33,7 +35,7 @@ export function ProjectSheet({ ref, projects, index, onIndexChange }: Props) {
       onClick={(e) => {
         if (e.target === e.currentTarget) e.currentTarget.close();
       }}
-      className={`fixed inset-y-0 right-0 left-auto m-0 h-dvh max-h-dvh w-full max-w-3xl translate-x-full bg-white p-0 text-black transition-[translate,display,overlay] transition-discrete duration-700 ${ease} backdrop:bg-black/0 backdrop:backdrop-blur-none backdrop:transition-[background-color,backdrop-filter,display,overlay] backdrop:transition-discrete backdrop:duration-700 open:translate-x-0 open:backdrop:bg-black/60 open:backdrop:backdrop-blur-sm starting:open:translate-x-full starting:open:backdrop:bg-black/0 starting:open:backdrop:backdrop-blur-none`}
+      className={`project-sheet fixed inset-y-0 right-0 left-auto m-0 h-dvh max-h-dvh w-full max-w-3xl translate-x-full bg-white p-0 text-black transition-[translate,display,overlay] transition-discrete duration-700 ${ease} backdrop:bg-black/0 backdrop:backdrop-blur-none backdrop:transition-[background-color,backdrop-filter,display,overlay] backdrop:transition-discrete backdrop:duration-700 open:translate-x-0 open:backdrop:bg-black/60 open:backdrop:backdrop-blur-sm starting:open:translate-x-full starting:open:backdrop:bg-black/0 starting:open:backdrop:backdrop-blur-none`}
     >
       <div
         ref={scrollRef}
@@ -148,6 +150,17 @@ export function ProjectSheet({ ref, projects, index, onIndexChange }: Props) {
                 >
                   {project.link.label}
                 </a>
+              )}
+              {project.journalCta && (
+                <p className="border-t-2 border-black pt-6">
+                  <Link
+                    href="/journal"
+                    transitionTypes={[...sheetForwardTransition]}
+                    className="inline-block bg-red-600 px-8 py-3 text-sm tracking-widest text-white uppercase transition-colors hover:bg-black"
+                  >
+                    {project.journalCta}
+                  </Link>
+                </p>
               )}
             </div>
           </div>

@@ -70,6 +70,7 @@
       "consultancy": {
         "title": "Taithí, Saineolas Teicniúil agus Dearadh Córas",
         "description": "Breis is 16 bliana ar gach leibhéal, ó scríobh an chóid go stiúradh na foirne.",
+        "journalCta": "Léigh cuid de mo smaointeoireacht theicniúil sa dialann.",
         "role": "Saineolas Teicniúil, Dearadh Córas agus Ailtireacht",
         "stack": {
           "architecture": "Ailtireacht",

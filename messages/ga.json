@@ -34,6 +34,7 @@
     "elsewhere": "In áiteanna eile"
   },
   "hero": {
+    "eyebrow": "Portfóilió, Resümé agus dialann theicniúil de",
     "tagline": "Innealtóir táirge agus forbróir feidhmchlár, ag cruthú táirgí digiteacha nuálacha le paisean, cruinneas...agus blas bheag dhraíochta.",
     "hireMe": "CV/Resümé",
     "whatIDo": "Cad a dhéanaim"
@@ -81,7 +82,7 @@
         },
         "summary": {
           "p1": "Tá breis is 16 bliana caite agam i saol na mbogearraí, agus d'oibrigh mé ar bheagnach gach leibhéal de: forbróir, ceannaire foirne, bainisteoir innealtóireachta, CTO, agus anois bunaitheoir táirge beo a bhfuil na mílte úsáideoirí aige. Taispeánann gach ról na córais chéanna duit ó thaobh eile. Sin an réimse taithí a thugaim liom chuig obair chomhairleoireachta.",
-          "p2": "D'oibrigh mé ar an gcód, ar an ailtireacht, ar an bhfoireann agus ar an mbuiséad in eagraíochtaí lena n-áirítear Web Summit, The Next Web (TNW), Picnic, Run Republic agus UnitOpsMedia. Áirítear leis sin ardáin foilsitheoireachta, bonneagar imeachtaí, uirlisí inmheánacha, aipeanna móibíleacha agus na córais atá ríthábhachtach don ghnó taobh thiar díobh.",
+          "p2": "D'oibrigh mé ar an gcód, ar an ailtireacht, ar an bhfoireann agus ar an mbuiséad in eagraíochtaí lena n-áirítear Web Summit, The Next Web (TNW), Picnic Technologies, Run Republic agus UnitOpsMedia. Áirítear leis sin ardáin foilsitheoireachta, bonneagar imeachtaí, uirlisí inmheánacha, aipeanna móibíleacha agus na córais atá ríthábhachtach don ghnó taobh thiar díobh.",
           "p3": "Bhí mé ar an taobh thiar den stáitse nuair a théann rudaí i gceart, agus tá a fhios agam an méid oibre nach bhfeictear a bhíonn i gceist: ailtireacht chiallmhar, eisiúintí intuartha, monatóireacht a aimsíonn fadhbanna sula dtugann úsáideoirí faoi deara iad, agus cinntí a scríobhtar síos ionas gur féidir leis an gcéad duine eile iad a leanúint. Bhí mé ann freisin nuair a théann rudaí in aimhréidh. Téann imirceanna thar am, teipeann ar chomhtháthuithe ag an nóiméad is measa, tagann bearnaí slándála chun solais agus cuirtear brú as cuimse ar fhoirne. Múnlaíonn na taithí sin an chaoi a bhféachaim ar chóras inniu.",
           "p4": "Go praiticiúil, ciallaíonn sé sin go ndéanaim athbhreithniú ar d'aip, ar do chód agus ar do sheachadadh, agus súil agam ar na rioscaí chomh maith leis na deiseanna. Cá bhfuil an ailtireacht ag cur srian ort? Cad a bhrisfidh ar dtús agus tú ag fás? Cé na haicearraí atá ceart go leor le coinneáil, agus cé acu ar gá aghaidh a thabhairt orthu anois? Gheobhaidh tú léargas soiléir agus plean tosaíochta, ní liosta de gach rud a d'fhéadfadh a bheith níos fearr.",
           "p5": "Bím chomh compordach céanna ag an gclár bán is a bhím sa chód. Is féidir liom cabhrú le córas a mhúnlú ón tús, athbhreithniú a dhéanamh ar cheann atá ag feidhmiú cheana féin, nó oibriú taobh le d'fhoireann chun na hathruithe a chur i bhfeidhm."
@@ -212,7 +213,7 @@
   },
   "common": {
     "scrollToTop": "Ar ais go barr",
-    "downloadPdf": "Íoslódáil PDF",
+    "downloadPdf": "Íoslódáil Resümé",
     "getInTouch": "Déan teagmháil"
   },
   "hireMe": {
@@ -251,7 +252,7 @@
         },
         "blp": {
           "role": "Bunaitheoir",
-          "description": "Stiúideo innealtóireachta táirgí: táirgí soghluaiste agus gréasáin, ailtireacht agus ceannaireacht theicniúil do chliaint agus do thionscadail inmheánacha.",
+          "description": "Stiúideo agus taispeántas innealtóireachta táirgí: táirgí soghluaiste agus gréasáin, ailtireacht agus ceannaireacht theicniúil do chliaint agus do thionscadail inmheánacha.",
           "highlights": {
             "h1": "Seachadadh lánchruachta ó fhionnachtain go App Store, Play agus oibríochtaí táirge",
             "h2": "Athbhreithnithe ailtireachta, treochláir agus innealtóireacht phraiticiúil do ghnólachtaí nuathionscanta agus foirne seanbhunaithe",
@@ -278,7 +279,7 @@
         },
         "picnic": {
           "role": "Ceannaire Teicniúil (Foireann Gréasáin)",
-          "description": "Stiúradh foireann forbartha gréasáin, ag treorú treo teicniúil, réiteach fadhbanna agus seachadadh. Tógadh comhtháthuithe saincheaptha, forbraíodh agus cothaíodh bonneagar gréasáin, agus nascadh seirbhísí gréasáin le hardán soghluaiste Picnic.",
+          "description": "Stiúradh foireann forbartha gréasáin, ag treorú treo teicniúil, réiteach fadhbanna agus seachadadh. Tógadh comhtháthuithe saincheaptha, forbraíodh agus cothaíodh bonneagar gréasáin, agus nascadh seirbhísí gréasáin le hardán soghluaiste Picnic Technologies.",
           "highlights": {
             "h1": "Ceannaireacht foirne, treo teicniúil, réiteach fadhbanna agus seachadadh",
             "h2": "Ceardlanna fionnachtana, ailtireacht theicniúil agus pleanáil seachadta á stiúradh",
@@ -287,7 +288,7 @@
         },
         "tnw": {
           "role": "Forbróir Tosaigh, Bainisteoir Innealtóireachta & CTO",
-          "description": "Cúig bliana in Amstardam, ó fhorbróir tosaigh go bainisteoir innealtóireachta agus CTO ar fud gnólachtaí meán, imeachtaí agus táirge TNW.",
+          "description": "Ceapadh mé le bogadh go Amstardam. Cúig bliana ó fhorbróir tosaigh go bainisteoir innealtóireachta agus CTO ar fud gnólachtaí meán, imeachtaí agus táirge TNW, agus aipeanna soghluaiste inmheánacha.",
           "highlights": {
             "h1": "Straitéis teicneolaíochta agus innealtóireacht á stiúradh ar fud ghnólachtaí Media, Events, Programs agus Spaces TNW. Freagrach as treo teicniúil, ceannaireacht innealtóireachta, forbairt ardán agus seachadadh táirgí digiteacha agus bonneagair inscálaithe.",
             "h2": "Innealtóireacht tosaigh, caighdeáin forbartha agus seachadadh teicniúil á stiúradh ar fud ardáin meán, margaíochta agus imeachtaí TNW. Maoirseacht ar ailtireacht gréasáin, forbairt ardán, meantóireacht foirne agus treochláir táirge, le fócas ar eispéiris dhigiteacha inscálaithe, éifeachtúla agus inchothaithe.",
@@ -330,14 +331,17 @@
         "companies": {
           "rothco": {
             "name": "Rothco",
+            "period": "2010 — 2011",
             "detail": "Suímh ghréasáin ghníomhaireachta fógraíochta agus aipeanna soghluaiste luatha"
           },
           "terminalfour": {
             "name": "TerminalFour",
+            "period": "2011 — 2012",
             "detail": "Rannpháirtíocht dhigiteach agus bainistiú ábhair ghréasáin (CMS) — suímh ollscoile, bainc, rialtais agus an Aontais Eorpaigh"
           },
           "firstcom": {
             "name": "Firstcom",
+            "period": "2012 — 2014",
             "detail": "Gníomhaireacht fógraíochta"
           }
         }

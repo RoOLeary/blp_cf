@@ -77,8 +77,8 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
         />
         <Nav />
         <Hero />
-        <Work />
         <About />
+        <Work />
         <Contact />
         <Footer />
       </main>

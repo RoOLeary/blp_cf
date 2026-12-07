@@ -11,7 +11,7 @@ export function HeroName() {
     <>
       <p
         ref={ref}
-        className="group mt-[clamp(1.5rem,9cqw,3.75rem)] ml-[clamp(0.24rem,2.2cqw,0.9rem)] flex w-fit items-center font-mono text-lg whitespace-nowrap md:text-2xl"
+        className="group flex w-fit items-center font-mono text-lg leading-none whitespace-nowrap md:text-2xl"
       >
         <Link
           href="/#about"

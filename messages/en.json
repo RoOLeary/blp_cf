@@ -5,7 +5,7 @@
       "description": "Personal portfolio of Rónán Ó Laoire — product engineer based in Amsterdam. Selected mobile and web work, journal, and CV."
     },
     "hireMe": {
-      "title": "CV / Resume",
+      "title": "CV / Resumé",
       "description": "Résumé of Rónán Ó Laoire — experience, skills and background. Download the PDF or say hello."
     },
     "privacy": {
@@ -34,8 +34,9 @@
     "elsewhere": "Elsewhere"
   },
   "hero": {
+    "eyebrow": "Portfolio, Resumé and Technical journal of",
     "tagline": "Product Engineer and App Developer, creating innovative digital products with passion, precision...and a (busy) little touch of magic.",
-    "hireMe": "CV/Resume",
+    "hireMe": "CV/Resumé",
     "whatIDo": "What I do"
   },
   "work": {
@@ -82,7 +83,7 @@
         },
         "summary": {
           "p1": "I've spent over 16 years in software, and I've worked at most levels of it: developer, team lead, engineering manager, CTO, and now founder of a live product with thousands of users. Each role shows you the same systems from a different side. That range is what I bring to a consulting engagement.",
-          "p2": "I've worked on the code, the architecture, the team and the budget at organisations including Web Summit, The Next Web (TNW), Picnic, Run Republic and UnitOpsMedia. That covers publishing platforms, event infrastructure, internal tools, mobile apps and the business-critical systems behind them.",
+          "p2": "I've worked on the code, the architecture, the team and the budget at organisations including Web Summit, The Next Web (TNW), Picnic Technologies, Run Republic and UnitOpsMedia. That covers publishing platforms, event infrastructure, internal tools, mobile apps and the business-critical systems behind them.",
           "p3": "I've been behind the scenes when things go right, and I know how much unglamorous work that takes: sensible architecture, predictable releases, monitoring that catches problems before users do, and decisions written down so the next person can follow them. I've also been there when things go wrong. Migrations run long, integrations fail at the worst moment, security gaps surface and teams get stretched too thin. Those experiences shape how I look at a system today.",
           "p4": "In practice, that means reviewing your app, codebase and delivery with an eye on risk as well as opportunity. Where is the architecture holding you back? What will break first as you grow? Which shortcuts are fine to keep, and which need attention now? You get a clear picture and a prioritised plan, not a list of everything that could be better.",
           "p5": "I'm as comfortable at the whiteboard as I am in the codebase. I can help shape a system from the start, review one that's already running, or work alongside your team to put the changes in place."
@@ -213,12 +214,12 @@
   },
   "common": {
     "scrollToTop": "Scroll to top",
-    "downloadPdf": "Download PDF",
+    "downloadPdf": "Download Resumé",
     "getInTouch": "Get in Touch"
   },
   "hireMe": {
     "titleLine1": "CV/",
-    "titleLine2": "Resume",
+    "titleLine2": "Resumé",
     "photoAlt": "Rónán Ó Laoire",
     "facts": {
       "basedIn": "Based in",
@@ -252,7 +253,7 @@
         },
         "blp": {
           "role": "Founder",
-          "description": "Product engineering studio: mobile and web products, architecture, and technical leadership for clients and in-house ventures.",
+          "description": "Product engineering studio and showcase: mobile and web products, architecture, and technical leadership for clients and in-house ventures.",
           "highlights": {
             "h1": "Full-stack delivery from discovery through App Store, Play, and production operations",
             "h2": "Architecture reviews, roadmaps, and hands-on engineering for startups and established teams",
@@ -279,7 +280,7 @@
         },
         "picnic": {
           "role": "Tech Lead (Web Team)",
-          "description": "Led the web development team, driving technical direction, problem-solving and delivery. Built custom integrations, developed and maintained web infrastructure, and integrated web services with Picnic's mobile platform.",
+          "description": "Led the web development team, driving technical direction, problem-solving and delivery. Built custom integrations, developed and maintained web infrastructure, and integrated web services with Picnic Technologies' mobile platform.",
           "highlights": {
             "h1": "Team leadership, technical direction, problem-solving and delivery",
             "h2": "Led discovery workshops, technical architecture and delivery planning",
@@ -288,7 +289,7 @@
         },
         "tnw": {
           "role": "Frontend Developer, Engineering Manager & CTO",
-          "description": "Five years in Amsterdam, progressing from frontend developer through engineering manager to CTO across TNW's media, events and product businesses.",
+          "description": "Headhunted to work in Amsterdam. Five years progressing from frontend developer through engineering manager to CTO across TNW's media, events and product businesses, and in-house mobile apps.",
           "highlights": {
             "h1": "Led technology strategy and engineering across TNW's Media, Events, Programs and Spaces businesses. Responsible for technical direction, engineering leadership, platform development and the delivery of scalable digital products and infrastructure.",
             "h2": "Led frontend engineering, development standards and technical delivery across TNW's media, marketing and event platforms. Oversaw web architecture, platform development, team mentoring and product roadmaps, with a focus on scalable, performant and maintainable digital experiences.",
@@ -331,14 +332,17 @@
         "companies": {
           "rothco": {
             "name": "Rothco",
+            "period": "2010 — 2011",
             "detail": "Advertising agency websites and early mobile apps"
           },
           "terminalfour": {
             "name": "TerminalFour",
+            "period": "2011 — 2012",
             "detail": "Digital engagement and web content management (CMS) — universities, banks, government and European Union websites"
           },
           "firstcom": {
             "name": "Firstcom",
+            "period": "2012 — 2014",
             "detail": "Advertising agency"
           }
         }

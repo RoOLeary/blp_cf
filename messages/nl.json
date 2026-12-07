@@ -5,7 +5,7 @@
       "description": "Persoonlijk portfolio van Rónán Ó Laoire — product engineer in Amsterdam. Geselecteerd mobiel en webwerk, journal en cv."
     },
     "hireMe": {
-      "title": "CV / Resume",
+      "title": "CV / Resumé",
       "description": "Cv van Rónán Ó Laoire — ervaring, vaardigheden en achtergrond. Download de pdf of zeg hallo."
     },
     "privacy": {
@@ -34,8 +34,9 @@
     "elsewhere": "Elders"
   },
   "hero": {
+    "eyebrow": "Portfolio, Resumé en technisch journal van",
     "tagline": "Product Engineer en app developer, innovatieve digitale producten met passie, precisie...en een (busy) little vleugje magie.",
-    "hireMe": "CV/Resume",
+    "hireMe": "CV/Resumé",
     "whatIDo": "Wat ik doe"
   },
   "work": {
@@ -81,7 +82,7 @@
         },
         "summary": {
           "p1": "Ik werk al meer dan 16 jaar in software, en ik heb op bijna elk niveau gewerkt: developer, teamlead, engineering manager, CTO en nu oprichter van een live product met duizenden gebruikers. Elke rol laat dezelfde systemen van een andere kant zien. Die breedte breng ik mee in een adviestraject.",
-          "p2": "Ik heb gewerkt aan de code, de architectuur, het team en het budget bij organisaties als Web Summit, The Next Web (TNW), Picnic, Run Republic en UnitOpsMedia. Denk aan publicatieplatformen, eventinfrastructuur, interne tools, mobiele apps en de bedrijfskritische systemen daarachter.",
+          "p2": "Ik heb gewerkt aan de code, de architectuur, het team en het budget bij organisaties als Web Summit, The Next Web (TNW), Picnic Technologies, Run Republic en UnitOpsMedia. Denk aan publicatieplatformen, eventinfrastructuur, interne tools, mobiele apps en de bedrijfskritische systemen daarachter.",
           "p3": "Ik heb achter de schermen gestaan als het goed gaat, en ik weet hoeveel onzichtbaar werk daarvoor nodig is: een doordachte architectuur, voorspelbare releases, monitoring die problemen opvangt voordat gebruikers ze merken, en beslissingen die zo zijn vastgelegd dat de volgende persoon ze kan volgen. Ik ben er ook bij geweest als het misgaat. Migraties lopen uit, integraties vallen op het slechtst mogelijke moment uit, beveiligingslekken komen boven water en teams raken overbelast. Die ervaringen bepalen hoe ik vandaag naar een systeem kijk.",
           "p4": "In de praktijk betekent dat: ik bekijk je app, codebase en oplevering met oog voor risico's én kansen. Waar houdt de architectuur je tegen? Wat breekt er als eerste als je groeit? Welke shortcuts kun je laten zitten, en welke vragen nu aandacht? Je krijgt een helder beeld en een geprioriteerd plan, geen lijst van alles wat beter kan.",
           "p5": "Ik voel me net zo thuis aan het whiteboard als in de codebase. Ik kan helpen een systeem vanaf het begin vorm te geven, een bestaand systeem beoordelen, of samen met je team de veranderingen doorvoeren."
@@ -212,12 +213,12 @@
   },
   "common": {
     "scrollToTop": "Terug naar boven",
-    "downloadPdf": "Download pdf",
+    "downloadPdf": "Download resumé",
     "getInTouch": "Neem contact op"
   },
   "hireMe": {
     "titleLine1": "CV/",
-    "titleLine2": "Resume",
+    "titleLine2": "Resumé",
     "photoAlt": "Rónán Ó Laoire",
     "facts": {
       "basedIn": "Gevestigd in",
@@ -251,7 +252,7 @@
         },
         "blp": {
           "role": "Oprichter",
-          "description": "Product engineering studio: mobiele en webproducten, architectuur en technisch leiderschap voor klanten en eigen projecten.",
+          "description": "Product engineering studio en showcase: mobiele en webproducten, architectuur en technisch leiderschap voor klanten en eigen projecten.",
           "highlights": {
             "h1": "Full-stack delivery van discovery tot App Store, Play en productie-operaties",
             "h2": "Architectuurreviews, roadmaps en hands-on engineering voor startups en gevestigde teams",
@@ -278,7 +279,7 @@
         },
         "picnic": {
           "role": "Tech Lead (webteam)",
-          "description": "Leidde het webdevelopmentteam en stuurde technische richting, probleemoplossing en oplevering. Bouwde maatwerkintegraties, ontwikkelde en onderhield webinfrastructuur en koppelde webservices aan het mobiele platform van Picnic.",
+          "description": "Leidde het webdevelopmentteam en stuurde technische richting, probleemoplossing en oplevering. Bouwde maatwerkintegraties, ontwikkelde en onderhield webinfrastructuur en koppelde webservices aan het mobiele platform van Picnic Technologies.",
           "highlights": {
             "h1": "Teamleiderschap, technische richting, probleemoplossing en oplevering",
             "h2": "Discovery-workshops, technische architectuur en opleveringsplanning geleid",
@@ -287,7 +288,7 @@
         },
         "tnw": {
           "role": "Frontend Developer, Engineering Manager & CTO",
-          "description": "Vijf jaar in Amsterdam, van frontend developer via engineering manager tot CTO binnen de media-, event- en productbedrijven van TNW.",
+          "description": "Via headhunting naar Amsterdam. Vijf jaar van frontend developer via engineering manager tot CTO binnen de media-, event- en productbedrijven van TNW, en in-house mobiele apps.",
           "highlights": {
             "h1": "Leidde technologiestrategie en engineering binnen de Media-, Events-, Programs- en Spaces-onderdelen van TNW. Verantwoordelijk voor technische richting, engineeringleiderschap, platformontwikkeling en de oplevering van schaalbare digitale producten en infrastructuur.",
             "h2": "Leidde frontend engineering, ontwikkelstandaarden en technische oplevering voor de media-, marketing- en eventplatforms van TNW. Verantwoordelijk voor webarchitectuur, platformontwikkeling, teambegeleiding en productroadmaps, met focus op schaalbare, snelle en onderhoudbare digitale ervaringen.",
@@ -330,14 +331,17 @@
         "companies": {
           "rothco": {
             "name": "Rothco",
+            "period": "2010 — 2011",
             "detail": "Websites voor reclamebureaus en vroege mobiele apps"
           },
           "terminalfour": {
             "name": "TerminalFour",
+            "period": "2011 — 2012",
             "detail": "Digitale engagement en web content management (CMS) — universiteiten, banken, overheid en websites van de Europese Unie"
           },
           "firstcom": {
             "name": "Firstcom",
+            "period": "2012 — 2014",
             "detail": "Reclamebureau"
           }
         }

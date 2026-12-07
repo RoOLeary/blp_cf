@@ -37,7 +37,12 @@ export async function Hero() {
                 />
               </span>
             </h1>
-            <HeroName />
+            <div className="ml-[clamp(0.24rem,2.2cqw,0.9rem)] mt-14 space-y-1">
+              <p className="font-sans text-[clamp(0.65rem,2.2cqw,0.875rem)] leading-none font-normal tracking-wide text-white/55">
+                {t("eyebrow")}
+              </p>
+              <HeroName />
+            </div>
           </div>
 
           <div className="col-span-12 flex flex-col justify-between gap-8 md:col-span-5">

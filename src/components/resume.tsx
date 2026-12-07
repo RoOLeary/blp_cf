@@ -30,7 +30,7 @@ const experience: ExperienceEntry[] = [
     to: "Jul 2024",
     company: "Small Giants",
   },
-  { id: "picnic", from: "2022", to: "2024", company: "Picnic" },
+  { id: "picnic", from: "2022", to: "2024", company: "Picnic Technologies" },
   { id: "tnw", from: "Nov 2017", to: "Oct 2022", company: "The Next Web" },
   {
     id: "trigger",
@@ -47,7 +47,7 @@ const experience: ExperienceEntry[] = [
   { id: "websummit", from: "2014", to: "2016", company: "Web Summit" },
 ];
 
-const prehistoryCompanies = ["rothco", "terminalfour", "firstcom"] as const;
+const prehistoryCompanies = ["firstcom", "terminalfour", "rothco"] as const;
 
 export async function getTechSkills() {
   const t = await getTranslations("skills");
@@ -305,16 +305,21 @@ export async function Resume() {
                 <p className="mb-4 text-neutral-400 print:text-neutral-600">
                   {t("experience.prehistory.role")}
                 </p>
-                <ul className="mb-4 space-y-2 text-neutral-300 print:text-neutral-700">
+                <ul className="mb-4 space-y-4 text-neutral-300 print:text-neutral-700">
                   {prehistoryCompanies.map((id) => (
                     <li key={id}>
-                      <span className="font-bold text-white/90 print:text-black">
-                        {t(`experience.prehistory.companies.${id}.name`)}
-                      </span>
-                      <span className="text-neutral-400 print:text-neutral-600">
-                        {" "}
-                        — {t(`experience.prehistory.companies.${id}.detail`)}
-                      </span>
+                      <p className="mb-1 text-sm tracking-widest text-red-600/80 uppercase">
+                        {t(`experience.prehistory.companies.${id}.period`)}
+                      </p>
+                      <p>
+                        <span className="font-bold text-white/90 print:text-black">
+                          {t(`experience.prehistory.companies.${id}.name`)}
+                        </span>
+                        <span className="text-neutral-400 print:text-neutral-600">
+                          {" "}
+                          — {t(`experience.prehistory.companies.${id}.detail`)}
+                        </span>
+                      </p>
                     </li>
                   ))}
                 </ul>

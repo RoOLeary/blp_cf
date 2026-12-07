@@ -7,8 +7,8 @@ import { Link } from "@/i18n/navigation";
 export async function Nav() {
   const t = await getTranslations("nav");
   const links = [
-    { href: "/#work", label: t("work") },
     { href: "/#about", label: t("about") },
+    { href: "/#work", label: t("work") },
     { href: "/journal", label: t("blog") },
     { href: "/#contact", label: t("contact") },
     { href: "/cv-resume", label: t("hireMe") },

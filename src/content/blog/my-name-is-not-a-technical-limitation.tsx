@@ -229,7 +229,7 @@ function Body() {
       <H2 id="convenient-excuse">
         Airlines and the Convenient Excuse of Legacy Technology
       </H2>
-      <P>Airlines provide a particularly good example of this nonsense.</P>
+      <P>Airlines provide a particularly good example of this bollocks.</P>
       <P>
         The limitations of legacy reservation systems are frequently cited when
         explaining the inability to accommodate accented characters in
@@ -248,14 +248,14 @@ function Body() {
       </P>
       <P>But nobody is suggesting that it needs to be replaced in its entirety.</P>
       <P>
-        Incidentally, in Ireland&apos;s case, the notion of a{" "}
-        <Em>&quot;national carrier&quot;</Em> is somewhat generous. A formerly State-owned
+        Incidentally, in Ireland&apos;s case, the notion of an...ahem...{" "}
+        <Em>&quot;national carrier&quot;</Em> is somewhat generous. A certain formerly state-owned
         airline, subsequently privatised and acquired by an international
         airline group headquartered in Madrid, is hardly a national institution
         in the traditional sense, regardless of the amount of green paint
         involved.
       </P>
-      <P>But I digress.</P>
+      <P>But I&apos;m rambling.</P>
       <P>
         What I find questionable, from an engineering perspective, is the
         suggestion that the limitations of an underlying system must

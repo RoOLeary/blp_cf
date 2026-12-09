@@ -229,7 +229,7 @@ function Body() {
       <H2 id="convenient-excuse">
         Airlines and the Convenient Excuse of Legacy Technology
       </H2>
-      <P>Airlines provide a particularly good example of this bollocks.</P>
+      <P>Airlines provide a particularly good example of this nonsense.</P>
       <P>
         The limitations of legacy reservation systems are frequently cited when
         explaining the inability to accommodate accented characters in

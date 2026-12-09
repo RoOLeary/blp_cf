@@ -55,7 +55,7 @@
         "summary": {
           "p1": "Ik breng mobiele producten van concept tot App Store en Google Play, en houd ze in productie draaiend: product discovery, technische architectuur, engineering, releasemanagement, infrastructuur en doorlopend onderhoud.",
           "p2": "De stack is modern en doordacht: React Native en Expo, TypeScript van begin tot eind, Supabase en Postgres achter de app, Cloudflare aan de edge, en CI/CD met EAS voor builds en over-the-air updates. Dezelfde partner die het product bouwt kan het uitrollen en onderhouden.",
-          "p3": "Cogar is een live voorbeeld van dat werk. Het is een onafhankelijk sociaal netwerk rond de Ierse taal, met meer dan 5.100 geregistreerde gebruikers op iOS en Android.",
+          "p3": "Cogar is een live voorbeeld van dat werk. Het is een onafhankelijk sociaal netwerk rond de Ierse taal, met meer dan 5.200 geregistreerde gebruikers op iOS en Android.",
           "p4": "Als oprichter en enige ontwikkelaar neem ik de volledige levenscyclus voor mijn rekening: productarchitectuur, UX/UI, mobiele en backend-engineering, beveiliging, moderatie, analytics, App Store- en Play-releases en de dagelijkse operatie via Cogar Teicneolaíochta Ltd.",
           "p5": "Gebouwd met React Native, Expo, TypeScript, Supabase en Cloudflare, met sociale feeds, profielen, berichten, groepen, evenementen, notificaties, media, moderatie en een geïntegreerd advertentieplatform.",
           "p6": "End-to-end producteigenaarschap in de praktijk: een complexe app die bij duizenden mensen leeft, in productie wordt onderhouden en met ouderwets vakmanschap is gebouwd. Deze code schrijf ik zelf."
@@ -245,7 +245,7 @@
           "role": "Oprichter & developer",
           "description": "Onafhankelijk Iers-talig sociaal netwerk op iOS en Android — productarchitectuur, engineering en dagelijkse operatie van begin tot eind.",
           "highlights": {
-            "h1": "5.100+ geregistreerde gebruikers; feeds, profielen, berichten, groepen, evenementen en moderatie in productie",
+            "h1": "5.200+ geregistreerde gebruikers; feeds, profielen, berichten, groepen, evenementen en moderatie in productie",
             "h2": "React Native, Expo, TypeScript, Supabase, Postgres en Cloudflare",
             "h3": "App Store- en Play-releases, analytics, beveiliging en doorlopend onderhoud"
           }

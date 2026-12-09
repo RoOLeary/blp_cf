@@ -56,7 +56,7 @@
         "summary": {
           "p1": "I take mobile products from concept through the App Store and Google Play, and keep them running in production: product discovery, technical architecture, engineering, release management, infrastructure and ongoing maintenance.",
           "p2": "The stack is modern and deliberate: React Native and Expo, TypeScript end to end, Supabase and Postgres behind the app, Cloudflare at the edge, and CI/CD with EAS for builds and over-the-air updates. The same partner who builds the product can deploy it and look after it.",
-          "p3": "Cogar is a live showcase of that work. It is an independent social networking platform built around the Irish language, with more than 5,100 registered users on iOS and Android.",
+          "p3": "Cogar is a live showcase of that work. It is an independent social networking platform built around the Irish language, with more than 5,200 registered users on iOS and Android.",
           "p4": "As founder and sole developer, I own the full lifecycle: product architecture, UX/UI, mobile and backend engineering, security, moderation, analytics, App Store and Play releases, and day-to-day operations through Cogar Teicneolaíochta Ltd.",
           "p5": "Built with React Native, Expo, TypeScript, Supabase and Cloudflare, it includes social feeds, profiles, messaging, groups, events, notifications, media, moderation and an integrated advertising platform.",
           "p6": "It is end-to-end product ownership in practice: a complex app shipped to thousands of people, maintained in production, and engineered with old-school craft. I write this code myself."
@@ -246,7 +246,7 @@
           "role": "Founder & Developer",
           "description": "Independent Irish-language social network on iOS and Android — product architecture, engineering, and day-to-day operations end to end.",
           "highlights": {
-            "h1": "5,100+ registered users; feeds, profiles, messaging, groups, events, and moderation in production",
+            "h1": "5,200+ registered users; feeds, profiles, messaging, groups, events, and moderation in production",
             "h2": "React Native, Expo, TypeScript, Supabase, Postgres, and Cloudflare",
             "h3": "App Store and Play releases, analytics, security, and ongoing maintenance"
           }

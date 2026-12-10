@@ -37,7 +37,7 @@ function Thumb({
     <button
       type="button"
       onClick={onOpen}
-      className="group relative aspect-[390/844] w-full overflow-hidden rounded-[0_10%] border-2 border-black bg-neutral-100 text-left transition-colors hover:border-red-600 focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-red-600"
+      className="group relative aspect-[390/844] w-full overflow-hidden border-2 border-black bg-neutral-100 text-left transition-colors hover:border-red-600 focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-red-600"
     >
       <Image
         src={image.src}

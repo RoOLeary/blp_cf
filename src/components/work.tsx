@@ -1,7 +1,20 @@
 import { getTranslations } from "next-intl/server";
 import { WorkGrid } from "@/components/work-grid";
 
-export type ProjectImage = { src?: string; alt: string; fit?: "contain" };
+export type ProjectImage = {
+  src?: string;
+  alt: string;
+  fit?: "contain";
+  kind?: "image" | "video";
+  poster?: string;
+};
+
+export type ProjectShowcase = {
+  name: string;
+  tagline: string;
+  blurb?: string;
+  images: ProjectImage[];
+};
 
 export type Project = {
   id: string;
@@ -15,7 +28,9 @@ export type Project = {
   images: ProjectImage[];
   link?: { href: string; label: string };
   showcase?: { name: string; tagline: string };
+  showcases?: ProjectShowcase[];
   journalCta?: string;
+  journalPost?: string;
 };
 
 const projectData: {
@@ -23,8 +38,25 @@ const projectData: {
   year?: string;
   stack: string[];
   technologies?: string[];
-  images: { key: string; src?: string; fit?: "contain" }[];
+  images: {
+    key: string;
+    src?: string;
+    fit?: "contain";
+    kind?: "image" | "video";
+    poster?: string;
+  }[];
+  showcases?: {
+    id: string;
+    images: {
+      key: string;
+      src?: string;
+      fit?: "contain";
+      kind?: "image" | "video";
+      poster?: string;
+    }[];
+  }[];
   href?: string;
+  journalPost?: string;
 }[] = [
   {
     id: "engineering",
@@ -76,14 +108,86 @@ const projectData: {
   {
     id: "cogar",
     year: "2025/26",
-    stack: ["React Native", "Expo", "TypeScript", "Supabase"],
+    stack: ["React Native", "Expo / EAS", "TypeScript", "Supabase", "OTA updates"],
+    technologies: [
+      "React Native",
+      "Expo Router",
+      "EAS Build & Submit",
+      "TypeScript",
+      "Supabase",
+      "LLM / agent helpers",
+    ],
     href: "https://cogar.ie",
-    images: [
-      { key: "logo", src: "/cogar-logo.png" },
-      { key: "feed", src: "/CogarIMG_6935.PNG", fit: "contain" },
-      { key: "profile", src: "/CogarIMG_6937.PNG", fit: "contain" },
-      { key: "compose", src: "/CogarIMG-8.PNG", fit: "contain" },
-      { key: "onboarding", src: "/CogarIMG-1-1-1.PNG", fit: "contain" },
+    journalPost: "mobile-scaffold-and-cultur27",
+    images: [],
+    showcases: [
+      {
+        id: "cogar",
+        images: [
+          { key: "logo", src: "/cogar-logo.png" },
+          { key: "feed", src: "/CogarIMG_6935.PNG", fit: "contain" },
+          { key: "profile", src: "/CogarIMG_6937.PNG", fit: "contain" },
+          { key: "compose", src: "/CogarIMG-8.PNG", fit: "contain" },
+          { key: "onboarding", src: "/CogarIMG-1-1-1.PNG", fit: "contain" },
+        ],
+      },
+      {
+        id: "mobileScaffold",
+        images: [
+          {
+            key: "walkthrough",
+            src: "/mobile-scaffold/walkthrough.mp4",
+            kind: "video",
+            fit: "contain",
+            poster: "/mobile-scaffold/explore.png",
+          },
+          {
+            key: "explore",
+            src: "/mobile-scaffold/explore.png",
+            fit: "contain",
+          },
+          {
+            key: "drawer",
+            src: "/mobile-scaffold/drawer.png",
+            fit: "contain",
+          },
+          {
+            key: "settings",
+            src: "/mobile-scaffold/settings.png",
+            fit: "contain",
+          },
+        ],
+      },
+      {
+        id: "cultur27",
+        images: [
+          {
+            key: "walkthrough",
+            src: "/cultur27/walkthrough.mp4",
+            kind: "video",
+            fit: "contain",
+            poster: "/cultur27/home.png",
+          },
+          { key: "home", src: "/cultur27/home.png", fit: "contain" },
+          {
+            key: "programmeDay",
+            src: "/cultur27/programme-day.png",
+            fit: "contain",
+          },
+          {
+            key: "eventDetail",
+            src: "/cultur27/event-detail.png",
+            fit: "contain",
+          },
+          { key: "search", src: "/cultur27/search.png", fit: "contain" },
+          {
+            key: "mySchedule",
+            src: "/cultur27/my-schedule.png",
+            fit: "contain",
+          },
+          { key: "profile", src: "/cultur27/profile.png", fit: "contain" },
+        ],
+      },
     ],
   },
 ];
@@ -108,16 +212,37 @@ export async function Work() {
       images: p.images.map((image) => ({
         src: image.src,
         fit: image.fit,
+        kind: image.kind,
+        poster: image.poster,
         alt: t(key(`images.${image.key}`)),
       })),
+      showcases: p.showcases?.map((showcase) => {
+        const showcaseKey = (k: string) => key(`showcases.${showcase.id}.${k}`);
+        return {
+          name: t(showcaseKey("name")),
+          tagline: t(showcaseKey("tagline")),
+          blurb: t.has(showcaseKey("blurb"))
+            ? t(showcaseKey("blurb"))
+            : undefined,
+          images: showcase.images.map((image) => ({
+            src: image.src,
+            fit: image.fit,
+            kind: image.kind,
+            poster: image.poster,
+            alt: t(showcaseKey(`images.${image.key}`)),
+          })),
+        };
+      }),
       link: p.href ? { href: p.href, label: t(key("linkLabel")) } : undefined,
-      showcase: t.has(key("showcase.name"))
-        ? {
-            name: t(key("showcase.name")),
-            tagline: t(key("showcase.tagline")),
-          }
-        : undefined,
+      showcase:
+        !p.showcases && t.has(key("showcase.name"))
+          ? {
+              name: t(key("showcase.name")),
+              tagline: t(key("showcase.tagline")),
+            }
+          : undefined,
       journalCta: t.has(key("journalCta")) ? t(key("journalCta")) : undefined,
+      journalPost: p.journalPost,
     };
   });
 

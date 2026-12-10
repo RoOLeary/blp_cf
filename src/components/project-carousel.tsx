@@ -51,8 +51,8 @@ export function ProjectCarousel({ images }: { images: ProjectImage[] }) {
         ref={trackRef}
         tabIndex={0}
         onScroll={(e) => {
-          const t = e.currentTarget;
-          setCurrent(Math.round(t.scrollLeft / t.clientWidth));
+          const el = e.currentTarget;
+          setCurrent(Math.round(el.scrollLeft / el.clientWidth));
         }}
         onKeyDown={(e) => {
           if (e.key === "ArrowRight") go(current + 1);
@@ -62,18 +62,28 @@ export function ProjectCarousel({ images }: { images: ProjectImage[] }) {
       >
         {images.map((image, i) => (
           <figure
-            key={image.alt}
+            key={`${image.src ?? "placeholder"}-${i}`}
             role="group"
             aria-roledescription="slide"
             aria-label={t("slide", { current: i + 1, total: images.length })}
             className="shiney-wrapper relative h-full w-full shrink-0 snap-start"
           >
             <div
-              className={`shimmer relative h-full w-full overflow-hidden ${
+              className={`relative h-full w-full overflow-hidden ${
                 image.fit === "contain" ? "bg-neutral-100" : ""
-              }`}
+              } ${image.kind === "video" ? "" : "shimmer"}`}
             >
-              {image.src ? (
+              {image.src && image.kind === "video" ? (
+                <video
+                  src={image.src}
+                  controls
+                  playsInline
+                  preload="metadata"
+                  poster={image.poster}
+                  aria-label={image.alt}
+                  className="mx-auto h-full w-full max-w-md object-contain"
+                />
+              ) : image.src ? (
                 <Image
                   src={image.src}
                   alt={image.alt}
@@ -106,7 +116,7 @@ export function ProjectCarousel({ images }: { images: ProjectImage[] }) {
           <div className="flex flex-1 gap-1">
             {images.map((image, i) => (
               <button
-                key={image.alt}
+                key={`${image.alt}-${i}`}
                 type="button"
                 onClick={() => go(i)}
                 aria-label={t("show", { number: i + 1 })}

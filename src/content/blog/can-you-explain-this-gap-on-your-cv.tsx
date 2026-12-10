@@ -19,7 +19,7 @@ function Body() {
     <>
       <Lead>
         It&apos;s a question I&apos;ve been thinking about recently as I&apos;ve
-        started looking at new professional opportunities.
+        started looking at new professional opportunities in an increasingly challenging market.
       </Lead>
       <Callout>&ldquo;Can you explain this gap on your CV?&rdquo;</Callout>
       <P>
@@ -77,21 +77,43 @@ function Body() {
 
       <H2 id="cogar">Cogar: a product, not a pitch</H2>
       <P>
-        I&apos;m Irish, from Dublin, although I&apos;ve lived in Amsterdam for
-        quite a few years now.
+        I&apos;m Irish, from Dublin, although I&apos;ve been living in
+        Amsterdam for quite a few years now.
       </P>
       <P>
-        Like many Irish people, I grew up with the language around me. Irish
-        is taught in schools, appears on road signs, and is woven into our
-        national identity. I was always good at Irish, and I made a conscious
-        effort to keep it central to my life rather than leave it behind in
-        the classroom. For a long time, I managed just that. Then I moved to
-        the Netherlands.
+        Like many Irish people, I grew up with the language around me.
+        It&apos;s taught in our schools, adorns our road signs and forms an
+        intrinsic part of our national identity. Irish was something I was
+        always quite good at, and I made a conscious effort to ensure that it
+        remained a part of my everyday life, rather than something I&apos;d
+        left behind in the classroom. For a long time, I managed just that.
+      </P>
+      <P>Then I moved to the Netherlands.</P>
+      <P>
+        Opportunities to actually speak the language became few and far
+        between. I&apos;d still read the odd book{" "}
+        <span lang="ga">as Gaeilge</span> and listen to Irish-language radio
+        when I had the time. Gradually, though, life got in the way. Other
+        priorities, other distractions, and an ever-growing sense of distance
+        from something that had always been quite important to me.
       </P>
       <P>
-        My opportunity to speak was peripheral. I still read Irish-language
-        books, while I read, but gradually other priorities and distractions
-        took over and a distance grew.
+        I was something of a lurker on social media, and Gael Twitter (before
+        the fall) represented one of my few remaining, albeit tentative,
+        connections to the Irish-speaking community. In retrospect, it was
+        probably the catalyst for the original idea.
+      </P>
+      <P>
+        Wouldn&apos;t it be great, though, if there were a little corner of
+        the internet where this was the norm, rather than the exception?
+        Somewhere where Irish wasn&apos;t a niche, a novelty or even
+        necessarily the subject of conversation, but simply the language in
+        which the conversation happened.
+      </P>
+      <P>Imagine.</P>
+      <P>
+        Now, if only there were a software developer of some description who
+        might be able to do something about that&hellip;
       </P>
       <P>
         There&apos;s a contradiction that has bothered me for years. We
@@ -150,9 +172,9 @@ function Body() {
         hundreds of smaller decisions involved in operating a real product.
       </P>
       <P>
-        And as both a last dance with, and a love letter to, &quot;old
-        school&quot; engineering, I built it myself. Time and effort. Energy
-        and accuracy. Care and attention. Cylons need not apply. Not on this
+        And as both a &quot;last dance&quot; with, and a love-letter to, &quot;old
+        school&quot; engineering...the craft I loved so well. I built it myself. Time and effort. Energy
+        and accuracy. Care and attention. Once more unto the breach. Cylons need not apply. Not on this
         one, anyway.
       </P>
       <P>

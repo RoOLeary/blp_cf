@@ -7,6 +7,7 @@ import { scope } from "./everything-is-within-scope";
 import { mnemonics } from "./five-mnemonics-to-mneumember";
 import { scopeStudio } from "./introducing-scope-studio";
 import { costOfIntelligence } from "./managing-the-cost-of-intelligence";
+import { mobileDemos } from "./mobile-scaffold-and-cultur27";
 import { microfrontends } from "./microfrontends-in-the-age-of-agentic-engineering";
 import { fada } from "./my-name-is-not-a-technical-limitation";
 import { sumOfParts } from "./the-product-is-the-sum-of-its-parts";
@@ -15,7 +16,7 @@ import type { Post } from "./types";
 
 export type { Post } from "./types";
 
-const allPosts: Post[] = [fada, microfrontends, forceMultiplied, baghail, scopeStudio, cogar, mnemonics, costOfIntelligence, sumOfParts, infra, flowpilot, gatekeeper, scope];
+const allPosts: Post[] = [mobileDemos, fada, microfrontends, forceMultiplied, baghail, scopeStudio, cogar, mnemonics, costOfIntelligence, sumOfParts, infra, flowpilot, gatekeeper, scope];
 
 export const posts: Post[] = allPosts.filter((post) => !post.draft);
 

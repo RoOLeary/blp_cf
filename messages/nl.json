@@ -48,24 +48,51 @@
         "description": "Mobiele apps en digitale producten bouwen, uitrollen en onderhouden.",
         "role": "Bouwen, uitrollen en onderhouden",
         "linkLabel": "Bezoek cogar.ie",
-        "showcase": {
-          "name": "Cogar",
-          "tagline": "Social media. Trí Ghaeilge."
-        },
         "summary": {
           "p1": "Ik breng mobiele producten van concept tot App Store en Google Play, en houd ze in productie draaiend: product discovery, technische architectuur, engineering, releasemanagement, infrastructuur en doorlopend onderhoud.",
           "p2": "De stack is modern en doordacht: React Native en Expo, TypeScript van begin tot eind, Supabase en Postgres achter de app, Cloudflare aan de edge, en CI/CD met EAS voor builds en over-the-air updates. Dezelfde partner die het product bouwt kan het uitrollen en onderhouden.",
-          "p3": "Cogar is een live voorbeeld van dat werk. Het is een onafhankelijk sociaal netwerk rond de Ierse taal, met meer dan 5.200 geregistreerde gebruikers op iOS en Android.",
-          "p4": "Als oprichter en enige ontwikkelaar neem ik de volledige levenscyclus voor mijn rekening: productarchitectuur, UX/UI, mobiele en backend-engineering, beveiliging, moderatie, analytics, App Store- en Play-releases en de dagelijkse operatie via Cogar Teicneolaíochta Ltd.",
-          "p5": "Gebouwd met React Native, Expo, TypeScript, Supabase en Cloudflare, met sociale feeds, profielen, berichten, groepen, evenementen, notificaties, media, moderatie en een geïntegreerd advertentieplatform.",
-          "p6": "End-to-end producteigenaarschap in de praktijk: een complexe app die bij duizenden mensen leeft, in productie wordt onderhouden en met ouderwets vakmanschap is gebouwd. Deze code schrijf ik zelf."
+          "p3": "De carrousel hierboven heeft drie lagen: Cogar in productie, een Busy Little Pixels mobile scaffold om snel nieuwe apps te starten, en Cultúr27 — een configureerbare event companion die continue engagement, beheerbaar content en optionele agentic helpers laat zien.",
+          "p4": "Samen beantwoorden ze verschillende vragen: kun je shippen en opereren? kun je delivery standaardiseren? kun je een product voor een specifiek domein configureren zonder telkens opnieuw te beginnen?",
+          "p5": "Op Cogar ben ik oprichter en enige ontwikkelaar. De demo’s delen dezelfde discipline: getypeerde React Native, Expo Router, EAS-pipelines, OTA-updates en grenzen die AI-hulp nuttig houden zonder de sleutels weg te geven."
         },
-        "images": {
-          "logo": "Cogar-logo",
-          "feed": "Cogar — feed",
-          "profile": "Cogar — profiel",
-          "compose": "Cogar — bericht opstellen",
-          "onboarding": "Cogar — onboarding"
+        "showcases": {
+          "cogar": {
+            "name": "Cogar",
+            "tagline": "Social media. Trí Ghaeilge.",
+            "blurb": "Een live Iers-talig sociaal netwerk op iOS en Android met meer dan 5.200 geregistreerde gebruikers — feeds, berichten, groepen, evenementen, moderatie en releases die ik zelf ship en onderhoud.",
+            "images": {
+              "logo": "Cogar-logo",
+              "feed": "Cogar — feed",
+              "profile": "Cogar — profiel",
+              "compose": "Cogar — bericht opstellen",
+              "onboarding": "Cogar — onboarding"
+            }
+          },
+          "mobileScaffold": {
+            "name": "Busy Little Pixels mobile scaffold",
+            "tagline": "Snel starten. Consistent shippen.",
+            "blurb": "Een interne starter voor snelle mobiele ontwikkeling: tab- en stack-navigatie, full-screen drawer, modale routes, toegankelijkheidstoggles en de Busy Little Pixels-designtaal — klaar voor CI/CD en EAS vanaf dag één.",
+            "images": {
+              "walkthrough": "Mobile scaffold — schermopname",
+              "explore": "Mobile scaffold — tab Explore",
+              "drawer": "Mobile scaffold — navigatielade",
+              "settings": "Mobile scaffold — instellingen"
+            }
+          },
+          "cultur27": {
+            "name": "Cultúr27",
+            "tagline": "Event companion & continue engagement.",
+            "blurb": "Een demofestival-app, volledig via admin te beheren, in het Iers en Engels, met programma-zoeken, persoonlijke schema’s, locaties en boekingen. Configureerbare agentic helpers beantwoorden vragen over het programma binnen duidelijke permissies — uitgerold op iOS en Android met dezelfde OTA-workflows als productie-apps.",
+            "images": {
+              "walkthrough": "Cultúr27 — schermopname",
+              "home": "Cultúr27 — home",
+              "programmeDay": "Cultúr27 — programma per dag",
+              "eventDetail": "Cultúr27 — eventdetail",
+              "search": "Cultúr27 — zoeken",
+              "mySchedule": "Cultúr27 — mijn schema",
+              "profile": "Cultúr27 — profiel"
+            }
+          }
         }
       },
       "consultancy": {
@@ -120,6 +147,7 @@
   "projectSheet": {
     "counter": "Project {current} / {total}",
     "showcase": "Voorbeeld",
+    "journalPostCta": "Lees de achtergrond",
     "close": "Project sluiten",
     "year": "Jaar",
     "role": "Rol",

@@ -260,6 +260,44 @@ export function CodeBlock({
   );
 }
 
+export function Video({
+  src,
+  alt,
+  poster,
+  label,
+  children,
+}: {
+  src: string;
+  alt: string;
+  poster?: string;
+  label?: string;
+  children?: ReactNode;
+}) {
+  return (
+    <figure className="my-10 border-2 border-black">
+      {label && (
+        <div className="border-b-2 border-black bg-black px-4 py-2 text-xs font-bold tracking-widest text-white uppercase">
+          {label}
+        </div>
+      )}
+      <video
+        src={src}
+        controls
+        playsInline
+        preload="metadata"
+        poster={poster}
+        aria-label={alt}
+        className="mx-auto block h-auto w-full max-w-md bg-neutral-100"
+      />
+      {children && (
+        <figcaption className="border-t-2 border-black px-4 py-3 text-sm leading-snug">
+          {children}
+        </figcaption>
+      )}
+    </figure>
+  );
+}
+
 export function Screenshot({
   src,
   alt,

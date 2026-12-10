@@ -386,9 +386,9 @@
         "title": "Taithí, Saineolas Teicniúil agus Dearadh Córas",
         "description": "Breis is 16 bliana ar gach leibhéal, ó scríobh an chóid go stiúradh na foirne. Iniúchtaí, athbhreithnithe ailtireachta agus treochláir phraiticiúla."
       },
-      "ai": {
-        "title": "Uathoibriú",
-        "description": "Comhtháthuithe LLM, cuardach i do dhoiciméid agus i do shonraí féin, agus uathoibrithe a nascann leis na huirlisí atá in úsáid ag d'fhoireann cheana féin."
+      "mobile": {
+        "title": "Forbairt Aipeanna Móibíleacha",
+        "description": "Aipeanna móibíleacha agus táirgí digiteacha a thógáil, a imscaradh agus a chothabháil."
       }
     },
     "cta": {

@@ -387,9 +387,9 @@
         "title": "Experience, Technical Expertise and System Design",
         "description": "Over 16 years at every level, from writing the code to running the team. Audits, architecture reviews and practical roadmaps."
       },
-      "ai": {
-        "title": "Automation",
-        "description": "LLM integrations, search over your own documents and data, and automations wired into the tools your team already uses."
+      "mobile": {
+        "title": "Mobile App Development",
+        "description": "Build, deploy and maintain mobile applications and digital products."
       }
     },
     "cta": {

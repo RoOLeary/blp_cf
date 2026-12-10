@@ -386,9 +386,9 @@
         "title": "Ervaring, technische expertise en systeemontwerp",
         "description": "Meer dan 16 jaar op elk niveau, van de code schrijven tot het team leiden. Audits, architectuurreviews en praktische roadmaps."
       },
-      "ai": {
-        "title": "Automatisering",
-        "description": "LLM-integraties, zoeken in je eigen documenten en data, en automatiseringen die aansluiten op de tools die je team al gebruikt."
+      "mobile": {
+        "title": "Mobiele app-ontwikkeling",
+        "description": "Mobiele apps en digitale producten bouwen, uitrollen en onderhouden."
       }
     },
     "cta": {

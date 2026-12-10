@@ -108,7 +108,7 @@ export async function getTechSkills() {
   ];
 }
 
-const services = ["engineering", "consultancy", "ai"];
+const services = ["engineering", "consultancy", "mobile"];
 
 const sectionHeading =
   "mb-12 uppercase text-5xl xl:text-6xl font-bold tracking-tighter print:mb-6 print:text-3xl";

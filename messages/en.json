@@ -274,7 +274,7 @@
           "role": "Founder & Developer",
           "description": "Independent Irish-language social network on iOS and Android — product architecture, engineering, and day-to-day operations end to end.",
           "highlights": {
-            "h1": "5,200+ registered users; feeds, profiles, messaging, groups, events, and moderation in production",
+            "h1": "5,225+ registered users; feeds, profiles, messaging, groups, events, and moderation in production",
             "h2": "React Native, Expo, TypeScript, Supabase, Postgres, and Cloudflare",
             "h3": "App Store and Play releases, analytics, security, and ongoing maintenance"
           }

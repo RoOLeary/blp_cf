@@ -46,7 +46,8 @@ function Body() {
         <ExtLink href="https://reactnative.dev/architecture/landing-page">
           New Architecture
         </ExtLink>
-        , which became the default with React Native 0.76 in October 2024, was
+        , which became the default (waaaaaaaaay back in pre-history) with React
+        Native 0.76 in October 2024, was
         something of a game-changer for those of us developing mobile
         applications with TypeScript.
       </P>
@@ -76,13 +77,21 @@ function Body() {
       <H2 id="technological-preferences">Some technological preferences</H2>
       <P>
         React Native, Expo, TypeScript and Zustand have become my preferred
-        combination for mobile application development.
+        weapons of choice for mobile application development.
+      </P>
+      <P>
+        Granted, I&apos;m a &ldquo;horses for courses&rdquo; kind of nerd. The
+        tool should meet the task; that said, I&apos;m not a Cylon. I have my
+        preferences. In an age where the machines are taking over completely,
+        allow me my little bit of joy.
       </P>
       <P>
         I&apos;m particularly fond of Zustand. Having worked with various
         approaches to state management over the years, I appreciate its relative
         simplicity, its minimal overhead and the absence of unnecessary
-        abstraction.
+        abstraction. A shout-out to RTK Query as well: for server state, caching
+        and data-fetching orchestration, it has more than earned its keep on
+        projects where that stack was the right fit.
       </P>
       <P>
         The ability to construct discrete, purpose-specific stores, selectively
@@ -119,7 +128,8 @@ function Body() {
       <H2 id="mobile-framework">Developing my own little mobile framework</H2>
       <P>
         Over the course of developing, deploying and maintaining mobile
-        applications, I&apos;ve accumulated a fairly substantial collection of
+        applications, I&apos;ve accumulated a <em>fairly</em> substantial
+        collection of
         components, utilities, architectural conventions and reusable patterns.
       </P>
       <P>

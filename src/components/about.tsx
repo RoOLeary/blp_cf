@@ -7,7 +7,7 @@ export async function About() {
   const techSkills = await getTechSkills();
 
   return (
-    <section id="about" className="px-4 py-20 md:px-8">
+    <section id="about" data-nav-edge="red" className="px-4 py-20 md:px-8">
       <div className="container mx-auto">
         <div className="grid grid-cols-12 gap-y-8 lg:gap-x-8">
           <div className="col-span-12 lg:col-span-5">

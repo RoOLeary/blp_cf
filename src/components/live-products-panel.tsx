@@ -32,6 +32,7 @@ export async function LiveProductsPanel() {
   return (
     <section
       aria-labelledby="live-products-heading"
+      data-nav-edge="red"
       className="border-t-8 border-red-600 bg-black px-4 py-20 text-white md:px-8"
     >
       <div className="container mx-auto">

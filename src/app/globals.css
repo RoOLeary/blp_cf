@@ -142,6 +142,7 @@ body {
     animation-timeline: --hero;
     animation-range: exit-crossing;
   }
+
 }
 
 .reading-progress {
@@ -168,6 +169,25 @@ body {
 @keyframes nav-divider-dock {
   to {
     opacity: 1;
+  }
+}
+
+/* Mobile: nav bottom rule follows section (see NavBorderSync + data-nav-edge) */
+@media (max-width: 767px) {
+  .site-nav {
+    transition: border-bottom-color 0.3s ease-in-out;
+  }
+
+  .site-nav.site-nav--edge-red {
+    border-bottom-color: rgb(220 38 38);
+  }
+
+  .site-nav.site-nav--edge-black {
+    border-bottom-color: rgb(0 0 0);
+  }
+
+  .nav-divider {
+    display: none;
   }
 }
 

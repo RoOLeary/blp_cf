@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import CookieConsentBanner from "@/components/cookie-consent-banner";
+import { NavBorderSync } from "@/components/nav-border-sync";
 import { ScrollToTop } from "@/components/scroll-to-top";
 import { SITE_NAME, SITE_URL } from "@/i18n/metadata";
 import { routing } from "@/i18n/routing";
@@ -78,6 +79,7 @@ export default async function RootLayout({
       <body>
         <NextIntlClientProvider>
           {children}
+          <NavBorderSync />
           <ScrollToTop />
           <CookieConsentBanner />
         </NextIntlClientProvider>

@@ -10,7 +10,11 @@ export async function Contact() {
   ];
 
   return (
-    <section id="contact" className="bg-red-600 px-4 py-20 text-white md:px-8">
+    <section
+      id="contact"
+      data-nav-edge="black"
+      className="bg-red-600 px-4 py-20 text-white md:px-8"
+    >
       <div className="container mx-auto">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-2">
           <div>

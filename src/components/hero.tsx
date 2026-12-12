@@ -9,7 +9,10 @@ export async function Hero() {
   const t = await getTranslations("hero");
 
   return (
-    <section className="hero-timeline relative overflow-clip border-b-8 border-red-600 bg-black text-white">
+    <section
+      data-nav-edge="red"
+      className="hero-timeline relative overflow-clip border-b-8 border-red-600 bg-black text-white"
+    >
       <div aria-hidden className="pointer-events-none absolute inset-0">
         <Particles
           particleColors={["#ffffff", "#dc2626"]}

@@ -236,7 +236,11 @@ export async function Work() {
   });
 
   return (
-    <section id="work" className="bg-black px-4 py-20 text-white md:px-8">
+    <section
+      id="work"
+      data-nav-edge="red"
+      className="bg-black px-4 py-20 text-white md:px-8"
+    >
       <div className="container mx-auto">
         <h2 className="mb-12 text-6xl font-bold tracking-tighter uppercase">
           {t("heading")}

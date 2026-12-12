@@ -5,7 +5,10 @@ export async function Footer() {
   const t = await getTranslations("footer");
 
   return (
-    <footer className="bg-black px-4 py-8 text-white md:pr-28 md:pl-8 print:hidden">
+    <footer
+      data-nav-edge="red"
+      className="bg-black px-4 py-8 text-white md:pr-28 md:pl-8 print:hidden"
+    >
       <div className="container mx-auto flex flex-col items-center justify-between gap-4 md:flex-row md:gap-8">
         <div className="space-y-1 text-center text-sm md:text-left">
           <p>

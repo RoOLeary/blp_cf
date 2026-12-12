@@ -9,7 +9,6 @@ import { Link, usePathname } from "@/i18n/navigation";
 type NavLink = { href: string; label: string };
 
 const ease = "ease-[cubic-bezier(0.76,0,0.24,1)]";
-const panelWidth = "w-[min(24rem,calc(100vw-4.5rem))]";
 
 export function MobileNav({ links }: { links: NavLink[] }) {
   const t = useTranslations("nav");
@@ -52,17 +51,19 @@ export function MobileNav({ links }: { links: NavLink[] }) {
         aria-controls="mobile-drawer"
         aria-label={open ? t("closeMenu") : t("openMenu")}
         onClick={() => setOpen((o) => !o)}
-        className="relative z-30 -mr-2 flex h-10 w-10 items-center justify-center"
+        className={`relative z-[60] -mr-2 flex h-10 w-10 items-center justify-center transition-colors duration-300 ${
+          open ? "bg-red-600" : ""
+        }`}
       >
         <span
-          className={`absolute h-0.5 w-7 bg-black transition-transform duration-500 ${ease} ${
-            open ? "rotate-45" : "-translate-y-1.5"
+          className={`absolute h-0.5 w-7 transition-transform duration-500 ${ease} ${
+            open ? "rotate-45 bg-white" : "-translate-y-1.5 bg-black"
           }`}
         />
         <span
           className={`absolute h-0.5 transition-all duration-500 ${ease} ${
             open
-              ? "w-7 -rotate-45 bg-black"
+              ? "w-7 -rotate-45 bg-white"
               : "w-4 translate-x-1.5 translate-y-1.5 bg-red-600"
           }`}
         />
@@ -71,15 +72,15 @@ export function MobileNav({ links }: { links: NavLink[] }) {
       <div
         aria-hidden
         onClick={() => setOpen(false)}
-        className={`fixed inset-0 z-0 bg-white/70 backdrop-blur-sm transition-opacity duration-500 ${
+        className={`fixed inset-0 z-40 bg-white/70 backdrop-blur-sm transition-opacity duration-500 ${
           open ? "opacity-100" : "pointer-events-none opacity-0"
         }`}
       />
 
       <div
         aria-hidden
-        className={`fixed top-0 left-0 z-10 h-dvh ${panelWidth} bg-red-600 transition-transform duration-700 ${ease} ${
-          open ? "translate-x-3 delay-0" : "-translate-x-full delay-150"
+        className={`fixed inset-y-0 left-0 z-[45] w-full bg-red-600 transition-transform duration-700 ${ease} ${
+          open ? "translate-x-0 delay-0" : "-translate-x-full delay-150"
         }`}
       />
 
@@ -89,11 +90,11 @@ export function MobileNav({ links }: { links: NavLink[] }) {
         aria-modal="true"
         aria-label={t("siteNavigation")}
         inert={!open}
-        className={`fixed top-0 left-0 z-20 flex h-dvh ${panelWidth} flex-col bg-black text-white transition-transform duration-700 ${ease} ${
+        className={`fixed inset-y-0 left-0 z-50 flex h-dvh w-full flex-col bg-black text-white transition-transform duration-700 ${ease} ${
           open ? "translate-x-0 delay-100" : "-translate-x-full delay-0"
         }`}
       >
-        <div className="flex items-center border-b border-white/20 px-6 py-4">
+        <div className="flex items-center border-b border-white/20 py-4 pr-16 pl-6">
           <span className="font-display text-xl font-bold tracking-tighter">
             busy<span className="text-red-600">little</span>pixels
           </span>
@@ -156,9 +157,10 @@ export function MobileNav({ links }: { links: NavLink[] }) {
               </a>
             ))}
           </div>
-          <div className="absolute right-6 bottom-10 h-10 w-10 bg-red-600">
-            <div className="absolute -right-2 -bottom-2 h-4 w-4 bg-white" />
-          </div>
+          <div
+            aria-hidden
+            className="absolute right-4 bottom-8 size-4 bg-red-600 motion-safe:animate-blink"
+          />
         </div>
       </div>
     </div>

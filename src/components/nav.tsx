@@ -15,7 +15,7 @@ export async function Nav() {
   ];
 
   return (
-    <nav className="fixed top-0 left-0 z-50 w-full border-b border-black bg-white [view-transition-name:site-header] print:hidden">
+    <nav className="site-nav fixed top-0 left-0 z-50 w-full border-b border-black bg-white [view-transition-name:site-header] print:hidden">
       <div
         aria-hidden
         className="nav-divider pointer-events-none absolute inset-x-0 top-full h-2 bg-red-600 opacity-0"

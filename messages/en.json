@@ -469,7 +469,7 @@
     }
   },
   "blog": {
-    "eyebrow": "Busy Little Pixels / Journal",
+    "eyebrowJournal": "Journal",
     "wordmark": "journal",
     "lead": "Notes on product engineering, architecture and building with AI. Practical thinking, minus the hype.",
     "latest": "Latest",

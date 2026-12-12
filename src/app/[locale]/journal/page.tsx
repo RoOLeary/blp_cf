@@ -54,7 +54,8 @@ export default async function Journal({
           </div>
           <div className="relative container mx-auto px-4 pt-32 pb-12 md:px-8 md:pt-40 md:pb-16">
             <p className="mb-6 text-sm tracking-widest text-white/70 uppercase">
-              {t("eyebrow")}
+              busy<span className="text-red-600">little</span>pixels /{" "}
+              {t("eyebrowJournal")}
             </p>
             <div className="grid grid-cols-12 gap-y-8 md:gap-x-8">
               <div className="@container col-span-12 md:col-span-8">

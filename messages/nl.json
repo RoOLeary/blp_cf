@@ -468,7 +468,7 @@
     }
   },
   "blog": {
-    "eyebrow": "Busy Little Pixels / Journal",
+    "eyebrowJournal": "Journal",
     "wordmark": "journal",
     "lead": "Notities over product engineering, architectuur en bouwen met AI. Praktisch denkwerk, zonder de hype.",
     "latest": "Nieuwste",

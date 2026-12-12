@@ -52,7 +52,11 @@ const FILL: Record<string, string> = {
 
 let baubleIndex = 0;
 const treePixels = TREE.flatMap((row, y) => {
-  const lastFoliage = Math.max(row.lastIndexOf("G"), row.lastIndexOf("r"), row.lastIndexOf("y"));
+  const lastFoliage = Math.max(
+    row.lastIndexOf("G"),
+    row.lastIndexOf("r"),
+    row.lastIndexOf("y"),
+  );
   return row.split("").flatMap((c, x) => {
     if (c === ".") return [];
     const shaded = c === "G" && x >= lastFoliage - 1;
@@ -98,25 +102,57 @@ export function PixelTree() {
   );
 }
 
-const FLAKE_COUNT = 48;
+// Two rows of mounds with mismatched spacing so the repeat isn't obvious, on a solid base.
+const DRIFT_BACKGROUND = [
+  "radial-gradient(20px 6px at 50% 100%, #fff 96%, transparent) 0 100% / 40px 8px repeat-x",
+  "radial-gradient(30px 8px at 50% 100%, #fff 96%, transparent) 17px 100% / 66px 8px repeat-x",
+  "linear-gradient(#fff, #fff) 0 100% / 100% 2px no-repeat",
+].join(", ");
 
-export function Snow() {
+export function SnowDrift() {
   const festive = useFestiveSeason();
   if (!festive) return null;
 
   return (
-    <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
+    <div
+      aria-hidden
+      className="pointer-events-none absolute inset-x-0 bottom-0 h-2"
+      style={{ background: DRIFT_BACKGROUND }}
+    />
+  );
+}
+
+const FLAKE_COUNT = 48;
+
+export function Snow({
+  fall = "68px",
+  slowdown = 1,
+  flakeClassName = "bg-neutral-300",
+}: {
+  fall?: string;
+  slowdown?: number;
+  flakeClassName?: string;
+}) {
+  const festive = useFestiveSeason();
+  if (!festive) return null;
+
+  return (
+    <div
+      aria-hidden
+      className="pointer-events-none absolute inset-0 overflow-hidden"
+      style={{ "--fall": fall } as CSSProperties}
+    >
       {Array.from({ length: FLAKE_COUNT }, (_, i) => (
         <span
           key={i}
-          className="xmas-flake absolute -top-1 bg-neutral-300"
+          className={`xmas-flake absolute -top-1 ${flakeClassName}`}
           style={
             {
               left: `${((i * 37) % 100) + (i % 3) * 0.3}%`,
               width: i % 4 === 0 ? 3 : 2,
               height: i % 4 === 0 ? 3 : 2,
-              "--fall-duration": `${3 + ((i * 13) % 7) * 0.5}s`,
-              "--fall-delay": `${-((i * 7) % 23) * 0.3}s`,
+              "--fall-duration": `${(3 + ((i * 13) % 7) * 0.5) * slowdown}s`,
+              "--fall-delay": `${-((i * 7) % 23) * 0.3 * slowdown}s`,
               "--drift": `${(i % 2 ? 1 : -1) * (4 + (i % 5) * 2)}px`,
             } as CSSProperties
           }
@@ -139,7 +175,10 @@ export function ChristmasLights() {
       className="xmas-wire pointer-events-none absolute inset-x-0 top-full flex h-7 overflow-hidden"
     >
       {Array.from({ length: BULB_COUNT }, (_, i) => (
-        <div key={i} className="flex w-12 shrink-0 flex-col items-center pt-[7px]">
+        <div
+          key={i}
+          className="flex w-12 shrink-0 flex-col items-center pt-[7px]"
+        >
           <span className="h-[3px] w-[4px] bg-black" />
           <span
             className="xmas-bulb h-[9px] w-[6px] rounded-full"

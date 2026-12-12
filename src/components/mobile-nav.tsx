@@ -2,6 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
+import { PixelTree, Snow, SnowDrift } from "@/components/christmas";
 import { navTransition } from "@/components/page-transition";
 import { socials } from "@/components/socials";
 import { Link, usePathname } from "@/i18n/navigation";
@@ -94,46 +95,55 @@ export function MobileNav({ links }: { links: NavLink[] }) {
           open ? "translate-x-0 delay-100" : "-translate-x-full delay-0"
         }`}
       >
-        <div className="flex items-center border-b border-red-600 py-4 pr-16 pl-6">
-          <span className="font-display text-xl font-bold tracking-tighter">
-            busy<span className="text-red-600">little</span>pixels
-          </span>
-        </div>
+        <div className="relative flex flex-1 flex-col">
+          <Snow fall="100dvh" slowdown={2.5} flakeClassName="bg-white/50" />
+          <SnowDrift />
+          <div className="flex h-[61px] items-center gap-1.5 border-b border-red-600 pr-16 pl-6">
+            <span className="font-display text-xl font-bold tracking-tighter">
+              busy<span className="text-red-600">little</span>pixels
+            </span>
+            <PixelTree />
+          </div>
 
-        <ol className="flex flex-1 flex-col justify-center gap-2 px-6">
-          {links.map((link, i) => {
-            const active = pathname === link.href;
-            return (
-              <li
-                key={link.href}
-                style={{ transitionDelay: open ? `${300 + i * 70}ms` : "0ms" }}
-                className={`transition-all duration-500 ${ease} ${
-                  open ? "translate-x-0 opacity-100" : "-translate-x-8 opacity-0"
-                }`}
-              >
-                <Link
-                  ref={i === 0 ? firstLinkRef : undefined}
-                  href={link.href}
-                  transitionTypes={navTransition(link.href)}
-                  onClick={() => setOpen(false)}
-                  aria-current={active ? "page" : undefined}
-                  className="group flex items-baseline gap-4 py-1 focus:outline-none"
+          <ol className="flex flex-1 flex-col justify-center gap-2 px-6">
+            {links.map((link, i) => {
+              const active = pathname === link.href;
+              return (
+                <li
+                  key={link.href}
+                  style={{
+                    transitionDelay: open ? `${300 + i * 70}ms` : "0ms",
+                  }}
+                  className={`transition-all duration-500 ${ease} ${
+                    open
+                      ? "translate-x-0 opacity-100"
+                      : "-translate-x-8 opacity-0"
+                  }`}
                 >
-                  <span className="w-6 text-sm font-bold text-red-600 tabular-nums">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                  <span
-                    className={`text-5xl font-bold tracking-tighter uppercase transition-[color,transform] duration-300 group-hover:translate-x-2 group-hover:text-red-600 group-focus-visible:translate-x-2 group-focus-visible:text-red-600 ${
-                      active ? "text-red-600" : ""
-                    }`}
+                  <Link
+                    ref={i === 0 ? firstLinkRef : undefined}
+                    href={link.href}
+                    transitionTypes={navTransition(link.href)}
+                    onClick={() => setOpen(false)}
+                    aria-current={active ? "page" : undefined}
+                    className="group flex items-baseline gap-4 py-1 focus:outline-none"
                   >
-                    {link.label}
-                  </span>
-                </Link>
-              </li>
-            );
-          })}
-        </ol>
+                    <span className="w-6 text-sm font-bold text-red-600 tabular-nums">
+                      {String(i + 1).padStart(2, "0")}
+                    </span>
+                    <span
+                      className={`text-5xl font-bold tracking-tighter uppercase transition-[color,transform] duration-300 group-hover:translate-x-2 group-hover:text-red-600 group-focus-visible:translate-x-2 group-focus-visible:text-red-600 ${
+                        active ? "text-red-600" : ""
+                      }`}
+                    >
+                      {link.label}
+                    </span>
+                  </Link>
+                </li>
+              );
+            })}
+          </ol>
+        </div>
 
         <div
           style={{ transitionDelay: open ? "650ms" : "0ms" }}

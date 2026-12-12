@@ -198,6 +198,7 @@ body {
   background-size: 48px 12px;
 }
 
+
 .xmas-bulb {
   background: currentColor;
   box-shadow: 0 0 6px 1px currentColor;
@@ -248,10 +249,10 @@ body {
 
 @keyframes xmas-snowfall {
   50% {
-    transform: translate(var(--drift), 32px);
+    transform: translate(var(--drift), calc(var(--fall) / 2));
   }
   to {
-    transform: translate(0, 68px);
+    transform: translate(0, var(--fall));
   }
 }
 

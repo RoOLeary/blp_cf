@@ -42,21 +42,29 @@
   "liveProducts": {
     "ariaLabel": "Live producten",
     "heading": "Nu live",
-    "lead": "Productie-apps en frameworks die je vandaag kunt openen — geen mock-ups in een deck.",
     "cogar": {
       "name": "Cogar",
       "tagline": "Social media. Trí Ghaeilge.",
-      "host": "cogar.ie"
+      "host": "cogar.ie",
+      "linkLabel": "cogar.ie"
     },
     "comhdhail": {
       "name": "Comhdháil",
       "tagline": "Conferenties & events",
-      "host": "comhdail.busylittlepixels.com"
+      "host": "comhdail.busylittlepixels.com",
+      "linkLabel": "comhdail.busylittlepixels.com"
     },
     "cisean": {
       "name": "Ciseán",
       "tagline": "Storefront & shopping",
-      "host": "cisean.busylittlepixels.com"
+      "host": "cisean.busylittlepixels.com",
+      "linkLabel": "cisean.busylittlepixels.com"
+    },
+    "scopestudio": {
+      "name": "ScopeStudio",
+      "tagline": "Agentische specificaties. Agentified",
+      "host": "scopestudio.busylittlepixels.com",
+      "linkLabel": "scopestudio.busylittlepixels.com"
     }
   },
   "work": {

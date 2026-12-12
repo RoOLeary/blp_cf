@@ -42,21 +42,29 @@
   "liveProducts": {
     "ariaLabel": "Táirgí beo",
     "heading": "Beo anois",
-    "lead": "Aipeanna agus creatlacha atá le feiceáil inniu — ní mock-ups i bplé-chárta.",
     "cogar": {
       "name": "Cogar",
       "tagline": "Meáin shóisialta. Trí Ghaeilge.",
-      "host": "cogar.ie"
+      "host": "cogar.ie",
+      "linkLabel": "cogar.ie"
     },
     "comhdhail": {
       "name": "Comhdháil",
       "tagline": "Comhdhálacha & imeachtaí",
-      "host": "comhdail.busylittlepixels.com"
+      "host": "comhdail.busylittlepixels.com",
+      "linkLabel": "comhdail.busylittlepixels.com"
     },
     "cisean": {
       "name": "Ciseán",
       "tagline": "Siopa móibíleach",
-      "host": "cisean.busylittlepixels.com"
+      "host": "cisean.busylittlepixels.com",
+      "linkLabel": "cisean.busylittlepixels.com"
+    },
+    "scopestudio": {
+      "name": "ScopeStudio",
+      "tagline": "Sonraíochtaí gníomhaireachta. Agentified",
+      "host": "scopestudio.busylittlepixels.com",
+      "linkLabel": "scopestudio.busylittlepixels.com"
     }
   },
   "work": {

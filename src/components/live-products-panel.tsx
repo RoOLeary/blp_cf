@@ -1,9 +1,27 @@
+import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 
 const products = [
-  { id: "cogar", href: "https://cogar.ie" },
-  { id: "comhdhail", href: "https://comhdail.busylittlepixels.com/" },
-  { id: "cisean", href: "https://cisean.busylittlepixels.com/" },
+  {
+    id: "cogar",
+    href: "https://cogar.ie",
+    image: "/CogarIMG_6935.PNG",
+  },
+  {
+    id: "comhdhail",
+    href: "https://comhdail.busylittlepixels.com/",
+    image: "/comhdhail/home.png",
+  },
+  {
+    id: "cisean",
+    href: "https://cisean.busylittlepixels.com/",
+    image: "/cisean/01-home.png",
+  },
+  {
+    id: "scopestudio",
+    href: "https://scopestudio.busylittlepixels.com/",
+    image: "/scope-studio/overview.png",
+  },
 ] as const;
 
 const pad = (n: number) => String(n).padStart(2, "0");
@@ -14,12 +32,12 @@ export async function LiveProductsPanel() {
   return (
     <section
       aria-labelledby="live-products-heading"
-      className="border-t-8 border-red-600 bg-white text-black"
+      className="border-t-8 border-red-600 bg-black px-4 py-20 text-white md:px-8"
     >
-      <div className="flex flex-col gap-0 border-b-2 border-black lg:flex-row lg:items-end lg:justify-between">
+      <div className="container mx-auto">
         <h2
           id="live-products-heading"
-          className="flex items-center gap-3 border-b-2 border-black px-4 py-5 text-4xl font-bold tracking-tighter uppercase sm:gap-4 sm:px-8 sm:py-6 sm:text-5xl lg:border-b-0 lg:text-6xl"
+          className="mb-12 flex items-center gap-3 text-6xl font-bold tracking-tighter uppercase sm:gap-4"
         >
           <span
             aria-hidden
@@ -27,49 +45,54 @@ export async function LiveProductsPanel() {
           />
           {t("heading")}
         </h2>
-        <p className="px-4 py-4 text-sm leading-snug text-black/60 sm:px-8 sm:py-6 lg:max-w-md lg:text-right lg:text-base">
-          {t("lead")}
-        </p>
-      </div>
 
-      <div className="grid grid-cols-1 gap-0 md:grid-cols-3">
-        {products.map((product, index) => (
-          <a
-            key={product.id}
-            href={product.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group relative flex min-h-[min(52vw,17rem)] flex-col border-b-2 border-black p-6 transition-colors duration-300 hover:bg-black hover:text-white md:min-h-[22rem] md:border-r-2 md:border-b-0 md:p-8 md:last:border-r-0 lg:p-10"
-          >
-            <span
-              aria-hidden
-              className="font-display text-7xl leading-none font-bold text-red-600 md:text-8xl"
+        <ul
+          aria-label={t("ariaLabel")}
+          className="live-products-track -mx-4 flex snap-x snap-mandatory scroll-px-4 gap-4 overflow-x-auto px-4 py-2 [scrollbar-width:none] md:-mx-8 md:scroll-px-8 md:px-8 lg:mx-0 lg:grid lg:grid-cols-2 lg:gap-y-8 lg:overflow-visible lg:px-0 lg:py-0 xl:grid-cols-4 [&::-webkit-scrollbar]:hidden"
+        >
+          {products.map((product, index) => (
+            <li
+              key={product.id}
+              className="w-[80%] shrink-0 snap-start sm:w-[45%] md:w-[42%] lg:w-auto"
             >
-              {pad(index + 1)}
-            </span>
-
-            <span className="mt-6 block size-2.5 bg-red-600 transition-colors group-hover:bg-white" />
-
-            <div className="mt-auto pt-8">
-              <p className="text-3xl font-bold tracking-tighter md:text-4xl">
-                {t(`${product.id}.name`)}
-              </p>
-              <p className="mt-2 text-base leading-snug text-black/65 group-hover:text-white/75 md:text-lg">
-                {t(`${product.id}.tagline`)}
-              </p>
-            </div>
-
-            <p className="mt-8 flex items-center justify-between gap-4 border-t border-black/15 pt-4 text-xs tracking-widest uppercase group-hover:border-white/25">
-              <span>{t(`${product.id}.host`)}</span>
-              <span
-                aria-hidden
-                className="text-base transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              <a
+                href={product.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="live-product-card group block w-full focus-visible:outline-none"
               >
-                ↗
-              </span>
-            </p>
-          </a>
-        ))}
+                <div className="live-product-art shimmer relative mb-4 flex aspect-square items-center justify-center overflow-hidden bg-neutral-100 group-hover:bg-red-600 group-focus-visible:bg-red-600">
+                  <Image
+                    src={product.image}
+                    alt=""
+                    fill
+                    sizes="(min-width: 1024px) 33vw, (min-width: 640px) 45vw, 80vw"
+                    className="z-0 object-contain py-[6%] drop-shadow-xl transition-opacity duration-300 ease-in-out group-hover:opacity-25 group-focus-visible:opacity-25"
+                  />
+                  <div
+                    aria-hidden
+                    className="pointer-events-none absolute inset-0 z-[1] bg-black/20 transition-opacity duration-300 ease-in-out group-hover:opacity-0 group-focus-visible:opacity-0"
+                  />
+                  <span
+                    aria-hidden
+                    className="relative z-[2] text-8xl font-bold tracking-tighter text-red-600 transition-colors duration-300 ease-in-out group-hover:text-white group-focus-visible:text-white"
+                  >
+                    {pad(index + 1)}
+                  </span>
+                  <span className="absolute right-[12%] bottom-[12%] left-[12%] z-[2] truncate font-mono text-sm font-medium text-white underline decoration-2 underline-offset-4 opacity-0 transition-opacity duration-300 ease-in-out group-hover:opacity-100 group-focus-visible:opacity-100">
+                    {t(`${product.id}.linkLabel`)}{" "}
+                    <span aria-hidden>↗</span>
+                  </span>
+                </div>
+
+                <h3 className="mb-2 text-xl font-bold transition-colors duration-300 ease-in-out group-hover:text-red-600 group-focus-visible:text-red-600">
+                  {t(`${product.id}.name`)}
+                </h3>
+                <p className="text-neutral-400">{t(`${product.id}.tagline`)}</p>
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

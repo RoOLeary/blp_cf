@@ -51,7 +51,7 @@
         "summary": {
           "p1": "Tugaim táirgí móibíleacha ón gcoincheap go dtí an App Store agus Google Play, agus coinním iad ag feidhmiú sa táirgeadh: fionnachtain táirge, ailtireacht theicniúil, innealtóireacht, bainistíocht eisiúna, bonneagar agus cothabháil leanúnach.",
           "p2": "Tá an chruach nua-aimseartha agus dúnta: React Native agus Expo, TypeScript ó cheann ceann, Supabase agus Postgres taobh thiar den aip, Cloudflare ag an imeall, agus CI/CD le EAS le haghaidh tógálacha agus uasdátú thar an aer. Is féidir leis an gcomhpháirtí céanna a thógann an táirge é a imscaradh agus a chothabháil.",
-          "p3": "Clúdaíonn an tríshlis sa charúsel thuas trí shraith: Cogar sa táirgeadh, scafall móibíleach Busy Little Pixels chun aipeanna nua a thosú go tapa, agus Cultúr27 — comhghleacaí imeachta inléirithe a thaispeánann rannpháirtíocht leanúnach, ábhar faoi riarachán agus cúntóirí gníomhacha roghnacha.",
+          "p3": "Clúdaíonn an carúsel thuas ceithre shraith: Cogar sa táirgeadh, scafall móibíleach Busy Little Pixels chun aipeanna nua a thosú go tapa, Cultúr27 — comhghleacaí féile inléirithe — agus Comhdháil, creat plug-and-play do chomhdhálacha agus imeachtaí, le comhéadain agus bonneagar mar roghanna den chéad ghrád seachas aon chruach glasáilte amháin.",
           "p4": "Le chéile freagraíonn siad ceisteanna difriúla: an féidir leat seoladh agus oibriú? an féidir leat seachadadh a chaighdeánú? an féidir leat táirge a chumrú do réimse sonrach gan an roth a athfheistiú gach uair?",
           "p5": "Mar bhunaitheoir agus an t-aon fhorbróir ar Cogar, is liomsa an saolré iomlán ann. Roinnionn na taispeántais an smacht innealtóireachta céanna: React Native cláraithe, Expo Router, píblínte EAS, uasdátuithe OTA, agus teorainneacha a choinníonn cúnamh AI úsáideach gan na heochracha a thabhairt dó."
         },
@@ -91,6 +91,21 @@
               "search": "Cultúr27 — cuardach",
               "mySchedule": "Cultúr27 — mo chlár",
               "profile": "Cultúr27 — próifíl"
+            }
+          },
+          "comhdhail": {
+            "name": "Comhdháil",
+            "tagline": "Plug-and-play do chomhdhálacha/imeachtaí.",
+            "blurb": "Creat plug-and-play do chomhdhálacha agus imeachtaí: pas suaitheantais agus scanadh dorais, clár de réir lae agus rian, eolaire cainteoirí agus taispeántóirí, líonrú san aip, nuacht bheo, agus lounge na meán. Is cruinniú mullaigh ficseanúil i mBaile Átha Cliath an taispeáint; tógadh cruth an táirge le hathchraiceannú agus imscaradh.",
+            "images": {
+              "walkthrough": "Comhdháil — taifeadadh scáileáin",
+              "home": "Comhdháil — baile",
+              "sessions": "Comhdháil — seisiúin an lae",
+              "session": "Comhdháil — mionsonraí seisiúin",
+              "connect": "Comhdháil — iarratas ceangail",
+              "badge": "Comhdháil — pas suaitheantais",
+              "news": "Comhdháil — nuacht bheo",
+              "profile": "Comhdháil — próifíl toscaire"
             }
           }
         }

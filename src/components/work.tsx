@@ -118,7 +118,7 @@ const projectData: {
       "LLM / agent helpers",
     ],
     href: "https://cogar.ie",
-    journalPost: "mobile-scaffold-and-cultur27",
+    journalPost: "comhdhail-conference-scaffold",
     images: [],
     showcases: [
       {
@@ -186,6 +186,37 @@ const projectData: {
             fit: "contain",
           },
           { key: "profile", src: "/cultur27/profile.png", fit: "contain" },
+        ],
+      },
+      {
+        id: "comhdhail",
+        images: [
+          {
+            key: "walkthrough",
+            src: "/comhdhail/walkthrough.mp4",
+            kind: "video",
+            fit: "contain",
+            poster: "/comhdhail/home.png",
+          },
+          { key: "home", src: "/comhdhail/home.png", fit: "contain" },
+          {
+            key: "sessions",
+            src: "/comhdhail/sessions.png",
+            fit: "contain",
+          },
+          { key: "session", src: "/comhdhail/session.png", fit: "contain" },
+          {
+            key: "connect",
+            src: "/comhdhail/connect.png",
+            fit: "contain",
+          },
+          { key: "badge", src: "/comhdhail/badge.png", fit: "contain" },
+          { key: "news", src: "/comhdhail/news.png", fit: "contain" },
+          {
+            key: "profile",
+            src: "/comhdhail/profile.png",
+            fit: "contain",
+          },
         ],
       },
     ],

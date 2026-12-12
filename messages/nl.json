@@ -51,7 +51,7 @@
         "summary": {
           "p1": "Ik breng mobiele producten van concept tot App Store en Google Play, en houd ze in productie draaiend: product discovery, technische architectuur, engineering, releasemanagement, infrastructuur en doorlopend onderhoud.",
           "p2": "De stack is modern en doordacht: React Native en Expo, TypeScript van begin tot eind, Supabase en Postgres achter de app, Cloudflare aan de edge, en CI/CD met EAS voor builds en over-the-air updates. Dezelfde partner die het product bouwt kan het uitrollen en onderhouden.",
-          "p3": "De carrousel hierboven heeft drie lagen: Cogar in productie, een Busy Little Pixels mobile scaffold om snel nieuwe apps te starten, en Cultúr27 — een configureerbare event companion die continue engagement, beheerbaar content en optionele agentic helpers laat zien.",
+          "p3": "De carrousel hierboven heeft vier lagen: Cogar in productie, een Busy Little Pixels mobile scaffold om snel nieuwe apps te starten, Cultúr27 — een configureerbare festival-companion — en Comhdháil, een plug-and-play framework voor conferenties en events, waarbij interfaces en infrastructuur first-class opties zijn in plaats van één vastgezette stack.",
           "p4": "Samen beantwoorden ze verschillende vragen: kun je shippen en opereren? kun je delivery standaardiseren? kun je een product voor een specifiek domein configureren zonder telkens opnieuw te beginnen?",
           "p5": "Op Cogar ben ik oprichter en enige ontwikkelaar. De demo’s delen dezelfde discipline: getypeerde React Native, Expo Router, EAS-pipelines, OTA-updates en grenzen die AI-hulp nuttig houden zonder de sleutels weg te geven."
         },
@@ -91,6 +91,21 @@
               "search": "Cultúr27 — zoeken",
               "mySchedule": "Cultúr27 — mijn schema",
               "profile": "Cultúr27 — profiel"
+            }
+          },
+          "comhdhail": {
+            "name": "Comhdháil",
+            "tagline": "Plug-and-play voor conferenties/events.",
+            "blurb": "Een plug-and-play framework voor conferenties en events: badge en deurscan, programma per dag en track, sprekers- en exposantendirectory, netwerken in de app, live nieuws en een medialounge. De demo is een fictieve top in Dublin; de productvorm is gebouwd om opnieuw te stylen en uit te rollen.",
+            "images": {
+              "walkthrough": "Comhdháil — schermopname",
+              "home": "Comhdháil — home",
+              "sessions": "Comhdháil — sessies per dag",
+              "session": "Comhdháil — sessiedetail",
+              "connect": "Comhdháil — connectieverzoek",
+              "badge": "Comhdháil — badgepas",
+              "news": "Comhdháil — live nieuws",
+              "profile": "Comhdháil — afgevaardigdenprofiel"
             }
           }
         }

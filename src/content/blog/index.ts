@@ -2,6 +2,7 @@ import { baghail } from "./baghail";
 import { flowpilot } from "./a-simple-example-with-flowpilot";
 import { gatekeeper } from "./building-agents-that-know-their-limits";
 import { cogar } from "./can-you-explain-this-gap-on-your-cv";
+import { comhdhail } from "./comhdhail-conference-scaffold";
 import { forceMultiplied } from "./engineering-leadership-force-multiplied-developer";
 import { scope } from "./everything-is-within-scope";
 import { mnemonics } from "./five-mnemonics-to-mneumember";
@@ -16,7 +17,7 @@ import type { Post } from "./types";
 
 export type { Post } from "./types";
 
-const allPosts: Post[] = [mobileDemos, fada, microfrontends, forceMultiplied, baghail, scopeStudio, cogar, mnemonics, costOfIntelligence, sumOfParts, infra, flowpilot, gatekeeper, scope];
+const allPosts: Post[] = [comhdhail, mobileDemos, fada, microfrontends, forceMultiplied, baghail, scopeStudio, cogar, mnemonics, costOfIntelligence, sumOfParts, infra, flowpilot, gatekeeper, scope];
 
 export const posts: Post[] = allPosts.filter((post) => !post.draft);
 

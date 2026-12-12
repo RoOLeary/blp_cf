@@ -52,7 +52,7 @@
         "summary": {
           "p1": "I take mobile products from concept through the App Store and Google Play, and keep them running in production: product discovery, technical architecture, engineering, release management, infrastructure and ongoing maintenance.",
           "p2": "The stack is modern and deliberate: React Native and Expo, TypeScript end to end, Supabase and Postgres behind the app, Cloudflare at the edge, and CI/CD with EAS for builds and over-the-air updates. The same partner who builds the product can deploy it and look after it.",
-          "p3": "The carousel above spans three layers: Cogar in production (live social product, thousands of users), a Busy Little Pixels mobile scaffold for starting new apps quickly with consistent navigation and delivery, and Cultúr27 — a configurable event companion that shows continuous engagement, admin-driven content and optional agentic helpers.",
+          "p3": "The carousel above spans four layers: Cogar in production (live social product, thousands of users), a Busy Little Pixels mobile scaffold for starting new apps quickly, Cultúr27 — a configurable festival companion — and Comhdháil, a plug-and-play framework for conferences and events, with the interfaces and infrastructure treated as first-class options rather than a single locked stack.",
           "p4": "Together they answer different questions hiring managers ask: can you ship and operate? can you standardise delivery? can you configure a product for a specific domain without reinventing the wheel each time?",
           "p5": "As founder and sole developer on Cogar, I own the full lifecycle there. The demos share the same engineering discipline: typed React Native, Expo Router, EAS pipelines, OTA updates, and boundaries that keep AI assistance helpful without handing it the keys."
         },
@@ -92,6 +92,21 @@
               "search": "Cultúr27 — search",
               "mySchedule": "Cultúr27 — my schedule",
               "profile": "Cultúr27 — profile"
+            }
+          },
+          "comhdhail": {
+            "name": "Comhdháil",
+            "tagline": "Plug-and-play for conferences/events.",
+            "blurb": "A plug-and-play framework for conferences and events: badge and door scan, programme by day and track, speaker and exhibitor directories, in-app networking, live news, and a media lounge. The demonstration is a fictional Dublin summit; the product shape is built to re-skin and deploy.",
+            "images": {
+              "walkthrough": "Comhdháil — screen recording walkthrough",
+              "home": "Comhdháil — home",
+              "sessions": "Comhdháil — sessions by day",
+              "session": "Comhdháil — session detail",
+              "connect": "Comhdháil — connection request",
+              "badge": "Comhdháil — badge pass",
+              "news": "Comhdháil — live news",
+              "profile": "Comhdháil — delegate profile"
             }
           }
         }

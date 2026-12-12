@@ -239,22 +239,108 @@ export function Formula({
   );
 }
 
+type CodeLang = "ts" | "sql";
+
+const TS_KEYWORDS = new Set(
+  "const let var function return if else for while of in new export import from type as async await null undefined true false readonly typeof".split(
+    " ",
+  ),
+);
+
+const SQL_KEYWORDS = new Set(
+  "create or replace function returns return language immutable as declare begin end if then else loop for in not and exists select from where update set policy on using is null true false integer text boolean char_length left substr upper abs any coalesce sum unnest with".split(
+    " ",
+  ),
+);
+
+const TOKEN_CLASS = {
+  comment: "text-neutral-500 italic",
+  string: "text-amber-200",
+  number: "text-sky-300",
+  keyword: "text-red-400",
+  fn: "text-white font-bold",
+} as const;
+
+function highlight(code: string, lang: CodeLang): ReactNode[] {
+  const comment = lang === "sql" ? String.raw`--[^\n]*` : String.raw`\/\/[^\n]*|\/\*[\s\S]*?\*\/`;
+  const pattern = new RegExp(
+    [
+      `(${comment})`,
+      String.raw`("(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|` + "`(?:\\\\.|[^`\\\\])*`)",
+      String.raw`(\b0x[0-9a-fA-F]+\b|\b\d+(?:\.\d+)?\b)`,
+      String.raw`([A-Za-z_$][\w$]*)`,
+    ].join("|"),
+    "g",
+  );
+  const keywords = lang === "sql" ? SQL_KEYWORDS : TS_KEYWORDS;
+  const nodes: ReactNode[] = [];
+  let last = 0;
+  for (const match of code.matchAll(pattern)) {
+    const [text, isComment, isString, isNumber, word] = match;
+    const index = match.index ?? 0;
+    if (index > last) nodes.push(code.slice(last, index));
+    let kind: keyof typeof TOKEN_CLASS | null = null;
+    if (isComment) kind = "comment";
+    else if (isString) kind = "string";
+    else if (isNumber) kind = "number";
+    else if (word) {
+      const key = lang === "sql" ? word.toLowerCase() : word;
+      if (keywords.has(key)) kind = "keyword";
+      else if (/^\s*\(/.test(code.slice(index + text.length))) kind = "fn";
+    }
+    nodes.push(
+      kind ? (
+        <span key={index} className={TOKEN_CLASS[kind]}>
+          {text}
+        </span>
+      ) : (
+        text
+      ),
+    );
+    last = index + text.length;
+  }
+  if (last < code.length) nodes.push(code.slice(last));
+  return nodes;
+}
+
 export function CodeBlock({
   label,
+  lang,
   children,
 }: {
   label?: string;
+  lang?: CodeLang;
   children: string;
 }) {
+  const lines = children.split("\n");
   return (
-    <figure className="my-10 border-2 border-black">
-      {label && (
-        <figcaption className="border-b-2 border-black bg-black px-4 py-2 text-xs font-bold tracking-widest text-white uppercase">
-          {label}
+    <figure className="my-10 overflow-hidden border-2 border-black bg-neutral-950 text-neutral-200">
+      {(label || lang) && (
+        <figcaption className="flex items-center justify-between gap-4 border-b-2 border-black bg-black px-4 py-2 text-xs font-bold tracking-widest text-white uppercase">
+          <span className="flex items-center gap-2">
+            <span aria-hidden className="size-2 shrink-0 bg-red-600" />
+            {label}
+          </span>
+          {lang && <span className="text-neutral-500">{lang}</span>}
         </figcaption>
       )}
-      <pre className="overflow-x-auto px-5 py-4 font-mono text-sm leading-relaxed md:text-base">
-        <code>{children}</code>
+      <pre className="overflow-x-auto py-4 font-mono text-[13px] leading-relaxed md:text-sm">
+        <code className="grid min-w-max grid-cols-[auto_1fr]">
+          {lines.map((line, i) => (
+            <span key={i} className="contents">
+              <span
+                aria-hidden
+                className="select-none border-r border-neutral-800 pr-4 pl-5 text-right text-neutral-600"
+              >
+                {i + 1}
+              </span>
+              <span className="pr-5 pl-4 whitespace-pre">
+                {lang ? highlight(line, lang) : line}
+                {"\n"}
+              </span>
+            </span>
+          ))}
+        </code>
       </pre>
     </figure>
   );
@@ -313,6 +399,31 @@ export function Screenshot({
   label?: string;
   children?: ReactNode;
 }) {
+  if (height > width) {
+    return (
+      <figure className="my-10 flex flex-col items-center gap-5 border-2 border-black bg-neutral-100 p-6 sm:flex-row sm:items-center sm:gap-8 sm:p-8">
+        <Image
+          src={src}
+          alt={alt}
+          width={width}
+          height={height}
+          sizes="15rem"
+          className="h-auto w-44 shrink-0 border-2 border-black sm:w-52"
+        />
+        {(label || children) && (
+          <figcaption className="text-center text-sm leading-snug sm:text-left">
+            {label && (
+              <span className="mb-2 block text-xs font-bold tracking-widest text-red-600 uppercase">
+                {label}
+              </span>
+            )}
+            {children}
+          </figcaption>
+        )}
+      </figure>
+    );
+  }
+
   return (
     <figure className="my-10 border-2 border-black">
       {label && (

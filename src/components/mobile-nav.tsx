@@ -94,7 +94,7 @@ export function MobileNav({ links }: { links: NavLink[] }) {
           open ? "translate-x-0 delay-100" : "-translate-x-full delay-0"
         }`}
       >
-        <div className="flex items-center border-b border-white/20 py-4 pr-16 pl-6">
+        <div className="flex items-center border-b border-red-600 py-4 pr-16 pl-6">
           <span className="font-display text-xl font-bold tracking-tighter">
             busy<span className="text-red-600">little</span>pixels
           </span>
@@ -137,7 +137,7 @@ export function MobileNav({ links }: { links: NavLink[] }) {
 
         <div
           style={{ transitionDelay: open ? "650ms" : "0ms" }}
-          className={`relative border-t border-white/20 px-6 pt-6 pb-10 transition-opacity duration-500 ${
+          className={`relative border-t border-red-600 px-6 pt-6 pb-10 transition-opacity duration-500 ${
             open ? "opacity-100" : "opacity-0"
           }`}
         >

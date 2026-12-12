@@ -191,6 +191,70 @@ body {
   }
 }
 
+/* Christmas lights + snow (see christmas.tsx). Wire tile is 48px wide to match each bulb slot. */
+.xmas-wire {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='12'%3E%3Cpath d='M0 0Q24 16 48 0' fill='none' stroke='%23a3a3a3' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-size: 48px 12px;
+}
+
+.xmas-bulb {
+  background: currentColor;
+  box-shadow: 0 0 6px 1px currentColor;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .xmas-bulb {
+    animation: xmas-twinkle var(--twinkle-duration) ease-in-out var(--twinkle-delay) infinite;
+  }
+
+  .xmas-flake {
+    animation: xmas-snowfall var(--fall-duration) linear var(--fall-delay) infinite;
+  }
+
+  .xmas-bauble {
+    animation: xmas-bauble 1.6s steps(1) infinite;
+  }
+
+  .xmas-star {
+    animation: xmas-star 2.4s ease-in-out infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xmas-flake {
+    display: none;
+  }
+}
+
+@keyframes xmas-twinkle {
+  50% {
+    opacity: 0.3;
+    box-shadow: none;
+  }
+}
+
+@keyframes xmas-bauble {
+  50% {
+    fill: #fff;
+  }
+}
+
+@keyframes xmas-star {
+  50% {
+    fill: #fef08a;
+  }
+}
+
+@keyframes xmas-snowfall {
+  50% {
+    transform: translate(var(--drift), 32px);
+  }
+  to {
+    transform: translate(0, 68px);
+  }
+}
+
 @keyframes hero-parallax {
   to {
     transform: translateY(30%);

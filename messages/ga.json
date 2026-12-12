@@ -5,8 +5,8 @@
       "description": "Portfóilió pearsanta Rónán Ó Laoire — innealtóir táirge in Amstardam. Obair soghluaiste agus gréasáin roghnaithe, dialann, agus CV."
     },
     "hireMe": {
-      "title": "CV / Resümé",
-      "description": "Resümé Rónán Ó Laoire — taithí, scileanna agus cúlra. Íoslódáil an PDF nó abair dia duit."
+      "title": "CV / Resumé",
+      "description": "Resumé Rónán Ó Laoire — taithí, scileanna agus cúlra. Íoslódáil an PDF nó abair dia duit."
     },
     "privacy": {
       "title": "Polasaí Príobháideachta",
@@ -26,7 +26,7 @@
     "about": "Fúm",
     "blog": "Dialann",
     "contact": "Teagmháil",
-    "hireMe": "CV/Resümé",
+    "hireMe": "CV/Resumé",
     "language": "Teanga",
     "openMenu": "Oscail an roghchlár",
     "closeMenu": "Dún an roghchlár",
@@ -34,9 +34,9 @@
     "elsewhere": "In áiteanna eile"
   },
   "hero": {
-    "eyebrow": "Portfóilió, Resümé agus dialann theicniúil de",
+    "eyebrow": "Portfóilió, Resumé agus dialann theicniúil de",
     "tagline": "Nuálaíocht dhigiteach sa ré ghníomhaireach. Paisean, cruinneas...agus beagáinín draíocht.",
-    "hireMe": "CV/Resümé",
+    "hireMe": "CV/Resumé",
     "whatIDo": "Cad a dhéanaim"
   },
   "liveProducts": {
@@ -272,12 +272,12 @@
   },
   "common": {
     "scrollToTop": "Ar ais go barr",
-    "downloadPdf": "Íoslódáil Resümé",
+    "downloadPdf": "Íoslódáil Resumé",
     "getInTouch": "Déan teagmháil"
   },
   "hireMe": {
     "titleLine1": "CV/",
-    "titleLine2": "Resümé",
+    "titleLine2": "Resumé",
     "photoAlt": "Rónán Ó Laoire",
     "facts": {
       "basedIn": "Lonnaithe in",

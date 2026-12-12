@@ -122,14 +122,14 @@ export default async function JournalPost({
             <dl className="mt-12 grid grid-cols-2 gap-6 border-t border-white/30 pt-6 text-sm tracking-widest uppercase sm:grid-cols-3">
               <div>
                 <dt className="mb-1 text-white/50">{t("by")}</dt>
-                <dd className="flex items-center gap-3">
-                  <span className="size-10 shrink-0 overflow-hidden rounded-full border-2 border-white">
+                <dd className="flex items-center gap-4">
+                  <span className="size-16 shrink-0 overflow-hidden rounded-full border-2 border-white md:size-[4.5rem]">
                     <Image
                       src="/rolcogar_sceal.jpg"
                       alt=""
-                      width={80}
-                      height={80}
-                      sizes="80px"
+                      width={144}
+                      height={144}
+                      sizes="(min-width: 768px) 4.5rem, 4rem"
                       className="size-full origin-[50%_25%] scale-[1.8] object-cover object-[50%_25%]"
                     />
                   </span>

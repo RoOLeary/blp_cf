@@ -9,12 +9,12 @@ const products = [
   },
   {
     id: "comhdhail",
-    href: "https://comhdail.busylittlepixels.com/",
+    href: "https://xn--comhdhil-eza.busylittlepixels.com/",
     image: "/comhdhail/home.png",
   },
   {
     id: "cisean",
-    href: "https://cisean.busylittlepixels.com/",
+    href: "https://xn--cisen-0qa.busylittlepixels.com/",
     image: "/cisean/01-home.png",
   },
   {

@@ -24,6 +24,14 @@ function Body() {
         Two further additions to my growing little family of mobile
         applications.
       </Lead>
+      <Callout>
+        <ExtLink href="https://xn--comhdhil-eza.busylittlepixels.com/">
+          Comhdháil
+        </ExtLink>
+        {" — "}conference and events.{" "}
+        <ExtLink href="https://xn--cisen-0qa.busylittlepixels.com/">Ciseán</ExtLink>
+        {" — "}storefront and shopping. Both live now.
+      </Callout>
       <P>
         Conference apps, news apps, in-house companions for events.
         That&apos;s where I started with mobile development, way back when.
@@ -75,7 +83,7 @@ function Body() {
         items={[
           <>
             <strong>
-              <ExtLink href="https://comhdail.busylittlepixels.com/">
+              <ExtLink href="https://xn--comhdhil-eza.busylittlepixels.com/">
                 Comhdháil
               </ExtLink>
             </strong>{" "}
@@ -84,7 +92,7 @@ function Body() {
           </>,
           <>
             <strong>
-              <ExtLink href="https://cisean.busylittlepixels.com/">Ciseán</ExtLink>
+              <ExtLink href="https://xn--cisen-0qa.busylittlepixels.com/">Ciseán</ExtLink>
             </strong>{" "}
             — a white-label application framework for mobile commerce.
           </>,
@@ -141,9 +149,12 @@ function Body() {
         </em>
       </P>
       <P>
-        For the purposes of demonstrating the application, I&apos;ve created
-        NS26, a fictitious three-day technology summit taking place at the
-        Convention Centre in Dublin, from 12–14 March 2027.
+        For the purposes of demonstrating{" "}
+        <ExtLink href="https://xn--comhdhil-eza.busylittlepixels.com/">
+          Comhdháil
+        </ExtLink>
+        , I&apos;ve created NS26, a fictitious three-day technology summit
+        taking place at the Convention Centre in Dublin, from 12–14 March 2027.
       </P>
       <Callout>
         The conference is entirely fabricated. The functional and operational
@@ -199,6 +210,13 @@ function Body() {
         Home, directory, a connection request, badge pass, the drawer, a
         session, and the live news feed — about a minute on device.
       </Video>
+      <P>
+        The NS26 build is live on{" "}
+        <ExtLink href="https://xn--comhdhil-eza.busylittlepixels.com/">
+          comhdáil.busylittlepixels.com
+        </ExtLink>
+        .
+      </P>
 
       <H3 id="comhdhail-features">A little look around</H3>
       <P>
@@ -670,9 +688,11 @@ function Body() {
         section of my portfolio at{" "}
         <ExtLink href="https://busylittlepixels.com">Busy Little Pixels</ExtLink>
         . Try{" "}
-        <ExtLink href="https://comhdail.busylittlepixels.com/">Comhdháil</ExtLink>{" "}
+        <ExtLink href="https://xn--comhdhil-eza.busylittlepixels.com/">
+          comhdáil.busylittlepixels.com
+        </ExtLink>{" "}
         and{" "}
-        <ExtLink href="https://cisean.busylittlepixels.com/">Ciseán</ExtLink>.
+        <ExtLink href="https://xn--cisen-0qa.busylittlepixels.com/">Ciseán</ExtLink>.
       </P>
       <P>
         Cogar, meanwhile, continues to do its own thing over at{" "}

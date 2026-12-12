@@ -684,7 +684,7 @@ function Body() {
 
 export const comhdhail: Post = {
   slug: "comhdhail-agus-cisean",
-  title: "Back to Brass Tacks: Comhdháil & Ciseán",
+  title: "Brass Tacks: Comhdháil & Ciseán",
   subtitle:
     "Two further additions to my growing little family of mobile applications.",
   description:

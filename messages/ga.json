@@ -51,7 +51,7 @@
         "summary": {
           "p1": "Tugaim táirgí móibíleacha ón gcoincheap go dtí an App Store agus Google Play, agus coinním iad ag feidhmiú sa táirgeadh: fionnachtain táirge, ailtireacht theicniúil, innealtóireacht, bainistíocht eisiúna, bonneagar agus cothabháil leanúnach.",
           "p2": "Tá an chruach nua-aimseartha agus dúnta: React Native agus Expo, TypeScript ó cheann ceann, Supabase agus Postgres taobh thiar den aip, Cloudflare ag an imeall, agus CI/CD le EAS le haghaidh tógálacha agus uasdátú thar an aer. Is féidir leis an gcomhpháirtí céanna a thógann an táirge é a imscaradh agus a chothabháil.",
-          "p3": "Clúdaíonn an carúsel thuas ceithre shraith: Cogar sa táirgeadh, scafall móibíleach Busy Little Pixels chun aipeanna nua a thosú go tapa, Cultúr27 — comhghleacaí féile inléirithe — agus Comhdháil, creat plug-and-play do chomhdhálacha agus imeachtaí, le comhéadain agus bonneagar mar roghanna den chéad ghrád seachas aon chruach glasáilte amháin.",
+          "p3": "Clúdaíonn na carúiséil thuas trí shraith: Cogar sa táirgeadh, Comhdháil — creat plug-and-play do chomhdhálacha agus imeachtaí — agus Ciseán, creat storefront do chomhairce móibíleach. Tá na sreanga réamhlódáilte i ngach ceann; is é an branding, an taithí agus an tráchtáiliú a athraíonn ó chliant go cliaint.",
           "p4": "Le chéile freagraíonn siad ceisteanna difriúla: an féidir leat seoladh agus oibriú? an féidir leat seachadadh a chaighdeánú? an féidir leat táirge a chumrú do réimse sonrach gan an roth a athfheistiú gach uair?",
           "p5": "Mar bhunaitheoir agus an t-aon fhorbróir ar Cogar, is liomsa an saolré iomlán ann. Roinnionn na taispeántais an smacht innealtóireachta céanna: React Native cláraithe, Expo Router, píblínte EAS, uasdátuithe OTA, agus teorainneacha a choinníonn cúnamh AI úsáideach gan na heochracha a thabhairt dó."
         },
@@ -68,29 +68,17 @@
               "onboarding": "Cogar — tosú amach"
             }
           },
-          "mobileScaffold": {
-            "name": "Scafall móibíleach Busy Little Pixels",
-            "tagline": "Tosaigh go tapa. Seol go comhsheasmhach.",
-            "blurb": "Tosaitheoir inmheánach d'fhorbairt mheandarach tapa: nascleanúint cluaisíní agus cruach, drawer lán-scáileáin, modhail, socruithe inrochtaineachta agus stíl dhearadh Busy Little Pixels — réidh le CI/CD agus EAS ón gcéad lá.",
+          "cisean": {
+            "name": "Ciseán",
+            "tagline": "Aipeanna siopa. Do bhranda.",
+            "blurb": "Creat siopadóireachta plug-and-play: catalóg, cuardach, mionsonraí táirge, mála, cúntóir siopadóireachta le ceadanna soiléire, agus cuntas — white-label de réir dearaidh, ar an smacht eisiúna Expo céanna le haipeanna táirgeachta.",
             "images": {
-              "walkthrough": "Scafall — taifeadadh scáileáin",
-              "explore": "Scafall — cluaisín Explore",
-              "drawer": "Scafall — drawer nascleanúna",
-              "settings": "Scafall — Socruithe"
-            }
-          },
-          "cultur27": {
-            "name": "Cultúr27",
-            "tagline": "Comhghleacaí imeachta agus rannpháirtíocht leanúnach.",
-            "blurb": "Aip fhéile taispeána, in-eagarthóireacht go hiomlán, logánaithe i nGaeilge agus i mBéarla, le cuardach cláir, sceidil phearsanta, ionaid agus áirithintí. Cúntóirí gníomhacha cumraithe freagraíonn ceisteanna faoin gclár laistigh de theorainneacha shoiléire — imscartha ar iOS agus Android leis na smaointe OTA céanna le haipeanna táirgeachta.",
-            "images": {
-              "walkthrough": "Cultúr27 — taifeadadh scáileáin",
-              "home": "Cultúr27 — baile",
-              "programmeDay": "Cultúr27 — clár an lae",
-              "eventDetail": "Cultúr27 — mionsonraí imeachta",
-              "search": "Cultúr27 — cuardach",
-              "mySchedule": "Cultúr27 — mo chlár",
-              "profile": "Cultúr27 — próifíl"
+              "home": "Ciseán — baile an tsiopa",
+              "search": "Ciseán — cuardach",
+              "product": "Ciseán — mionsonraí táirge",
+              "cart": "Ciseán — mála",
+              "assistant": "Ciseán — cúntóir siopadóireachta",
+              "profile": "Ciseán — cuntas"
             }
           },
           "comhdhail": {

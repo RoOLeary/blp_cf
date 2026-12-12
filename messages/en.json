@@ -52,7 +52,7 @@
         "summary": {
           "p1": "I take mobile products from concept through the App Store and Google Play, and keep them running in production: product discovery, technical architecture, engineering, release management, infrastructure and ongoing maintenance.",
           "p2": "The stack is modern and deliberate: React Native and Expo, TypeScript end to end, Supabase and Postgres behind the app, Cloudflare at the edge, and CI/CD with EAS for builds and over-the-air updates. The same partner who builds the product can deploy it and look after it.",
-          "p3": "The carousel above spans four layers: Cogar in production (live social product, thousands of users), a Busy Little Pixels mobile scaffold for starting new apps quickly, Cultúr27 — a configurable festival companion — and Comhdháil, a plug-and-play framework for conferences and events, with the interfaces and infrastructure treated as first-class options rather than a single locked stack.",
+          "p3": "The carousels above span three layers: Cogar in production (live social product, thousands of users), Comhdháil — a plug-and-play framework for conferences and events — and Ciseán, a storefront framework for mobile commerce. Each is pre-loaded with the flows it needs; what changes per client is branding, experience, and how we take it to market.",
           "p4": "Together they answer different questions hiring managers ask: can you ship and operate? can you standardise delivery? can you configure a product for a specific domain without reinventing the wheel each time?",
           "p5": "As founder and sole developer on Cogar, I own the full lifecycle there. The demos share the same engineering discipline: typed React Native, Expo Router, EAS pipelines, OTA updates, and boundaries that keep AI assistance helpful without handing it the keys."
         },
@@ -69,29 +69,17 @@
               "onboarding": "Cogar — onboarding"
             }
           },
-          "mobileScaffold": {
-            "name": "Busy Little Pixels mobile scaffold",
-            "tagline": "Start fast. Ship consistently.",
-            "blurb": "An internal starter for rapid mobile development: tab and stack navigation, full-screen drawer, modal routes, accessibility toggles and the Busy Little Pixels design language out of the box — ready for CI/CD and EAS from day one.",
+          "cisean": {
+            "name": "Ciseán",
+            "tagline": "Storefront apps. Your brand.",
+            "blurb": "A plug-and-play shopping framework: catalog, search, product detail, bag, a permissioned shopping assistant, and account — white-label by design, on the same Expo release discipline as production apps.",
             "images": {
-              "walkthrough": "Mobile scaffold — screen recording walkthrough",
-              "explore": "Mobile scaffold — Explore tab",
-              "drawer": "Mobile scaffold — navigation drawer",
-              "settings": "Mobile scaffold — Settings"
-            }
-          },
-          "cultur27": {
-            "name": "Cultúr27",
-            "tagline": "Event companion & continuous engagement.",
-            "blurb": "A demonstration festival app, fully admin-editable, localised in Irish and English, with programme search, personal schedules, venues and bookings. Configurable agentic helpers answer questions about the programme within clear permissions — deployed to iOS and Android with the same OTA-capable workflows as production apps.",
-            "images": {
-              "walkthrough": "Cultúr27 — screen recording walkthrough",
-              "home": "Cultúr27 — home",
-              "programmeDay": "Cultúr27 — programme by day",
-              "eventDetail": "Cultúr27 — event detail",
-              "search": "Cultúr27 — search",
-              "mySchedule": "Cultúr27 — my schedule",
-              "profile": "Cultúr27 — profile"
+              "home": "Ciseán — store home",
+              "search": "Ciseán — search",
+              "product": "Ciseán — product detail",
+              "cart": "Ciseán — bag",
+              "assistant": "Ciseán — shopping assistant",
+              "profile": "Ciseán — account"
             }
           },
           "comhdhail": {

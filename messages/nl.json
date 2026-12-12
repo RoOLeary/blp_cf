@@ -51,7 +51,7 @@
         "summary": {
           "p1": "Ik breng mobiele producten van concept tot App Store en Google Play, en houd ze in productie draaiend: product discovery, technische architectuur, engineering, releasemanagement, infrastructuur en doorlopend onderhoud.",
           "p2": "De stack is modern en doordacht: React Native en Expo, TypeScript van begin tot eind, Supabase en Postgres achter de app, Cloudflare aan de edge, en CI/CD met EAS voor builds en over-the-air updates. Dezelfde partner die het product bouwt kan het uitrollen en onderhouden.",
-          "p3": "De carrousel hierboven heeft vier lagen: Cogar in productie, een Busy Little Pixels mobile scaffold om snel nieuwe apps te starten, Cultúr27 — een configureerbare festival-companion — en Comhdháil, een plug-and-play framework voor conferenties en events, waarbij interfaces en infrastructuur first-class opties zijn in plaats van één vastgezette stack.",
+          "p3": "De carrousels hierboven hebben drie lagen: Cogar in productie, Comhdháil — een plug-and-play framework voor conferenties en events — en Ciseán, een storefront-framework voor mobiele commerce. Elke laag heeft de flows al ingebouwd; per klant gaat het om branding, ervaring en commercialisering.",
           "p4": "Samen beantwoorden ze verschillende vragen: kun je shippen en opereren? kun je delivery standaardiseren? kun je een product voor een specifiek domein configureren zonder telkens opnieuw te beginnen?",
           "p5": "Op Cogar ben ik oprichter en enige ontwikkelaar. De demo’s delen dezelfde discipline: getypeerde React Native, Expo Router, EAS-pipelines, OTA-updates en grenzen die AI-hulp nuttig houden zonder de sleutels weg te geven."
         },
@@ -68,29 +68,17 @@
               "onboarding": "Cogar — onboarding"
             }
           },
-          "mobileScaffold": {
-            "name": "Busy Little Pixels mobile scaffold",
-            "tagline": "Snel starten. Consistent shippen.",
-            "blurb": "Een interne starter voor snelle mobiele ontwikkeling: tab- en stack-navigatie, full-screen drawer, modale routes, toegankelijkheidstoggles en de Busy Little Pixels-designtaal — klaar voor CI/CD en EAS vanaf dag één.",
+          "cisean": {
+            "name": "Ciseán",
+            "tagline": "Storefront-apps. Jouw merk.",
+            "blurb": "Een plug-and-play shoppingframework: catalogus, zoeken, productdetail, winkelmand, een assistent met duidelijke permissies en account — white-label by design, met dezelfde Expo-releasediscipline als productie-apps.",
             "images": {
-              "walkthrough": "Mobile scaffold — schermopname",
-              "explore": "Mobile scaffold — tab Explore",
-              "drawer": "Mobile scaffold — navigatielade",
-              "settings": "Mobile scaffold — instellingen"
-            }
-          },
-          "cultur27": {
-            "name": "Cultúr27",
-            "tagline": "Event companion & continue engagement.",
-            "blurb": "Een demofestival-app, volledig via admin te beheren, in het Iers en Engels, met programma-zoeken, persoonlijke schema’s, locaties en boekingen. Configureerbare agentic helpers beantwoorden vragen over het programma binnen duidelijke permissies — uitgerold op iOS en Android met dezelfde OTA-workflows als productie-apps.",
-            "images": {
-              "walkthrough": "Cultúr27 — schermopname",
-              "home": "Cultúr27 — home",
-              "programmeDay": "Cultúr27 — programma per dag",
-              "eventDetail": "Cultúr27 — eventdetail",
-              "search": "Cultúr27 — zoeken",
-              "mySchedule": "Cultúr27 — mijn schema",
-              "profile": "Cultúr27 — profiel"
+              "home": "Ciseán — winkelhome",
+              "search": "Ciseán — zoeken",
+              "product": "Ciseán — productdetail",
+              "cart": "Ciseán — mandje",
+              "assistant": "Ciseán — shoppingassistent",
+              "profile": "Ciseán — account"
             }
           },
           "comhdhail": {

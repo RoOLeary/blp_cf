@@ -118,7 +118,7 @@ const projectData: {
       "LLM / agent helpers",
     ],
     href: "https://cogar.ie",
-    journalPost: "comhdhail-conference-scaffold",
+    journalPost: "comhdhail-agus-cisean",
     images: [],
     showcases: [
       {
@@ -129,63 +129,6 @@ const projectData: {
           { key: "profile", src: "/CogarIMG_6937.PNG", fit: "contain" },
           { key: "compose", src: "/CogarIMG-8.PNG", fit: "contain" },
           { key: "onboarding", src: "/CogarIMG-1-1-1.PNG", fit: "contain" },
-        ],
-      },
-      {
-        id: "mobileScaffold",
-        images: [
-          {
-            key: "walkthrough",
-            src: "/mobile-scaffold/walkthrough.mp4",
-            kind: "video",
-            fit: "contain",
-            poster: "/mobile-scaffold/explore.png",
-          },
-          {
-            key: "explore",
-            src: "/mobile-scaffold/explore.png",
-            fit: "contain",
-          },
-          {
-            key: "drawer",
-            src: "/mobile-scaffold/drawer.png",
-            fit: "contain",
-          },
-          {
-            key: "settings",
-            src: "/mobile-scaffold/settings.png",
-            fit: "contain",
-          },
-        ],
-      },
-      {
-        id: "cultur27",
-        images: [
-          {
-            key: "walkthrough",
-            src: "/cultur27/walkthrough.mp4",
-            kind: "video",
-            fit: "contain",
-            poster: "/cultur27/home.png",
-          },
-          { key: "home", src: "/cultur27/home.png", fit: "contain" },
-          {
-            key: "programmeDay",
-            src: "/cultur27/programme-day.png",
-            fit: "contain",
-          },
-          {
-            key: "eventDetail",
-            src: "/cultur27/event-detail.png",
-            fit: "contain",
-          },
-          { key: "search", src: "/cultur27/search.png", fit: "contain" },
-          {
-            key: "mySchedule",
-            src: "/cultur27/my-schedule.png",
-            fit: "contain",
-          },
-          { key: "profile", src: "/cultur27/profile.png", fit: "contain" },
         ],
       },
       {
@@ -217,6 +160,21 @@ const projectData: {
             src: "/comhdhail/profile.png",
             fit: "contain",
           },
+        ],
+      },
+      {
+        id: "cisean",
+        images: [
+          { key: "home", src: "/cisean/01-home.png", fit: "contain" },
+          { key: "search", src: "/cisean/02-search.png", fit: "contain" },
+          { key: "product", src: "/cisean/03-product.png", fit: "contain" },
+          { key: "cart", src: "/cisean/04-cart.png", fit: "contain" },
+          {
+            key: "assistant",
+            src: "/cisean/05-assistant.png",
+            fit: "contain",
+          },
+          { key: "profile", src: "/cisean/06-profile.png", fit: "contain" },
         ],
       },
     ],

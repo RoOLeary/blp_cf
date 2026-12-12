@@ -2,7 +2,7 @@ import { baghail } from "./baghail";
 import { flowpilot } from "./a-simple-example-with-flowpilot";
 import { gatekeeper } from "./building-agents-that-know-their-limits";
 import { cogar } from "./can-you-explain-this-gap-on-your-cv";
-import { comhdhail } from "./comhdhail-conference-scaffold";
+import { comhdhail } from "./comhdhail-agus-cisean";
 import { forceMultiplied } from "./engineering-leadership-force-multiplied-developer";
 import { scope } from "./everything-is-within-scope";
 import { mnemonics } from "./five-mnemonics-to-mneumember";

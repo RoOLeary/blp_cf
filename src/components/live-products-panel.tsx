@@ -9,7 +9,7 @@ const products = [
   },
   {
     id: "comhdhail",
-    href: "https://xn--comhdhil-eza.busylittlepixels.com/",
+    href: "https://comhdháil.busylittlepixels.com/",
     image: "/comhdhail/home.png",
   },
   {

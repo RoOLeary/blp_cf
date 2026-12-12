@@ -21,37 +21,43 @@ function Body() {
   return (
     <>
       <Lead>
-        Two further additions to my growing little family of mobile
-        applications.
+        Two further additions to the new and improved suite of mobile
+        applications and scaffolds.
       </Lead>
       <Callout>
-        <ExtLink href="https://xn--comhdhil-eza.busylittlepixels.com/">
+        <ExtLink href="https://comhdháil.busylittlepixels.com/">
           Comhdháil
-        </ExtLink>
-        {" — "}conference and events.{" "}
-        <ExtLink href="https://xn--cisen-0qa.busylittlepixels.com/">Ciseán</ExtLink>
-        {" — "}storefront and shopping. Both live now.
+        </ExtLink>{" "}
+        for conferences and events;{" "}
+        <ExtLink href="https://ciseán.busylittlepixels.com/">Ciseán</ExtLink>{" "}
+        for storefront and shopping. Two custom base installations I develop from,
+        distilled from the specs and operational detail of projects in both
+        industries, and across my career.
       </Callout>
       <P>
         Conference apps, news apps, in-house companions for events.
         That&apos;s where I started with mobile development, way back when.
       </P>
       <P>
+        In the age of the agent, I think it&apos;s worth remembering that these
+        kinds of application are there to support a real human experience.
+        The glossy client is only part of it. It&apos;s in the actual management
+        of live events and shopping operations that the nuts, bolts and moving
+        parts have to line up into something coherent and functional.
+      </P>
+      <P>
         A fairly substantial chunk of my professional career was spent working
         at the intersection of media, technology and events. My years at{" "}
-        <ExtLink href="https://thenextweb.com">The Next Web</ExtLink> (as it
-        then was) afforded me the opportunity to develop a variety of
-        applications in that particular space.
+        <ExtLink href="https://websummit.com">Web Summit</ExtLink> and{" "}
+        <ExtLink href="https://thenextweb.com">TNW</ExtLink> afforded me the
+        opportunity to develop a variety of applications in that particular
+        space.
       </P>
       <P>
         News applications, conference companions, internal tools and the like.
         Some were consumer-facing, others were of little interest to anybody
-        outside the organisation, but God help you if they weren&apos;t working
-        on the morning of a conference.
-      </P>
-      <P>
-        Factor in a few years spent magpie-ing elsewhere in the wonderful world
-        of software development.
+        outside the organisation, but [affix deity here] help you if they
+        weren&apos;t working on gameday.
       </P>
       <P>
         My time at <ExtLink href="https://picnic.app/">Picnic</ExtLink> here in
@@ -75,29 +81,34 @@ function Body() {
         of the technology itself and the tooling available to develop,
         distribute and maintain mobile applications.
       </P>
-      <P>I&apos;ve been having quite a bit of fun with it ever since.</P>
+      <P>
+        I&apos;ve been having quite a bit of fun with it ever since. And
+        it&apos;s also a whole lot of fun, if you&apos;re into that sort of
+        thing, I suppose.
+      </P>
 
       <H2 id="why-these-two">So, why these two?</H2>
-      <P>Allow me to introduce two of my latest works:</P>
-      <List
-        items={[
-          <>
-            <strong>
-              <ExtLink href="https://xn--comhdhil-eza.busylittlepixels.com/">
-                Comhdháil
-              </ExtLink>
-            </strong>{" "}
-            — a configurable application framework for conferences and
-            professional events.
-          </>,
-          <>
-            <strong>
-              <ExtLink href="https://xn--cisen-0qa.busylittlepixels.com/">Ciseán</ExtLink>
-            </strong>{" "}
-            — a white-label application framework for mobile commerce.
-          </>,
-        ]}
-      />
+      <P>Allow me to show you my new toys...</P>
+      <P>
+        ...WELL...&ldquo;new&rdquo; is doing a lot of heavy lifting here. These
+        are starting points: easy to skin, brand and get stuck into the good
+        stuff. Backed by experience and battle-hardened in the real world.
+      </P>
+      <P>
+        <strong>
+          <ExtLink href="https://comhdháil.busylittlepixels.com/">
+            Comhdháil
+          </ExtLink>
+        </strong>
+        : a custom base installation for conferences and professional events,
+        distilled from the conference and events side of my career.
+      </P>
+      <P>
+        <strong>
+          <ExtLink href="https://ciseán.busylittlepixels.com/">Ciseán</ExtLink>
+        </strong>
+        : the same idea for mobile commerce, distilled from the commerce side.
+      </P>
       <P>
         Given my professional background in conferences, media and e-commerce,
         both seemed fairly obvious candidates for the next iteration of my
@@ -127,9 +138,14 @@ function Body() {
         the inevitable avalanche of AI-generated slop into my repository.
       </P>
       <P>
-        There&apos;s a great deal to be said for having an established, tested
-        and familiar codebase, with clearly defined architectural conventions
+        There&apos;s a great deal to be said for having an established,
+        battle-hardened and familiar codebase, with clearly defined architectural
+        conventions
         and functional boundaries, particularly when working with AI.
+      </P>
+      <P>
+        Unlike <ExtLink href="https://cogar.ie">Cogar</ExtLink>, Comhdháil and
+        Ciseán are ready and waiting for agenticisation.
       </P>
       <P>
         I&apos;m doing a fair bit of that work now so that I can get to the
@@ -150,16 +166,13 @@ function Body() {
       </P>
       <P>
         For the purposes of demonstrating{" "}
-        <ExtLink href="https://xn--comhdhil-eza.busylittlepixels.com/">
+        <ExtLink href="https://comhdháil.busylittlepixels.com/">
           Comhdháil
         </ExtLink>
-        , I&apos;ve created NS26, a fictitious three-day technology summit
-        taking place at the Convention Centre in Dublin, from 12–14 March 2027.
+        , I&apos;ve created NS26, a sample event.
       </P>
       <Callout>
-        The conference is entirely fabricated. The functional and operational
-        considerations that informed the development of the application are
-        anything but.
+        The example conference is constructed with real-world features.
       </Callout>
 
       <H3 id="different-product">Same functional ballpark, slightly different game</H3>
@@ -211,9 +224,9 @@ function Body() {
         session, and the live news feed — about a minute on device.
       </Video>
       <P>
-        The NS26 build is live on{" "}
-        <ExtLink href="https://xn--comhdhil-eza.busylittlepixels.com/">
-          comhdáil.busylittlepixels.com
+        Check it out at{" "}
+        <ExtLink href="https://comhdháil.busylittlepixels.com/">
+          comhdháil.busylittlepixels.com
         </ExtLink>
         .
       </P>
@@ -386,6 +399,13 @@ function Body() {
         Catalog, product detail, bag, assistant and account — the storefront
         demonstration from the combined on-device recording.
       </Video>
+      <P>
+        Check it out at{" "}
+        <ExtLink href="https://ciseán.busylittlepixels.com/">
+          ciseán.busylittlepixels.com
+        </ExtLink>
+        .
+      </P>
       <GalleryGrid
         label="Ciseán — application screenshots"
         alwaysCarousel
@@ -436,6 +456,11 @@ function Body() {
         The mobile application is another interface into that business, and
         there&apos;s quite a bit of room for experimentation in terms of how
         that interface might work.
+      </P>
+      <P>
+        Because of the technology choices behind them, both projects can easily
+        be wired up to existing data sources or stores. If it&apos;s got an
+        endpoint... consider me there!
       </P>
 
       <H2 id="configurable">Configurable by design</H2>
@@ -629,74 +654,31 @@ function Body() {
       </P>
 
       <H2 id="family">A growing little family</H2>
-      <P>My mobile application portfolio is gradually taking on a life of its own.</P>
-      <List
-        items={[
-          <>
-            <strong>Cogar</strong> is, of course, the live social and community
-            application, and the source of a considerable amount of practical
-            experience in developing, deploying and maintaining mobile
-            applications.
-          </>,
-          <>
-            <strong>Comhdháil</strong> concerns itself with conferences,
-            professional events and the various operational considerations
-            associated with them.
-          </>,
-          <>
-            <strong>Ciseán</strong> is an exploration of mobile commerce,
-            product discovery and customer engagement.
-          </>,
-        ]}
-      />
       <P>
         I&apos;ll be adding further applications to the collection, including
-        ticketing, media, membership and other domain-specific frameworks.
+        ticketing, media, membership and other domain-specific frameworks.{" "}
+        <strong>
+          In case you haven&apos;t noticed... ahem... I&apos;m available for work.
+        </strong>
       </P>
       <P>And yes, they&apos;ll probably all have Irish names. Ar ndóigh.</P>
       <P>
-        There&apos;s a commercial consideration to all of this, naturally
-        enough. Having much of the groundwork already done makes the prospect
-        of developing a dedicated mobile application considerably more
-        accessible to organisations that might not otherwise have the resources
-        to commission one.
-      </P>
-      <P>
-        For the moment, though, I&apos;m enjoying the exercise in its own
-        right. Each application affords me an opportunity to explore a
-        different set of requirements, experiment with functionality and
-        further refine the underlying architecture.
-      </P>
-      <P>
-        I&apos;m gradually accumulating a fairly comprehensive collection of
-        things that I won&apos;t have to develop from scratch again.
-      </P>
-      <P>
-        Less reinventing the wheel, fewer opportunities for the Cylons to make
-        an absolute hames of my codebase, and considerably more time for the
-        interesting bits.
-      </P>
-      <P>Sin é. Ar aghaidh linn.</P>
-      <P>
-        Comhdháil and Ciseán are both available to explore in the{" "}
+        Sin é. Ar aghaidh linn. Walkthroughs on the{" "}
         <Link
           href="/#work"
           className="font-bold underline decoration-red-600 decoration-2 underline-offset-4 transition-colors hover:text-red-600"
         >
           Mobile App Development
         </Link>{" "}
-        section of my portfolio at{" "}
-        <ExtLink href="https://busylittlepixels.com">Busy Little Pixels</ExtLink>
-        . Try{" "}
-        <ExtLink href="https://xn--comhdhil-eza.busylittlepixels.com/">
-          comhdáil.busylittlepixels.com
+        sheet. Check it out at{" "}
+        <ExtLink href="https://comhdháil.busylittlepixels.com/">
+          comhdháil.busylittlepixels.com
         </ExtLink>{" "}
         and{" "}
-        <ExtLink href="https://xn--cisen-0qa.busylittlepixels.com/">Ciseán</ExtLink>.
-      </P>
-      <P>
-        Cogar, meanwhile, continues to do its own thing over at{" "}
-        <ExtLink href="https://cogar.ie">cogar.ie</ExtLink>.
+        <ExtLink href="https://ciseán.busylittlepixels.com/">
+          ciseán.busylittlepixels.com
+        </ExtLink>
+        . Cogar lives at <ExtLink href="https://cogar.ie">cogar.ie</ExtLink>.
       </P>
     </>
   );
@@ -706,23 +688,23 @@ export const comhdhail: Post = {
   slug: "comhdhail-agus-cisean",
   title: "Brass Tacks: Comhdháil & Ciseán",
   subtitle:
-    "Two further additions to my growing little family of mobile applications.",
+    "Two further additions to the new and improved suite of mobile applications and scaffolds.",
   description:
-    "Announcing Comhdháil and Ciseán — configurable frameworks for conferences and mobile commerce, pre-loaded so the work shifts to branding, experience and commercialisation.",
+    "Comhdháil and Ciseán: custom base installations for conferences and mobile commerce, distilled from the specs and operational detail of projects in both industries and across my career, pre-loaded so client work shifts to branding, experience and commercialisation.",
   date: "2026-12-12",
   readingMinutes: 18,
   tags: ["Mobile", "React Native", "Expo", "Cogar", "Product engineering"],
   toc: [
     { id: "why-these-two", label: "So, why these two?" },
-    { id: "comhdhail", label: "Comhdháil — the fundamentals are the same" },
+    { id: "comhdhail", label: "Comhdháil: the fundamentals are the same" },
     {
       id: "different-product",
       label: "Same functional ballpark, slightly different game",
     },
-    { id: "walkthrough", label: "Comhdháil — walkthrough" },
+    { id: "walkthrough", label: "Comhdháil: walkthrough" },
     { id: "comhdhail-features", label: "A little look around" },
-    { id: "cisean", label: "Ciseán — something for the shoppers" },
-    { id: "cisean-walkthrough", label: "Ciseán — walkthrough" },
+    { id: "cisean", label: "Ciseán: something for the shoppers" },
+    { id: "cisean-walkthrough", label: "Ciseán: walkthrough" },
     { id: "configurable", label: "Configurable by design" },
     {
       id: "application-management",

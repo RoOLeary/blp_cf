@@ -224,10 +224,8 @@ function Body() {
         session, and the live news feed — about a minute on device.
       </Video>
       <P>
-        Check it out at{" "}
-        <ExtLink href="https://comhdháil.busylittlepixels.com/">
-          comhdháil.busylittlepixels.com
-        </ExtLink>
+        Check out{" "}
+        <ExtLink href="https://comhdháil.busylittlepixels.com/">Comhdháil</ExtLink>
         .
       </P>
 
@@ -400,10 +398,7 @@ function Body() {
         demonstration from the combined on-device recording.
       </Video>
       <P>
-        Check it out at{" "}
-        <ExtLink href="https://ciseán.busylittlepixels.com/">
-          ciseán.busylittlepixels.com
-        </ExtLink>
+        Check out <ExtLink href="https://ciseán.busylittlepixels.com/">Ciseán</ExtLink>
         .
       </P>
       <GalleryGrid
@@ -670,14 +665,9 @@ function Body() {
         >
           Mobile App Development
         </Link>{" "}
-        sheet. Check it out at{" "}
-        <ExtLink href="https://comhdháil.busylittlepixels.com/">
-          comhdháil.busylittlepixels.com
-        </ExtLink>{" "}
-        and{" "}
-        <ExtLink href="https://ciseán.busylittlepixels.com/">
-          ciseán.busylittlepixels.com
-        </ExtLink>
+        sheet. Check out{" "}
+        <ExtLink href="https://comhdháil.busylittlepixels.com/">Comhdháil</ExtLink>{" "}
+        and <ExtLink href="https://ciseán.busylittlepixels.com/">Ciseán</ExtLink>
         . Cogar lives at <ExtLink href="https://cogar.ie">cogar.ie</ExtLink>.
       </P>
     </>

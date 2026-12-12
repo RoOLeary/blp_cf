@@ -55,17 +55,17 @@ export async function Hero() {
               <p className="mb-8 text-xl text-white/85 md:text-2xl">
                 {t("tagline")}
               </p>
-              <div className="flex flex-wrap gap-4 text-sm tracking-widest uppercase">
+              <div className="flex w-full gap-4 text-sm tracking-widest uppercase md:w-auto">
                 <Link
                   href="/cv-resume"
                   transitionTypes={navTransition("/cv-resume")}
-                  className="border-2 border-red-600 bg-red-600 px-6 py-3 text-white transition-colors hover:border-white hover:bg-white hover:text-black"
+                  className="min-w-0 flex-1 basis-0 border-2 border-red-600 bg-red-600 px-3 py-3 text-center text-white transition-colors hover:border-white hover:bg-white hover:text-black md:flex-none md:basis-auto md:px-6"
                 >
                   {t("hireMe")}
                 </Link>
                 <Link
                   href="/#work"
-                  className="border-2 border-white px-6 py-3 transition-colors hover:border-red-600 hover:text-red-600"
+                  className="min-w-0 flex-1 basis-0 border-2 border-white px-3 py-3 text-center transition-colors hover:border-red-600 hover:text-red-600 md:flex-none md:basis-auto md:px-6"
                 >
                   {t("whatIDo")}
                 </Link>

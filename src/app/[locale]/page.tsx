@@ -5,6 +5,7 @@ import { About } from "@/components/about";
 import { Contact } from "@/components/contact";
 import { Footer } from "@/components/footer";
 import { Hero } from "@/components/hero";
+import { LiveProductsPanel } from "@/components/live-products-panel";
 import { Nav } from "@/components/nav";
 import { PageTransition } from "@/components/page-transition";
 import { Work } from "@/components/work";
@@ -79,6 +80,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
         <Hero />
         <About />
         <Work />
+        <LiveProductsPanel />
         <Contact />
         <Footer />
       </main>

@@ -91,8 +91,8 @@ src/
       cv-resume/              CV / resume page
       privacy-policy/
       opengraph-image.tsx     Generated 1200×630 share image per locale
-    apple-icon.tsx            Generated 180×180 icon
-    icon.jpg                  Favicon
+    icon.tsx                  Generated 32×32 favicon (Outfit wordmark)
+    apple-icon.tsx            Generated 180×180 home-screen icon
     sitemap.ts, robots.ts
     globals.css               Tailwind theme, .shimmer / .shiney-wrapper effect
   assets/fonts/outfit-bold.ts Outfit Bold as base64 (for the OG image — Workers have no filesystem)

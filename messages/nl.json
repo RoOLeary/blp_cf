@@ -39,6 +39,26 @@
     "hireMe": "CV/Resumé",
     "whatIDo": "Wat ik doe"
   },
+  "liveProducts": {
+    "ariaLabel": "Live producten",
+    "heading": "Nu live",
+    "lead": "Productie-apps en frameworks die je vandaag kunt openen — geen mock-ups in een deck.",
+    "cogar": {
+      "name": "Cogar",
+      "tagline": "Social media. Trí Ghaeilge.",
+      "host": "cogar.ie"
+    },
+    "comhdhail": {
+      "name": "Comhdháil",
+      "tagline": "Conferenties & events",
+      "host": "comhdail.busylittlepixels.com"
+    },
+    "cisean": {
+      "name": "Ciseán",
+      "tagline": "Storefront & shopping",
+      "host": "cisean.busylittlepixels.com"
+    }
+  },
   "work": {
     "heading": "Wat ik doe",
     "moreInfo": "Meer info +",

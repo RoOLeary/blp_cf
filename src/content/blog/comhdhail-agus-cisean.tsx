@@ -4,17 +4,6 @@ import { Callout, H2, H3, Lead, List, P, Video } from "@/components/blog/prose";
 import { Link } from "@/i18n/navigation";
 import type { Post } from "./types";
 
-function PostLink({ slug, children }: { slug: string; children: ReactNode }) {
-  return (
-    <Link
-      href={`/journal/${slug}`}
-      className="italic underline decoration-red-600 decoration-2 underline-offset-4 transition-colors hover:text-red-600"
-    >
-      {children}
-    </Link>
-  );
-}
-
 function ExtLink({ href, children }: { href: string; children: ReactNode }) {
   return (
     <a
@@ -144,7 +133,7 @@ function Body() {
         own right.
       </P>
 
-      <H2 id="comhdhail">Comhdháil — back to familiar territory</H2>
+      <H2 id="comhdhail">Comhdháil — the fundamentals are the same</H2>
       <P>
         <em>
           <span lang="ga">Comhdháil</span>: the Irish word for a conference,
@@ -686,14 +675,6 @@ function Body() {
         <ExtLink href="https://cisean.busylittlepixels.com/">Ciseán</ExtLink>.
       </P>
       <P>
-        For a more technically orientated discussion of the underlying
-        foundations, see my earlier article,{" "}
-        <PostLink slug="mobile-scaffold-and-cultur27">
-          Mobile Engineering: From Scaffold to Product
-        </PostLink>
-        .
-      </P>
-      <P>
         Cogar, meanwhile, continues to do its own thing over at{" "}
         <ExtLink href="https://cogar.ie">cogar.ie</ExtLink>.
       </P>
@@ -713,7 +694,7 @@ export const comhdhail: Post = {
   tags: ["Mobile", "React Native", "Expo", "Cogar", "Product engineering"],
   toc: [
     { id: "why-these-two", label: "So, why these two?" },
-    { id: "comhdhail", label: "Comhdháil — back to familiar territory" },
+    { id: "comhdhail", label: "Comhdháil — the fundamentals are the same" },
     {
       id: "different-product",
       label: "Same functional ballpark, slightly different game",

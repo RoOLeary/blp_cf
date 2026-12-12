@@ -651,6 +651,7 @@ export const mobileDemos: Post = {
     "React Native, Expo, Zustand and reusable mobile foundations: the Busy Little Pixels scaffold, Cultúr27, agentic helpers, and the same CI/CD and OTA discipline as production apps like Cogar.",
   date: "2026-12-10",
   readingMinutes: 14,
+  draft: true,
   tags: ["Mobile", "React Native", "Expo", "Product engineering"],
   toc: [
     { id: "technological-preferences", label: "Some technological preferences" },

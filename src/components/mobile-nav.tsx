@@ -98,7 +98,7 @@ export function MobileNav({ links }: { links: NavLink[] }) {
         <div className="relative flex flex-1 flex-col">
           <Snow fall="100dvh" slowdown={2.5} flakeClassName="bg-white/50" />
           <SnowDrift />
-          <div className="flex h-[61px] items-center gap-1.5 border-b border-red-600 pr-16 pl-6">
+          <div className="flex h-[61px] items-center gap-1.5 pr-16 pl-6">
             <span className="font-display text-xl font-bold tracking-tighter">
               busy<span className="text-red-600">little</span>pixels
             </span>

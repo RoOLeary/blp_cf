@@ -486,5 +486,21 @@
     "viewRepo": "View the demo on GitHub",
     "filterByTag": "Filter by tag",
     "allTags": "All"
+  },
+  "taispeantas": {
+    "eyebrow": "Private preview",
+    "title": "Taispeántas",
+    "lead": "Demos, prototypes and examples are shared privately. Please do not pass the link on outside your organisation.",
+    "passwordLabel": "Password",
+    "submit": "View demo",
+    "submitting": "Checking…",
+    "errors": {
+      "wrongPassword": "That password isn't right."
+    },
+    "prototype": "Ideation · rough concept",
+    "videoLabel": "Screen recording of the concept",
+    "videoFallback": "Your browser can't play this video.",
+    "play": "Play the concept video",
+    "close": "Close"
   }
 }

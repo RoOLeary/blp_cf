@@ -485,5 +485,21 @@
     "viewRepo": "Bekijk de demo op GitHub",
     "filterByTag": "Filter op tag",
     "allTags": "Alle"
+  },
+  "taispeantas": {
+    "eyebrow": "Privépreview",
+    "title": "Taispeántas",
+    "lead": "Demo's, prototypes en voorbeelden worden privé gedeeld. Deel de link alsjeblieft niet buiten je organisatie.",
+    "passwordLabel": "Wachtwoord",
+    "submit": "Bekijk demo",
+    "submitting": "Controleren…",
+    "errors": {
+      "wrongPassword": "Dat wachtwoord klopt niet."
+    },
+    "prototype": "Ideation · ruw concept",
+    "videoLabel": "Schermopname van het concept",
+    "videoFallback": "Je browser kan deze video niet afspelen.",
+    "play": "Speel de conceptvideo af",
+    "close": "Sluiten"
   }
 }

@@ -485,5 +485,21 @@
     "viewRepo": "Féach ar an taispeántas ar GitHub",
     "filterByTag": "Scag de réir clibe",
     "allTags": "Gach ceann"
+  },
+  "taispeantas": {
+    "eyebrow": "Réamhamharc príobháideach",
+    "title": "Taispeántas",
+    "lead": "Roinntear taispeántais, fréamhshamhlacha agus samplaí go príobháideach. Ná scaip an nasc lasmuigh de d'eagraíocht, le do thoil.",
+    "passwordLabel": "Pasfhocal",
+    "submit": "Féach air",
+    "submitting": "Á sheiceáil…",
+    "errors": {
+      "wrongPassword": "Níl an pasfhocal sin ceart."
+    },
+    "prototype": "Smaointeoireacht · coincheap garbh",
+    "videoLabel": "Taifeadadh scáileáin den choincheap",
+    "videoFallback": "Ní féidir leis an mbrabhsálaí seo an físeán a sheinm.",
+    "play": "Seinn físeán an choincheapa",
+    "close": "Dún"
   }
 }

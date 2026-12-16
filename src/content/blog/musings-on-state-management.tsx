@@ -475,7 +475,7 @@ export const lessState: Post = {
   slug: "musings-on-state-management",
   title: "Musings on State Management",
   subtitle:
-    "(It's a Dublin thing...) On state management in React Native, and why Zustand and Immer have become two of my favourite development companions.",
+    "On state management in React Native, and why Zustand and Immer have become two of my favourite development companions.",
   description:
     "On state management in React Native, and why Zustand and Immer have become a cornerstone of my mobile development stack.",
   date: "2026-12-16",

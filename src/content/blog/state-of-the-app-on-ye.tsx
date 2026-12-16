@@ -239,7 +239,7 @@ function Body() {
         portions of application state that concern them, rather than
         subscribing to an entire store.
       </P>
-      <P>Grand. Now let&apos;s complicate matters a little.</P>
+      <P>Cool! Now let&apos;s mix it up a bit.</P>
 
       <H2 id="enter-immer">Enter Immer</H2>
       <P>

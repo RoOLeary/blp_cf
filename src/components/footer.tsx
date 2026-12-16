@@ -15,6 +15,7 @@ export async function Footer() {
             {t.rich("copyright", {
               year: 2026,
               kvk: "96955260",
+              red: (chunks) => <span className="text-red-600">{chunks}</span>,
               heart: (chunks) => (
                 <span className="text-red-600" aria-label={t("love")}>
                   {chunks}

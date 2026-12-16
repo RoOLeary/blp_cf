@@ -263,7 +263,7 @@
     }
   },
   "footer": {
-    "copyright": "© {year} busylittlepixels. All rights reserved. Made with <heart>♥</heart> by Ronan O'Leary. Registered in Amsterdam, NL. KVK: {kvk}",
+    "copyright": "© {year} busy<red>little</red>pixels. All rights reserved. Made with <heart>♥</heart> by Ronan O'Leary. Registered in Amsterdam, NL. KVK: {kvk}",
     "love": "love"
   },
   "cookies": {

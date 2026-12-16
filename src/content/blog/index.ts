@@ -1,3 +1,4 @@
+import { lessState } from "./state-of-the-app-on-ye";
 import { baghail } from "./baghail";
 import { flowpilot } from "./a-simple-example-with-flowpilot";
 import { gatekeeper } from "./building-agents-that-know-their-limits";
@@ -17,7 +18,7 @@ import type { Post } from "./types";
 
 export type { Post } from "./types";
 
-const allPosts: Post[] = [comhdhail, mobileDemos, fada, microfrontends, forceMultiplied, baghail, scopeStudio, cogar, mnemonics, costOfIntelligence, sumOfParts, infra, flowpilot, gatekeeper, scope];
+const allPosts: Post[] = [lessState, comhdhail, mobileDemos, fada, microfrontends, forceMultiplied, baghail, scopeStudio, cogar, mnemonics, costOfIntelligence, sumOfParts, infra, flowpilot, gatekeeper, scope];
 
 export const posts: Post[] = allPosts.filter((post) => !post.draft);
 

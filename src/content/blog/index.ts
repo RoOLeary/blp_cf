@@ -1,4 +1,4 @@
-import { lessState } from "./state-of-the-app-on-ye";
+import { lessState } from "./musings-on-state-management";
 import { baghail } from "./baghail";
 import { flowpilot } from "./a-simple-example-with-flowpilot";
 import { gatekeeper } from "./building-agents-that-know-their-limits";

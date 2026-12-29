@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import type { Locale } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
+import { Suspense } from "react";
 import { About } from "@/components/about";
 import { Contact } from "@/components/contact";
 import { Footer } from "@/components/footer";
 import { Hero } from "@/components/hero";
-import { CaseStudies } from "@/components/case-studies";
+import { CaseStudiesGate } from "@/components/case-studies-gate";
 import { LiveProductsPanel } from "@/components/live-products-panel";
 import { Nav } from "@/components/nav";
 import { PageTransition } from "@/components/page-transition";
@@ -17,6 +18,8 @@ import {
   SITE_NAME,
   SITE_URL,
 } from "@/i18n/metadata";
+
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata({
   params,
@@ -82,7 +85,9 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
         <About />
         <Work />
         <LiveProductsPanel />
-        <CaseStudies />
+        <Suspense>
+          <CaseStudiesGate />
+        </Suspense>
         <Contact />
         <Footer />
       </main>

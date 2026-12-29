@@ -126,6 +126,7 @@
           "p3": "The same administration patterns as the radio platform — custom CMS, Livewire, Flux — applied to events: less ceremony, one source of truth, and reporting that is actually usable on the day."
         },
         "images": {
+          "walkthrough": "Plé — app walkthrough",
           "overview": "Plé — event overview",
           "reporting": "Plé — live registration reporting",
           "orders": "Plé — orders",
@@ -133,7 +134,7 @@
         }
       },
       "cogarCms": {
-        "title": "Cogar CMS",
+        "title": "Cogar Admin",
         "description": "Editorial administration for an Irish-language product — puzzles, notices and app settings.",
         "role": "Product engineer",
         "linkLabel": "Visit cogar.ie",
@@ -143,6 +144,10 @@
           "p3": "Cross-platform again: the CMS is the editorial layer, the native apps are the audience layer, and they stay in step."
         },
         "images": {
+          "dashboard": "Cogar Admin — administration dashboard",
+          "schedule": "Cogar Admin — schedule editor",
+          "adsWeb": "Cogar Admin — website advertising",
+          "adsMobile": "Cogar Admin — in-app advertising",
           "list": "Cogar — crossword list",
           "editor": "Cogar — crossword editor",
           "settings": "Cogar — app settings"

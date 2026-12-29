@@ -126,6 +126,7 @@
           "p3": "Na patrúin riaracháin chéanna leis an ardán raidió — CMS saincheaptha, Livewire, Flux — curtha i bhfeidhm ar imeachtaí: níos lú searmanais, foinse amháin fírinne, agus tuairisciú atá inúsáidte ar an lá."
         },
         "images": {
+          "walkthrough": "Plé — siúlóid na haipe",
           "overview": "Plé — forbhreathnú imeachta",
           "reporting": "Plé — tuairisciú clárúcháin beo",
           "orders": "Plé — orduithe",
@@ -143,6 +144,10 @@
           "p3": "Tras-ardán arís: an CMS mar shraith eagarthóireachta, na haipeanna dúchais mar shraith lucht féachana, agus iad ag teacht le chéile."
         },
         "images": {
+          "dashboard": "CMS Cogar — deais riaracháin",
+          "schedule": "CMS Cogar — eagarthóir sceidil",
+          "adsWeb": "CMS Cogar — fógraíocht gréasáin",
+          "adsMobile": "CMS Cogar — fógraíocht in-aip",
           "list": "Cogar — liosta crosfhocal",
           "editor": "Cogar — eagarthóir crosfhocal",
           "settings": "Cogar — socruithe aipe"

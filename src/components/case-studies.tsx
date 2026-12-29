@@ -117,17 +117,27 @@ const caseStudyData: {
   {
     id: "ple",
     year: "2025 — 2026",
-    cover: "/case-studies/ple/event-overview.jpg",
-    stack: ["Laravel", "Livewire / Flux", "Stripe"],
+    cover: "/case-studies/ple/app-poster.jpg",
+    coverVideo: "/case-studies/ple/app-walkthrough.mp4",
+    stack: ["Laravel", "Livewire / Flux", "React Native", "Expo", "Stripe"],
     technologies: [
       "Laravel CMS",
       "Livewire",
       "Flux UI",
+      "React Native",
+      "Expo / EAS",
       "Stripe",
       "Ticketing",
       "Reporting",
     ],
     images: [
+      {
+        key: "walkthrough",
+        src: "/case-studies/ple/app-walkthrough.mp4",
+        kind: "video",
+        fit: "contain",
+        poster: "/case-studies/ple/app-poster.jpg",
+      },
       {
         key: "overview",
         src: "/case-studies/ple/event-overview.jpg",
@@ -158,6 +168,26 @@ const caseStudyData: {
       "Google Play",
     ],
     images: [
+      {
+        key: "dashboard",
+        src: "/case-studies/cogar/cms-dashboard.png",
+        fit: "contain",
+      },
+      {
+        key: "schedule",
+        src: "/case-studies/cogar/cms-schedule.png",
+        fit: "contain",
+      },
+      {
+        key: "adsWeb",
+        src: "/case-studies/cogar/cms-ads-web.png",
+        fit: "contain",
+      },
+      {
+        key: "adsMobile",
+        src: "/case-studies/cogar/cms-ads-mobile.png",
+        fit: "contain",
+      },
       {
         key: "list",
         src: "/case-studies/cogar/crossword-list.png",

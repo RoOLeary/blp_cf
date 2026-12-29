@@ -126,6 +126,7 @@
           "p3": "Dezelfde beheerpatronen als het radioplatform — custom CMS, Livewire, Flux — toegepast op events: minder ceremonie, één bron van waarheid, en rapportage die op de dag zelf bruikbaar is."
         },
         "images": {
+          "walkthrough": "Plé — app-walkthrough",
           "overview": "Plé — eventoverzicht",
           "reporting": "Plé — live registratierapportage",
           "orders": "Plé — orders",
@@ -133,7 +134,7 @@
         }
       },
       "cogarCms": {
-        "title": "Cogar CMS",
+        "title": "Cogar Admin",
         "description": "Redactioneel beheer voor een Ierstalig product — puzzels, notices en app-instellingen.",
         "role": "Product engineer",
         "linkLabel": "Bezoek cogar.ie",
@@ -143,6 +144,10 @@
           "p3": "Opnieuw cross-platform: het CMS is de redactionele laag, de native apps de publiekslaag, en ze blijven in de pas."
         },
         "images": {
+          "dashboard": "Cogar Admin — beheer-dashboard",
+          "schedule": "Cogar Admin — schema-editor",
+          "adsWeb": "Cogar Admin — website-advertenties",
+          "adsMobile": "Cogar Admin — in-app-advertenties",
           "list": "Cogar — kruiswoordlijst",
           "editor": "Cogar — kruiswoord-editor",
           "settings": "Cogar — app-instellingen"

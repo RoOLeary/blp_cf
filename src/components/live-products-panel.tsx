@@ -8,9 +8,9 @@ const products = [
     image: "/CogarIMG_6935.PNG",
   },
   {
-    id: "comhdhail",
-    href: "https://comhdháil.busylittlepixels.com/",
-    image: "/comhdhail/home.png",
+    id: "ple",
+    href: "https://plé.busylittlepixels.com/",
+    image: "/case-studies/ple/app-poster.jpg",
   },
   {
     id: "cisean",

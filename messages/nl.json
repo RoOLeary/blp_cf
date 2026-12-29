@@ -48,11 +48,11 @@
       "host": "cogar.ie",
       "linkLabel": "cogar.ie"
     },
-    "comhdhail": {
-      "name": "Comhdháil",
-      "tagline": "Conferenties & events",
-      "host": "comhdháil.busylittlepixels.com",
-      "linkLabel": "comhdháil.busylittlepixels.com"
+    "ple": {
+      "name": "Plé",
+      "tagline": "Events, tickets en admissions",
+      "host": "plé.busylittlepixels.com",
+      "linkLabel": "plé.busylittlepixels.com"
     },
     "cisean": {
       "name": "Ciseán",
@@ -167,7 +167,7 @@
         "summary": {
           "p1": "Ik breng mobiele producten van concept tot App Store en Google Play, en houd ze in productie draaiend: product discovery, technische architectuur, engineering, releasemanagement, infrastructuur en doorlopend onderhoud.",
           "p2": "De stack is modern en doordacht: React Native en Expo, TypeScript van begin tot eind, Supabase en Postgres achter de app, Cloudflare aan de edge, en CI/CD met EAS voor builds en over-the-air updates. Dezelfde partner die het product bouwt kan het uitrollen en onderhouden.",
-          "p3": "De carrousels hierboven hebben drie lagen: Cogar in productie, Comhdháil — een plug-and-play framework voor conferenties en events — en Ciseán, een storefront-framework voor mobiele commerce. Elke laag heeft de flows al ingebouwd; per klant gaat het om branding, ervaring en commercialisering.",
+          "p3": "De carrousels hierboven hebben drie lagen: Cogar in productie, Plé — events, tickets en admissions op iOS en Android — en Ciseán, een storefront-framework voor mobiele commerce. Elke laag heeft de flows al ingebouwd; per klant gaat het om branding, ervaring en commercialisering.",
           "p4": "Samen beantwoorden ze verschillende vragen: kun je shippen en opereren? kun je delivery standaardiseren? kun je een product voor een specifiek domein configureren zonder telkens opnieuw te beginnen?",
           "p5": "Op Cogar ben ik oprichter en enige ontwikkelaar. De demo’s delen dezelfde discipline: getypeerde React Native, Expo Router, EAS-pipelines, OTA-updates en grenzen die AI-hulp nuttig houden zonder de sleutels weg te geven."
         },
@@ -197,19 +197,12 @@
               "profile": "Ciseán — account"
             }
           },
-          "comhdhail": {
-            "name": "Comhdháil",
-            "tagline": "Plug-and-play voor conferenties/events.",
-            "blurb": "Een plug-and-play framework voor conferenties en events: badge en deurscan, programma per dag en track, sprekers- en exposantendirectory, netwerken in de app, live nieuws en een medialounge. De demo is een fictieve top in Dublin; de productvorm is gebouwd om opnieuw te stylen en uit te rollen.",
+          "ple": {
+            "name": "Plé",
+            "tagline": "Events, tickets en admissions.",
+            "blurb": "Een native events-app: programma, talks, registratie en tickets in je zak — de bezoekerskant van een platform dat orders, check-in en rapportage vanaf de admin-desk draait.",
             "images": {
-              "walkthrough": "Comhdháil — schermopname",
-              "home": "Comhdháil — home",
-              "sessions": "Comhdháil — sessies per dag",
-              "session": "Comhdháil — sessiedetail",
-              "connect": "Comhdháil — connectieverzoek",
-              "badge": "Comhdháil — badgepas",
-              "news": "Comhdháil — live nieuws",
-              "profile": "Comhdháil — afgevaardigdenprofiel"
+              "walkthrough": "Plé — app-walkthrough"
             }
           }
         }
@@ -254,11 +247,28 @@
           "p6": "Diezelfde discipline bepaalt hoe een build begint. ScopeStudio, mijn eigen AI-ondersteunde specificatietool, zet ruwe productideeën en klantbriefings om in gestructureerde engineeringspecificaties op basis van het SCOPE-framework: Situation, Capabilities, Orchestration, Permissions en Evaluation. Het brengt open vragen aan het licht, weegt architectuuropties, risico's en operationele kosten af, en levert implementatieklare bouwinstructies voor coding agents zoals Cursor en Claude Code. De AI doet voorstellen; niets wordt een requirement totdat een mens het goedkeurt.",
           "p7": "Of ik nu aansluit bij een team, een mobiele build leid of een product van idee naar de stores breng, het doel is hetzelfde: goed gebouwde software die live gaat, presteert en prettig in gebruik is, gebouwd zoals producten nu gebouwd worden."
         },
-        "images": {
-          "pipeline": "Mobile Engineering — release-pipeline",
-          "scopeOverview": "ScopeStudio — projectoverzicht",
-          "scopeSituation": "ScopeStudio — open vragen",
-          "scopeOrchestration": "ScopeStudio — bevestigde requirements"
+        "showcases": {
+          "ple": {
+            "name": "Plé",
+            "tagline": "Event operations — tickets, admissions en live rapportage.",
+            "blurb": "Een custom Laravel-admin voor programma’s, sprekers, tickettypes, orders, check-in en rapportage. Ops ziet live registraties en resterende capaciteit terwijl de zaal voller wordt — één bureau voor het event.",
+            "images": {
+              "overview": "Plé — eventoverzicht",
+              "reporting": "Plé — live registratierapportage",
+              "orders": "Plé — orders",
+              "speaker": "Plé — spreker-editor"
+            }
+          },
+          "scopestudio": {
+            "name": "ScopeStudio",
+            "tagline": "Agentische specificaties. Agentified.",
+            "blurb": "Zet ruwe productideeën en klantbriefings om in gestructureerde engineeringspecificaties op basis van het SCOPE-framework: Situation, Capabilities, Orchestration, Permissions en Evaluation. De AI doet voorstellen; niets wordt een requirement totdat een mens het goedkeurt.",
+            "images": {
+              "overview": "ScopeStudio — projectoverzicht",
+              "situation": "ScopeStudio — open vragen",
+              "orchestration": "ScopeStudio — bevestigde requirements"
+            }
+          }
         }
       }
     }

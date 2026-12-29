@@ -70,21 +70,52 @@ const projectData: {
       "Supabase",
       "agentic",
     ],
-    images: [
+    images: [],
+    showcases: [
       {
-        key: "scopeOverview",
-        src: "/scope-studio/overview.png",
-        fit: "contain",
+        id: "ple",
+        images: [
+          {
+            key: "overview",
+            src: "/case-studies/ple/event-overview.jpg",
+            fit: "contain",
+          },
+          {
+            key: "reporting",
+            src: "/case-studies/ple/reporting.png",
+            fit: "contain",
+          },
+          {
+            key: "orders",
+            src: "/case-studies/ple/orders.png",
+            fit: "contain",
+          },
+          {
+            key: "speaker",
+            src: "/case-studies/ple/speaker.png",
+            fit: "contain",
+          },
+        ],
       },
       {
-        key: "scopeSituation",
-        src: "/scope-studio/situation.png",
-        fit: "contain",
-      },
-      {
-        key: "scopeOrchestration",
-        src: "/scope-studio/orchestration.png",
-        fit: "contain",
+        id: "scopestudio",
+        images: [
+          {
+            key: "overview",
+            src: "/scope-studio/overview.png",
+            fit: "contain",
+          },
+          {
+            key: "situation",
+            src: "/scope-studio/situation.png",
+            fit: "contain",
+          },
+          {
+            key: "orchestration",
+            src: "/scope-studio/orchestration.png",
+            fit: "contain",
+          },
+        ],
       },
     ],
   },
@@ -134,33 +165,14 @@ const projectData: {
         ],
       },
       {
-        id: "comhdhail",
+        id: "ple",
         images: [
           {
             key: "walkthrough",
-            src: "/comhdhail/walkthrough.mp4",
+            src: "/case-studies/ple/app-walkthrough.mp4",
             kind: "video",
             fit: "contain",
-            poster: "/comhdhail/home.png",
-          },
-          { key: "home", src: "/comhdhail/home.png", fit: "contain" },
-          {
-            key: "sessions",
-            src: "/comhdhail/sessions.png",
-            fit: "contain",
-          },
-          { key: "session", src: "/comhdhail/session.png", fit: "contain" },
-          {
-            key: "connect",
-            src: "/comhdhail/connect.png",
-            fit: "contain",
-          },
-          { key: "badge", src: "/comhdhail/badge.png", fit: "contain" },
-          { key: "news", src: "/comhdhail/news.png", fit: "contain" },
-          {
-            key: "profile",
-            src: "/comhdhail/profile.png",
-            fit: "contain",
+            poster: "/case-studies/ple/app-poster.jpg",
           },
         ],
       },

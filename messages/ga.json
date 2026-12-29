@@ -48,11 +48,11 @@
       "host": "cogar.ie",
       "linkLabel": "cogar.ie"
     },
-    "comhdhail": {
-      "name": "Comhdháil",
-      "tagline": "Comhdhálacha & imeachtaí",
-      "host": "comhdháil.busylittlepixels.com",
-      "linkLabel": "comhdháil.busylittlepixels.com"
+    "ple": {
+      "name": "Plé",
+      "tagline": "Imeachtaí, ticéid agus iontrálacha",
+      "host": "plé.busylittlepixels.com",
+      "linkLabel": "plé.busylittlepixels.com"
     },
     "cisean": {
       "name": "Ciseán",
@@ -167,7 +167,7 @@
         "summary": {
           "p1": "Tugaim táirgí móibíleacha ón gcoincheap go dtí an App Store agus Google Play, agus coinním iad ag feidhmiú sa táirgeadh: fionnachtain táirge, ailtireacht theicniúil, innealtóireacht, bainistíocht eisiúna, bonneagar agus cothabháil leanúnach.",
           "p2": "Tá an chruach nua-aimseartha agus dúnta: React Native agus Expo, TypeScript ó cheann ceann, Supabase agus Postgres taobh thiar den aip, Cloudflare ag an imeall, agus CI/CD le EAS le haghaidh tógálacha agus uasdátú thar an aer. Is féidir leis an gcomhpháirtí céanna a thógann an táirge é a imscaradh agus a chothabháil.",
-          "p3": "Clúdaíonn na carúiséil thuas trí shraith: Cogar sa táirgeadh, Comhdháil — creat plug-and-play do chomhdhálacha agus imeachtaí — agus Ciseán, creat storefront do chomhairce móibíleach. Tá na sreanga réamhlódáilte i ngach ceann; is é an branding, an taithí agus an tráchtáiliú a athraíonn ó chliant go cliaint.",
+          "p3": "Clúdaíonn na carúiséil thuas trí shraith: Cogar sa táirgeadh, Plé — imeachtaí, ticéid agus iontrálacha ar iOS agus Android — agus Ciseán, creat storefront do chomhairce móibíleach. Tá na sreanga réamhlódáilte i ngach ceann; is é an branding, an taithí agus an tráchtáiliú a athraíonn ó chliant go cliaint.",
           "p4": "Le chéile freagraíonn siad ceisteanna difriúla: an féidir leat seoladh agus oibriú? an féidir leat seachadadh a chaighdeánú? an féidir leat táirge a chumrú do réimse sonrach gan an roth a athfheistiú gach uair?",
           "p5": "Mar bhunaitheoir agus an t-aon fhorbróir ar Cogar, is liomsa an saolré iomlán ann. Roinnionn na taispeántais an smacht innealtóireachta céanna: React Native cláraithe, Expo Router, píblínte EAS, uasdátuithe OTA, agus teorainneacha a choinníonn cúnamh AI úsáideach gan na heochracha a thabhairt dó."
         },
@@ -197,19 +197,12 @@
               "profile": "Ciseán — cuntas"
             }
           },
-          "comhdhail": {
-            "name": "Comhdháil",
-            "tagline": "Plug-and-play do chomhdhálacha/imeachtaí.",
-            "blurb": "Creat plug-and-play do chomhdhálacha agus imeachtaí: pas suaitheantais agus scanadh dorais, clár de réir lae agus rian, eolaire cainteoirí agus taispeántóirí, líonrú san aip, nuacht bheo, agus lounge na meán. Is cruinniú mullaigh ficseanúil i mBaile Átha Cliath an taispeáint; tógadh cruth an táirge le hathchraiceannú agus imscaradh.",
+          "ple": {
+            "name": "Plé",
+            "tagline": "Imeachtaí, ticéid agus iontrálacha.",
+            "blurb": "Aip dhúchasach imeachtaí: clár, cainteanna, clárú agus ticéid sa phóca — taobh an lucht freastail d’ardán a rithann orduithe, seiceáil isteach agus tuairisciú ón deasc riaracháin.",
             "images": {
-              "walkthrough": "Comhdháil — taifeadadh scáileáin",
-              "home": "Comhdháil — baile",
-              "sessions": "Comhdháil — seisiúin an lae",
-              "session": "Comhdháil — mionsonraí seisiúin",
-              "connect": "Comhdháil — iarratas ceangail",
-              "badge": "Comhdháil — pas suaitheantais",
-              "news": "Comhdháil — nuacht bheo",
-              "profile": "Comhdháil — próifíl toscaire"
+              "walkthrough": "Plé — siúlóid na haipe"
             }
           }
         }
@@ -254,11 +247,28 @@
           "p6": "Múnlaíonn an smacht céanna an chaoi a dtosaíonn tógáil. Is é ScopeStudio m'uirlis sonraíochta féin le cúnamh AI. Iompaíonn sé smaointe garbha táirge agus treoracha ó chliaint ina sonraíochtaí innealtóireachta struchtúrtha, bunaithe ar an gcreat SCOPE: Situation, Capabilities, Orchestration, Permissions agus Evaluation. Tugann sé ceisteanna oscailte chun solais, meánn sé roghanna ailtireachta, rioscaí agus costais oibriúcháin, agus cruthaíonn sé treoracha tógála réidh le cur i bhfeidhm do ghníomhairí códaithe ar nós Cursor agus Claude Code. Molann an AI; ní bhíonn aon rud ina riachtanas go dtí go gceadaíonn duine é.",
           "p7": "Cibé an bhfuilim ag dul le foireann, ag stiúradh tógáil shoghluaiste nó ag tabhairt táirge ón smaoineamh go dtí na siopaí, is í an aidhm chéanna í: bogearraí dea-innealtóirithe a sheoltar, a fheidhmíonn go maith agus ar pléisiúr iad a úsáid, tógtha mar a thógtar táirgí anois."
         },
-        "images": {
-          "pipeline": "Innealtóireacht Shoghluaiste — píblíne eisiúna",
-          "scopeOverview": "ScopeStudio — forbhreathnú tionscadail",
-          "scopeSituation": "ScopeStudio — ceisteanna oscailte",
-          "scopeOrchestration": "ScopeStudio — riachtanais dheimhnithe"
+        "showcases": {
+          "ple": {
+            "name": "Plé",
+            "tagline": "Oibríochtaí imeachtaí — ticéid, iontrálacha agus tuairisciú beo.",
+            "blurb": "Riarachán Laravel saincheaptha do chláir, cainteoirí, cineálacha ticéad, orduithe, seiceáil isteach agus tuairisciú. Feiceann na foirne oibríochtaí clárúcháin bheo agus toilleadh atá fágtha de réir mar a líonann an seomra — deasc amháin don imeacht.",
+            "images": {
+              "overview": "Plé — forbhreathnú imeachta",
+              "reporting": "Plé — tuairisciú clárúcháin beo",
+              "orders": "Plé — orduithe",
+              "speaker": "Plé — eagarthóir cainteora"
+            }
+          },
+          "scopestudio": {
+            "name": "ScopeStudio",
+            "tagline": "Sonraíochtaí gníomhaireachta. Agentified.",
+            "blurb": "Iompaíonn sé smaointe garbha táirge agus treoracha ó chliaint ina sonraíochtaí innealtóireachta struchtúrtha, bunaithe ar an gcreat SCOPE: Situation, Capabilities, Orchestration, Permissions agus Evaluation. Molann an AI; ní bhíonn aon rud ina riachtanas go dtí go gceadaíonn duine é.",
+            "images": {
+              "overview": "ScopeStudio — forbhreathnú tionscadail",
+              "situation": "ScopeStudio — ceisteanna oscailte",
+              "orchestration": "ScopeStudio — riachtanais dheimhnithe"
+            }
+          }
         }
       }
     }

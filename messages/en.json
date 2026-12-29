@@ -48,11 +48,11 @@
       "host": "cogar.ie",
       "linkLabel": "cogar.ie"
     },
-    "comhdhail": {
-      "name": "Comhdháil",
-      "tagline": "Conferences & events",
-      "host": "comhdháil.busylittlepixels.com",
-      "linkLabel": "comhdháil.busylittlepixels.com"
+    "ple": {
+      "name": "Plé",
+      "tagline": "Events, tickets and admissions",
+      "host": "plé.busylittlepixels.com",
+      "linkLabel": "plé.busylittlepixels.com"
     },
     "cisean": {
       "name": "Ciseán",
@@ -168,7 +168,7 @@
         "summary": {
           "p1": "I take mobile products from concept through the App Store and Google Play, and keep them running in production: product discovery, technical architecture, engineering, release management, infrastructure and ongoing maintenance.",
           "p2": "The stack is modern and deliberate: React Native and Expo, TypeScript end to end, Supabase and Postgres behind the app, Cloudflare at the edge, and CI/CD with EAS for builds and over-the-air updates. The same partner who builds the product can deploy it and look after it.",
-          "p3": "The carousels above span three layers: Cogar in production (live social product, thousands of users), Comhdháil — a plug-and-play framework for conferences and events — and Ciseán, a storefront framework for mobile commerce. Each is pre-loaded with the flows it needs; what changes per client is branding, experience, and how we take it to market.",
+          "p3": "The carousels above span three layers: Cogar in production (live social product, thousands of users), Plé — events, tickets and admissions on iOS and Android — and Ciseán, a storefront framework for mobile commerce. Each is pre-loaded with the flows it needs; what changes per client is branding, experience, and how we take it to market.",
           "p4": "Together they answer different questions hiring managers ask: can you ship and operate? can you standardise delivery? can you configure a product for a specific domain without reinventing the wheel each time?",
           "p5": "As founder and sole developer on Cogar, I own the full lifecycle there. The demos share the same engineering discipline: typed React Native, Expo Router, EAS pipelines, OTA updates, and boundaries that keep AI assistance helpful without handing it the keys."
         },
@@ -198,19 +198,12 @@
               "profile": "Ciseán — account"
             }
           },
-          "comhdhail": {
-            "name": "Comhdháil",
-            "tagline": "Plug-and-play for conferences/events.",
-            "blurb": "A plug-and-play framework for conferences and events: badge and door scan, programme by day and track, speaker and exhibitor directories, in-app networking, live news, and a media lounge. The demonstration is a fictional Dublin summit; the product shape is built to re-skin and deploy.",
+          "ple": {
+            "name": "Plé",
+            "tagline": "Events, tickets and admissions.",
+            "blurb": "A native events app: programme, talks, registration and tickets in the pocket — the attendee side of a platform that also runs orders, check-in and reporting from the admin desk.",
             "images": {
-              "walkthrough": "Comhdháil — screen recording walkthrough",
-              "home": "Comhdháil — home",
-              "sessions": "Comhdháil — sessions by day",
-              "session": "Comhdháil — session detail",
-              "connect": "Comhdháil — connection request",
-              "badge": "Comhdháil — badge pass",
-              "news": "Comhdháil — live news",
-              "profile": "Comhdháil — delegate profile"
+              "walkthrough": "Plé — app walkthrough"
             }
           }
         }
@@ -255,11 +248,28 @@
           "p6": "That same discipline shapes how a build begins. ScopeStudio, my own AI-assisted specification tool, turns rough product ideas and client briefs into structured engineering specifications using the SCOPE framework: Situation, Capabilities, Orchestration, Permissions and Evaluation. It surfaces open questions, weighs up architecture options, risks and running costs, and produces implementation-ready build instructions for coding agents like Cursor and Claude Code. The AI proposes; nothing becomes a requirement until a person approves it.",
           "p7": "Whether I'm joining a team, leading a mobile build or taking a product from idea to the stores, the aim is the same: well-engineered software that ships, performs and is a pleasure to use, built the way products are built now."
         },
-        "images": {
-          "pipeline": "Mobile Engineering — release pipeline",
-          "scopeOverview": "ScopeStudio — project overview",
-          "scopeSituation": "ScopeStudio — open questions",
-          "scopeOrchestration": "ScopeStudio — confirmed requirements"
+        "showcases": {
+          "ple": {
+            "name": "Plé",
+            "tagline": "Event operations — tickets, admissions and live reporting.",
+            "blurb": "A custom Laravel admin for programmes, speakers, ticket types, orders, check-in and reporting. Ops can see live registrations and remaining capacity as the room fills — one desk for the event, not a scatter of tools.",
+            "images": {
+              "overview": "Plé — event overview",
+              "reporting": "Plé — live registration reporting",
+              "orders": "Plé — orders",
+              "speaker": "Plé — speaker editor"
+            }
+          },
+          "scopestudio": {
+            "name": "ScopeStudio",
+            "tagline": "Agentic specifications. Agentified.",
+            "blurb": "Turns rough product ideas and client briefs into structured engineering specifications using the SCOPE framework: Situation, Capabilities, Orchestration, Permissions and Evaluation. The AI proposes; nothing becomes a requirement until a person approves it.",
+            "images": {
+              "overview": "ScopeStudio — project overview",
+              "situation": "ScopeStudio — open questions",
+              "orchestration": "ScopeStudio — confirmed requirements"
+            }
+          }
         }
       }
     }

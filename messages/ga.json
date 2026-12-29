@@ -42,6 +42,7 @@
   "liveProducts": {
     "ariaLabel": "Táirgí beo",
     "heading": "Beo anois",
+    "moreInfo": "Tuilleadh eolais +",
     "cogar": {
       "name": "Cogar",
       "tagline": "Meáin shóisialta. Trí Ghaeilge.",
@@ -52,7 +53,16 @@
       "name": "Plé",
       "tagline": "Imeachtaí, ticéid agus iontrálacha",
       "host": "plé.busylittlepixels.com",
-      "linkLabel": "plé.busylittlepixels.com"
+      "linkLabel": "plé.busylittlepixels.com",
+      "sheetLinkLabel": "Oscail an réamhamharc",
+      "role": "Innealtóir táirge",
+      "summary": {
+        "p1": "Aip dhúchasach imeachtaí: clár, cainteanna, clárú agus ticéid sa phóca — taobh an lucht freastail d’ardán a rithann orduithe, seiceáil isteach agus tuairisciú ón deasc riaracháin.",
+        "p2": "Siúil tríd an aip thuas, ansin oscail an réamhamharc beo."
+      },
+      "images": {
+        "walkthrough": "Plé — siúlóid na haipe"
+      }
     },
     "cisean": {
       "name": "Ciseán",

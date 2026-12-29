@@ -42,6 +42,7 @@
   "liveProducts": {
     "ariaLabel": "Live producten",
     "heading": "Nu live",
+    "moreInfo": "Meer info +",
     "cogar": {
       "name": "Cogar",
       "tagline": "Social media. Trí Ghaeilge.",
@@ -52,7 +53,16 @@
       "name": "Plé",
       "tagline": "Events, tickets en admissions",
       "host": "plé.busylittlepixels.com",
-      "linkLabel": "plé.busylittlepixels.com"
+      "linkLabel": "plé.busylittlepixels.com",
+      "sheetLinkLabel": "Open de preview",
+      "role": "Product engineer",
+      "summary": {
+        "p1": "Een native events-app: programma, talks, registratie en tickets in je zak — de bezoekerskant van een platform dat orders, check-in en rapportage vanaf de admin-desk draait.",
+        "p2": "Bekijk de walkthrough hierboven, open daarna de live preview."
+      },
+      "images": {
+        "walkthrough": "Plé — app-walkthrough"
+      }
     },
     "cisean": {
       "name": "Ciseán",

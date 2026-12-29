@@ -88,26 +88,31 @@ body {
   }
 }
 
-/* Live Now — slight pop toward viewer (no vertical lift) */
+/* Live Now / Case studies — slight pop toward viewer (no vertical lift) */
 @media (prefers-reduced-motion: no-preference) {
-  .live-products-track {
+  .live-products-track,
+  .case-studies-track {
     perspective: 64rem;
   }
 
-  .live-product-card:is(:hover, :focus-visible) .shimmer::before {
+  .live-product-card:is(:hover, :focus-visible) .shimmer::before,
+  .case-study-card:is(:hover, :focus-visible) .shimmer::before {
     animation: shimmer 0.65s cubic-bezier(0.45, 0, 0.55, 1);
   }
 
-  .live-product-card:is(:hover, :focus-visible) .live-product-art {
+  .live-product-card:is(:hover, :focus-visible) .live-product-art,
+  .case-study-card:is(:hover, :focus-visible) .case-study-art {
     transform: translateZ(0.35rem) scale(1.008);
   }
 }
 
-.live-product-card {
+.live-product-card,
+.case-study-card {
   transform-style: preserve-3d;
 }
 
-.live-product-art {
+.live-product-art,
+.case-study-art {
   transform-origin: center center;
   transition:
     transform 0.38s cubic-bezier(0.45, 0, 0.55, 1),

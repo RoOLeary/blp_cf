@@ -67,6 +67,89 @@
       "linkLabel": "scopestudio.busylittlepixels.com"
     }
   },
+  "caseStudies": {
+    "ariaLabel": "Cás-staidéir",
+    "heading": "Cás-staidéir",
+    "moreInfo": "Tuilleadh eolais +",
+    "projects": {
+      "raidioNaLife": {
+        "title": "Raidió na Life",
+        "description": "Craoladh, eagarthóireacht agus lucht éisteachta — ardán amháin ar CMS, gréasán agus aipeanna dúchais.",
+        "role": "Innealtóir táirge",
+        "linkLabel": "Tabhair cuairt ar raidionalife.ie",
+        "summary": {
+          "p1": "CMS Laravel saincheaptha agus ardán riaracháin do stáisiún raidió Gaeilge Bhaile Átha Cliath: oibríonn lucht na gclár, na bhfógraí agus an lucht éisteachta ón deasc chéanna.",
+          "p2": "Tá an riarachán tógtha le Livewire agus Flux — sceidealú craolta, eagarthóireacht (nuacht, leathanaigh, láithreoirí), fógraíocht don ghréasán agus don aip, agus anailísíocht in aice leis an deasc bheo.",
+          "p3": "Suíomh poiblí Next.js ar Cloudflare: an clár beo, sceideal na seachtaine, nuacht agus éist-anois, ag teacht leis an méid atá ar an aer i ndáiríre.",
+          "p4": "Aip React Native — iOS agus Android, Expo, App Store agus Google Play — an táirge céanna i do phóca: fuaim bheo, sceideal, cláir, cuardach agus na fógraí a bhainistítear ón CMS.",
+          "p5": "Comhtháthú tras-ardáin an aidhm. Athrú ar an sceideal, bratach ar an aer, scéal nuachta nó meirge — feictear iad sa riarachán, ar an suíomh agus sna haipeanna le chéile."
+        },
+        "showcases": {
+          "cms": {
+            "name": "CMS Laravel",
+            "tagline": "Livewire, Flux, sceidealú, fógraí agus anailísíocht.",
+            "blurb": "Ardán riaracháin saincheaptha: deasc bheo, greille seachtainiúil, fógraíocht ghréasáin agus in-aip, agus na huirlisí eagarthóireachta a úsáideann an stáisiún gach lá.",
+            "images": {
+              "dashboard": "Raidió na Life — deais riaracháin",
+              "scheduleEditor": "Raidió na Life — eagarthóir sceidil",
+              "adsWeb": "Raidió na Life — fógraíocht gréasáin",
+              "adsMobile": "Raidió na Life — fógraíocht in-aip"
+            }
+          },
+          "web": {
+            "name": "Suíomh poiblí",
+            "tagline": "Next.js ar Cloudflare.",
+            "blurb": "Aghaidh phoiblí an stáisiúin: ar an aer, greille na seachtaine, nuacht agus éist-linn — ón imeall, á thiomáint ag an CMS céanna.",
+            "images": {
+              "homepage": "Raidió na Life — leathanach baile",
+              "schedule": "Raidió na Life — sceideal poiblí",
+              "news": "Raidió na Life — nuacht"
+            }
+          },
+          "app": {
+            "name": "iOS & Android",
+            "tagline": "React Native, Expo, App Store agus Google Play.",
+            "blurb": "Aipeanna dúchais le héisteacht beo, cláir a aimsiú agus an sceideal a iompar i do phóca — eisithe le Expo chuig an dá siopa.",
+            "images": {
+              "walkthrough": "Raidió na Life — siúlóid na haipe"
+            }
+          }
+        }
+      },
+      "ple": {
+        "title": "Plé",
+        "description": "Imeachtaí, ticéid, iontrálacha agus tuairisciú beo — ó riarachán Laravel.",
+        "role": "Innealtóir táirge",
+        "summary": {
+          "p1": "Ardán oibríochtaí imeachtaí is ea Plé: cláir, cainteoirí, cineálacha ticéad, orduithe, seiceáil isteach agus tuairisciú in aon CMS Laravel amháin, tógtha le Livewire agus Flux.",
+          "p2": "Feiceann na foirne oibríochtaí clárúcháin bheo, toilleadh atá fágtha agus iontrálacha de réir mar a líonann an seomra. Fanann fardal, seiceálacha agus taifid chustaiméirí ar an deasc chéanna leis an eagarthóireacht.",
+          "p3": "Na patrúin riaracháin chéanna leis an ardán raidió — CMS saincheaptha, Livewire, Flux — curtha i bhfeidhm ar imeachtaí: níos lú searmanais, foinse amháin fírinne, agus tuairisciú atá inúsáidte ar an lá."
+        },
+        "images": {
+          "overview": "Plé — forbhreathnú imeachta",
+          "reporting": "Plé — tuairisciú clárúcháin beo",
+          "orders": "Plé — orduithe",
+          "speaker": "Plé — eagarthóir cainteora"
+        }
+      },
+      "cogarCms": {
+        "title": "CMS Cogar",
+        "description": "Riarachán eagarthóireachta do tháirge Gaeilge — puzail, fógraí agus socruithe aipe.",
+        "role": "Innealtóir táirge",
+        "linkLabel": "Tabhair cuairt ar cogar.ie",
+        "summary": {
+          "p1": "Aip phoiblí Cogar: React Native ar an App Store agus Google Play. Taobh thiar di tá CMS Laravel saincheaptha — Livewire agus Flux — ionas gur féidir puzail, fógraí agus socruithe a bhainistiú gan imscaradh.",
+          "p2": "Is sampla maith é Crosfhocail: eagaraítear leideanna, freagraí agus réamhamharc na greille sa riarachán, ansin foilsítear chuig na haipeanna iad. Ar an deasc chéanna tá brandáil, SEO agus fógraí in-aip.",
+          "p3": "Tras-ardán arís: an CMS mar shraith eagarthóireachta, na haipeanna dúchais mar shraith lucht féachana, agus iad ag teacht le chéile."
+        },
+        "images": {
+          "list": "Cogar — liosta crosfhocal",
+          "editor": "Cogar — eagarthóir crosfhocal",
+          "settings": "Cogar — socruithe aipe"
+        }
+      }
+    }
+  },
   "work": {
     "heading": "Cad a dhéanaim",
     "moreInfo": "Tuilleadh eolais +",

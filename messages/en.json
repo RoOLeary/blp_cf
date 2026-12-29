@@ -67,6 +67,89 @@
       "linkLabel": "scopestudio.busylittlepixels.com"
     }
   },
+  "caseStudies": {
+    "ariaLabel": "Case studies",
+    "heading": "Case Studies",
+    "moreInfo": "More Info +",
+    "projects": {
+      "raidioNaLife": {
+        "title": "Raidió na Life",
+        "description": "Broadcast, editorial and audience — one platform across CMS, web and native apps.",
+        "role": "Product engineer",
+        "linkLabel": "Visit raidionalife.ie",
+        "summary": {
+          "p1": "A custom Laravel CMS and administration platform for Dublin's Irish-language radio station: the people who make the programmes, sell the ads and look after the audience all work from the same desk.",
+          "p2": "The admin is built with Livewire and Flux — broadcast scheduling, editorial (news, pages, presenters), advertising for web and the mobile app, and analytics that sit beside the live desk rather than in a separate tool.",
+          "p3": "The public site is Next.js on Cloudflare: the live show, the week's schedule, news and listen-now, kept in step with what the station is actually doing on air.",
+          "p4": "The React Native app — iOS and Android, Expo, App Store and Google Play — is the same product in your pocket: live audio, schedule, shows, search and the ads the station manages from the CMS.",
+          "p5": "Cross-platform integration is the point. A change in the schedule, an on-air flag, a news story or a banner shows up in the admin, on the website and in the apps together — not as three systems glued together after the fact."
+        },
+        "showcases": {
+          "cms": {
+            "name": "Laravel CMS",
+            "tagline": "Livewire, Flux, scheduling, ads and analytics.",
+            "blurb": "A custom administration platform: live desk, weekly programme grid, web and in-app advertising, and the editorial tools the station uses every day.",
+            "images": {
+              "dashboard": "Raidió na Life — administration dashboard",
+              "scheduleEditor": "Raidió na Life — programme schedule editor",
+              "adsWeb": "Raidió na Life — website advertising",
+              "adsMobile": "Raidió na Life — in-app advertising"
+            }
+          },
+          "web": {
+            "name": "Public website",
+            "tagline": "Next.js on Cloudflare.",
+            "blurb": "The station's public face: live now, the week's grid, news and listen-along — served from the edge and driven by the same CMS.",
+            "images": {
+              "homepage": "Raidió na Life — homepage",
+              "schedule": "Raidió na Life — public schedule",
+              "news": "Raidió na Life — news"
+            }
+          },
+          "app": {
+            "name": "iOS & Android",
+            "tagline": "React Native, Expo, App Store and Google Play.",
+            "blurb": "Native apps for listening live, catching up on shows and carrying the schedule in your pocket — released through Expo to both stores.",
+            "images": {
+              "walkthrough": "Raidió na Life — app walkthrough"
+            }
+          }
+        }
+      },
+      "ple": {
+        "title": "Plé",
+        "description": "Events, tickets, admissions and live reporting — run from a Laravel admin.",
+        "role": "Product engineer",
+        "summary": {
+          "p1": "Plé is an event operations platform: programmes, speakers, ticket types, orders, check-in and reporting in one custom Laravel CMS, built with Livewire and Flux.",
+          "p2": "Ops teams can see live registrations, remaining capacity and admissions as the room fills. Inventory, check-ins and customer records stay on the same desk as the editorial work of building the event.",
+          "p3": "The same administration patterns as the radio platform — custom CMS, Livewire, Flux — applied to events: less ceremony, one source of truth, and reporting that is actually usable on the day."
+        },
+        "images": {
+          "overview": "Plé — event overview",
+          "reporting": "Plé — live registration reporting",
+          "orders": "Plé — orders",
+          "speaker": "Plé — speaker editor"
+        }
+      },
+      "cogarCms": {
+        "title": "Cogar CMS",
+        "description": "Editorial administration for an Irish-language product — puzzles, notices and app settings.",
+        "role": "Product engineer",
+        "linkLabel": "Visit cogar.ie",
+        "summary": {
+          "p1": "Cogar's public app is React Native on the App Store and Google Play. Behind it is a custom Laravel CMS — Livewire and Flux — so puzzles, notices and app settings can be managed without a deploy.",
+          "p2": "Crosfhocail is a good example: clues, answers and grid preview are edited in admin, then published to the apps. The same desk holds branding, SEO and in-app notices.",
+          "p3": "Cross-platform again: the CMS is the editorial layer, the native apps are the audience layer, and they stay in step."
+        },
+        "images": {
+          "list": "Cogar — crossword list",
+          "editor": "Cogar — crossword editor",
+          "settings": "Cogar — app settings"
+        }
+      }
+    }
+  },
   "work": {
     "heading": "What I Do",
     "moreInfo": "More Info +",
@@ -290,7 +373,7 @@
       "timezone": "Timezone"
     },
     "intro": {
-      "p1": "Hi, I'm Rónán, a Product Engineer and technical lead with over 16 years of industry experience. Through Busy Little Pixels, I bring hands-on engineering expertise and technical leadership shaped by working with organisations including Web Summit, Picnic Technologies and The Next Web.",
+      "p1": "Hi, I'm Rónán, a seasoned and experienced Web/Mobile Product Engineer and Technical Lead. Through Busy Little Pixels, I bring hands-on engineering expertise and technical leadership shaped by working with organisations including Web Summit, Picnic Technologies and The Next Web.",
       "p2": "I'm passionate about building meaningful technology, combining strategic thinking with practical execution to turn ambitious ideas into robust, scalable digital products.",
       "origin": "Originally from Dublin, Ireland, now based in Amsterdam.",
       "languagesLabel": "Languages:",

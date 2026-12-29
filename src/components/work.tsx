@@ -26,6 +26,8 @@ export type Project = {
   technologies?: string[];
   summary: string[];
   images: ProjectImage[];
+  cover?: string;
+  coverVideo?: string;
   link?: { href: string; label: string };
   showcase?: { name: string; tagline: string };
   showcases?: ProjectShowcase[];

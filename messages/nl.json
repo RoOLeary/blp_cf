@@ -67,6 +67,89 @@
       "linkLabel": "scopestudio.busylittlepixels.com"
     }
   },
+  "caseStudies": {
+    "ariaLabel": "Casestudies",
+    "heading": "Casestudies",
+    "moreInfo": "Meer info +",
+    "projects": {
+      "raidioNaLife": {
+        "title": "Raidió na Life",
+        "description": "Uitzending, redactie en publiek — één platform voor CMS, web en native apps.",
+        "role": "Product engineer",
+        "linkLabel": "Bezoek raidionalife.ie",
+        "summary": {
+          "p1": "Een custom Laravel-CMS en beheerplatform voor Dublin’s Ierstalige radiostation: de mensen die de programma’s maken, de ads verkopen en het publiek bedienen werken vanaf hetzelfde bureau.",
+          "p2": "De admin is gebouwd met Livewire en Flux — uitzendschema’s, redactie (nieuws, pagina’s, presentatoren), advertenties voor web en de app, en analytics naast de live desk in plaats van in een apart tool.",
+          "p3": "De publieke site is Next.js op Cloudflare: de live show, het weekschema, nieuws en luister-nu, in de pas met wat er daadwerkelijk on air is.",
+          "p4": "De React Native-app — iOS en Android, Expo, App Store en Google Play — is hetzelfde product in je zak: live audio, schema, shows, zoeken en de ads die het station vanuit het CMS beheert.",
+          "p5": "Cross-platform integratie is het punt. Een schemawijziging, een on-air vlag, een nieuwsbericht of een banner verschijnt in de admin, op de site en in de apps tegelijk — niet als drie systemen die achteraf zijn vastgelijmd."
+        },
+        "showcases": {
+          "cms": {
+            "name": "Laravel CMS",
+            "tagline": "Livewire, Flux, planning, ads en analytics.",
+            "blurb": "Een custom beheerplatform: live desk, wekelijks programmarooster, web- en in-app-advertenties, en de redactietools die het station elke dag gebruikt.",
+            "images": {
+              "dashboard": "Raidió na Life — beheer-dashboard",
+              "scheduleEditor": "Raidió na Life — programmaschema-editor",
+              "adsWeb": "Raidió na Life — website-advertenties",
+              "adsMobile": "Raidió na Life — in-app-advertenties"
+            }
+          },
+          "web": {
+            "name": "Publieke website",
+            "tagline": "Next.js op Cloudflare.",
+            "blurb": "Het publieke gezicht van het station: nu live, het weekrooster, nieuws en meeluisteren — vanaf de edge, aangedreven door hetzelfde CMS.",
+            "images": {
+              "homepage": "Raidió na Life — homepage",
+              "schedule": "Raidió na Life — publiek schema",
+              "news": "Raidió na Life — nieuws"
+            }
+          },
+          "app": {
+            "name": "iOS & Android",
+            "tagline": "React Native, Expo, App Store en Google Play.",
+            "blurb": "Native apps om live te luisteren, shows in te halen en het schema in je zak te dragen — via Expo naar beide stores.",
+            "images": {
+              "walkthrough": "Raidió na Life — app-walkthrough"
+            }
+          }
+        }
+      },
+      "ple": {
+        "title": "Plé",
+        "description": "Events, tickets, admissions en live rapportage — vanuit een Laravel-admin.",
+        "role": "Product engineer",
+        "summary": {
+          "p1": "Plé is een event-operationsplatform: programma’s, sprekers, tickettypes, orders, check-in en rapportage in één custom Laravel-CMS, gebouwd met Livewire en Flux.",
+          "p2": "Ops-teams zien live registraties, resterende capaciteit en admissions terwijl de zaal voller wordt. Voorraad, check-ins en klantdossiers blijven op hetzelfde bureau als het redactionele werk.",
+          "p3": "Dezelfde beheerpatronen als het radioplatform — custom CMS, Livewire, Flux — toegepast op events: minder ceremonie, één bron van waarheid, en rapportage die op de dag zelf bruikbaar is."
+        },
+        "images": {
+          "overview": "Plé — eventoverzicht",
+          "reporting": "Plé — live registratierapportage",
+          "orders": "Plé — orders",
+          "speaker": "Plé — spreker-editor"
+        }
+      },
+      "cogarCms": {
+        "title": "Cogar CMS",
+        "description": "Redactioneel beheer voor een Ierstalig product — puzzels, notices en app-instellingen.",
+        "role": "Product engineer",
+        "linkLabel": "Bezoek cogar.ie",
+        "summary": {
+          "p1": "Cogar’s publieke app is React Native in de App Store en Google Play. Daarachter zit een custom Laravel-CMS — Livewire en Flux — zodat puzzels, notices en app-instellingen zonder deploy beheerd kunnen worden.",
+          "p2": "Crosfhocail is een goed voorbeeld: clues, antwoorden en grid-preview worden in de admin bewerkt en daarna naar de apps gepubliceerd. Hetzelfde bureau houdt branding, SEO en in-app-notices bij.",
+          "p3": "Opnieuw cross-platform: het CMS is de redactionele laag, de native apps de publiekslaag, en ze blijven in de pas."
+        },
+        "images": {
+          "list": "Cogar — kruiswoordlijst",
+          "editor": "Cogar — kruiswoord-editor",
+          "settings": "Cogar — app-instellingen"
+        }
+      }
+    }
+  },
   "work": {
     "heading": "Wat ik doe",
     "moreInfo": "Meer info +",

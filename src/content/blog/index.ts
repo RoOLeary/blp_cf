@@ -1,3 +1,4 @@
+import { handsDirty } from "./keeping-my-hands-dirty";
 import { lessState } from "./musings-on-state-management";
 import { baghail } from "./baghail";
 import { flowpilot } from "./a-simple-example-with-flowpilot";
@@ -18,7 +19,7 @@ import type { Post } from "./types";
 
 export type { Post } from "./types";
 
-const allPosts: Post[] = [lessState, comhdhail, mobileDemos, fada, microfrontends, forceMultiplied, baghail, scopeStudio, cogar, mnemonics, costOfIntelligence, sumOfParts, infra, flowpilot, gatekeeper, scope];
+const allPosts: Post[] = [handsDirty, lessState, comhdhail, mobileDemos, fada, microfrontends, forceMultiplied, baghail, scopeStudio, cogar, mnemonics, costOfIntelligence, sumOfParts, infra, flowpilot, gatekeeper, scope];
 
 export const posts: Post[] = allPosts.filter((post) => !post.draft);
 

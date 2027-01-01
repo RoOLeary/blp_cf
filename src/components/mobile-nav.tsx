@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
-import { PixelTree, Snow, SnowDrift } from "@/components/christmas";
+// import { PixelTree, Snow, SnowDrift } from "@/components/christmas";
 import { navTransition } from "@/components/page-transition";
 import { socials } from "@/components/socials";
 import { Link, usePathname } from "@/i18n/navigation";
@@ -96,13 +96,13 @@ export function MobileNav({ links }: { links: NavLink[] }) {
         }`}
       >
         <div className="relative flex flex-1 flex-col">
-          <Snow fall="100dvh" slowdown={2.5} flakeClassName="bg-white/50" />
-          <SnowDrift />
+          {/* <Snow fall="100dvh" slowdown={2.5} flakeClassName="bg-white/50" /> */}
+          {/* <SnowDrift /> */}
           <div className="flex h-[61px] items-center gap-1.5 pr-16 pl-6">
             <span className="font-display text-xl font-bold tracking-tighter">
               busy<span className="text-red-600">little</span>pixels
             </span>
-            <PixelTree />
+            {/* <PixelTree /> */}
           </div>
 
           <ol className="flex flex-1 flex-col justify-center gap-2 px-6">

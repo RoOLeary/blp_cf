@@ -13,7 +13,7 @@ export async function Footer() {
         <div className="space-y-1 text-center text-sm md:text-left">
           <p>
             {t.rich("copyright", {
-              year: 2026,
+              year: 2027,
               kvk: "96955260",
               red: (chunks) => <span className="text-red-600">{chunks}</span>,
               heart: (chunks) => (
